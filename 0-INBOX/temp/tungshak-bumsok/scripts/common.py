@@ -15,7 +15,7 @@ FIXES = [
     (6, "1-3", "ཀླུ་དབང་གི་རྒྱལ་པོ་ལ་ཕྱག་འཚར་ལོ", "ཀླུ་དབང་གི་རྒྱལ་པོ་ལ་ཕྱག་འཚལ་ལོ"),
     (7, "1-17", "ཚེ་ཚོམ༴", "ཐེ་ཚོམ༴"),
     (7, "1-19", "ཚེ་ཚོམ༴", "ཐེ་ཚོམ༴"),
-    (8, "1-66", "དྲངས་པོ།།", "དྲངས་པའོ།།"),
+    (8, "1-70", "དྲངས་པོ།།", "དྲངས་པའོ།།"),
     (10, "3-3", "སྲུང་དུ་གསོལ༎", "སྲུང་དུ་གསོལ། །"),
     (17, "0-1", "གཅད་པ་", "བཅད་པ་"),
     (20, "1-39", "ལས་གྱི་", "ལས་ཀྱི་"),
@@ -29,9 +29,9 @@ def source_note(n):
     return "Words kept as printed, except misprints corrected on the contributor's instruction, 2026-12-18 (block: printed > corrected): " + "; ".join(f"{i}: {a} > {b}" for _, i, a, b in f) + "."
 
 def space_shads(txt):
-    """In a stanza (two lines or more) joined shads are separated, on the contributor's instruction, 2026-12-18. Small print is left as it is."""
+    """In a stanza (two lines or more) joined shads are separated, on the contributor's instruction, 2026-12-18. Small print and the closing mark །། །། are left as they are."""
     L = txt.split("\n")
-    return txt if len(L) < 2 else "\n".join(l if "<small>" in l else re.sub("།(?=།)", "། ", l) for l in L)
+    return txt if len(L) < 2 else "\n".join(l if "<small>" in l or l.endswith("།། །།") else re.sub("།(?=།)", "། ", l) for l in L)
 
 # Lines the book shortens with ༴, written in full on the contributor's instruction, 2026-12-18.
 # FULL: text -> shortened line -> the full line as printed elsewhere in the same text. SHORT: text -> block -> its shortened lines.
