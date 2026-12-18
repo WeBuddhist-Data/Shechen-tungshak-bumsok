@@ -1,16 +1,16 @@
 """Write the 20 texts. Only clause numbers are given here: every Tibetan character is sliced from the PDF stream.
-Block spec: 'a-b' one block, a line per clause | '/4' stanzas of 4 | 'p' prose, joined on one line | 'i' a block per clause | '##' printed section heading"""
+Block spec: 'a-b' one block, a line per clause | '/4' stanzas of 4 | 'p' prose, joined on one line | 'i' a block per clause | 'j' first two clauses on one line | '##' printed section heading"""
 import re, sys
 from common import *
 doc = pymupdf.open(PDF); out = stream(doc); t, sty, C = clauses(out)
 assert len(C) == 2230, len(C)
 # (short id used in messages only, English gloss, chapter-0 spec, chapter-1 spec, author slice clause or None)
 T = [
-("01-supplication-prayers", "Supplication Prayers", "", "0 1-9 10-13 14 15-18 19 20-23 24 25 26-31 32 33 34-37 38 39-42 43 44-47 48 49-52 53-56 57-60", None),
+("01-supplication-prayers", "Supplication Prayers", "", "0## 1-9j 10-13 14 15-18 19 20-23 24 25## 26-31 32 33## 34-37 38## 39-42 43## 44-47 48## 49-52 53-56 57-60", None),
 ("02-sutra-of-the-recollection-of-the-three-jewels", "The Sūtra of the Recollection of the Three Jewels", "61 62", "63-69p 70-78p 79-84p 85-93p 94-102p 103-109p 110-118p 119-125p 126-132p 133-143p 144-159/4 160-165", None),
 ("03-praise-of-the-buddha", "Praise of the Buddha", "166", "167-222/4", None),
 ("04-praise-of-the-buddha-gang-tshe-rkang-gnyis", "Praise of the Buddha (Gang tshe rkang gnyis)", "", "223-250/4 251-252p", None),
-("05-offering-ritual-of-the-thirty-five-buddhas", "Offering Ritual of the Thirty-Five Buddhas", "253 254 255-261p", "262 263-267 268 269-272i 273 274-278 279-290/4 291 292-295 296 297-298 299 300-303 304 305 306 307-310 311 312 313", (312, "བཀྲ")),
+("05-offering-ritual-of-the-thirty-five-buddhas", "Offering Ritual of the Thirty-Five Buddhas", "253 254 255-261p", "262 263-267 268 269-270 271-272 273 274-278j 279-290/4 291 292-295 296 297-298 299 300-303 304 305 306 307-310 311 312 313", (312, "བཀྲ")),
 ("06-bodhisattvas-confession-of-downfalls", "The Bodhisattva's Confession of Downfalls", "314", "315-318 319-353i 354-356p 357-359p 360-364p 365-367p 368-370p 371-378p 379-383p 384-387p 388-389p 390-393p 394-397p 398-400p 401-404 405-408 409 410-413 414-417 418-421 422-425 426-429", None),
 ("07-sampa-lhundrup", "The Prayer That Spontaneously Fulfils All Wishes", "430", "431-438 439-445 446-452 453-459 460-466 467-473 474-480 481-487 488-494 495-501 502-508 509-515 516-522 523-529 530-536 537-543 544-550 551-557", None),
 ("08-barche-lamsel", "The Prayer That Removes All Obstacles from the Path", "558", "559 560-566 567-574 575 576-580 581-588 589 590-595 596-603 604 605-608 609-612 613-618 619-626 627 628-631 632-636 637-644 645 646-649 650-653 654-658 659-666 667 668-671 672-675 676-683 684 685-689 690-692 693-695 696-703 704 705-708 709-712 713-717 718-725 726 727-730 731-735 736-743 744 745-750 751-758 759 760-764 765-772 773 774-777 778-785 786 787 788", None),
@@ -24,7 +24,7 @@ T = [
 ("16-aspiration-prayer-for-the-flourishing-of-the-early-translation-teachings", "Aspiration Prayer for the Flourishing of the Early Translation Teachings", "1807 1808 1809 1810-1812p", "1813 1814-1913/4 1914 1915 1916", (1916, "མི་ཕམ")),
 ("17-verses-of-auspiciousness", "Verses of Auspiciousness", "1917", "1918-1920 1921-1992/4 1993 1994", None),
 ("18-supplication-of-vajrasana", "Supplication of Vajrāsana", "1995", "1996-2031/4 2032", (2032, "རྒྱལ་ཁམས་པ")),
-("19-long-life-and-dedication-prayers", "Long Life, Dedication and Aspiration Prayers", "2033", "2034-2037 2038-2041 2042-2045 2046 2047-2051 2052-2059/4 2060 2061-2064 2065-2068 2069 2070-2073 2074-2077 2078-2081 2082-2085 2086-2089p 2090-2093 2094 2095-2098", None),
+("19-long-life-and-dedication-prayers", "Long Life, Dedication and Aspiration Prayers", "2033 2034-2037 2038-2041 2042-2045", "2046## 2047-2051 2052-2059/4 2060 2061-2064 2065-2068 2069 2070-2073 2074-2077 2078-2081 2082-2085 2086-2089p 2090-2093 2094 2095-2098", None),
 ("20-treasury-of-blessings-shakyamuni-ritual", "Treasury of Blessings: A Ritual of Buddha Śākyamuni", "2099 2100", "2101 2102-2105 2106 2107-2110 2111-2112p 2113-2115p 2116-2120 2121-2132/4 2133-2135p 2136 2137-2140 2141-2142p 2143 2144-2147 2148-2150p 2151-2154 2155 2156-2183/4 2184 2185-2187p 2188-2189p 2190-2191 2192-2193p 2194-2196p 2197-2199p 2200-2205p 2206 2207-2208p 2209-2211p 2212 2213-2217p 2218-2219p 2220 2221-2225p 2226-2228p 2229", (2221, None)),
 ]
 # titles come from the book's own contents page
@@ -50,7 +50,7 @@ def tagged(a, b):
 
 def expand(spec):
     for e in spec.split():
-        m = re.match(r"^(\d+)(?:-(\d+))?(/4|p|i|##)?$", e); a = int(m[1]); b = int(m[2] or a); k = m[3]
+        m = re.match(r"^(\d+)(?:-(\d+))?(/4|p|i|j|##)?$", e); a = int(m[1]); b = int(m[2] or a); k = m[3]
         if k == "/4":
             assert (b - a + 1) % 4 == 0, e
             for x in range(a, b + 1, 4): yield x, x + 3, None
@@ -72,9 +72,14 @@ if __name__ == "__main__":
                 assert a == nxt, (slug, a, nxt); nxt = b + 1        # nothing skipped, nothing twice
                 if kind == "##":
                     chapters += 1; ch = chapters; k = 0
-                    body.append(f"## {ch}. {tagged(C[a]['a'], C[a]['b'])} ^{ch}-0"); continue
+                    h = tagged(C[a]["a"], C[a]["b"])
+                    if n + 1 in SMALL_HEADINGS: h = re.sub("</?small>", "", h)
+                    for fn, fid, old, cor in FIXES:
+                        if fn == n + 1 and fid == f"{ch}-0": assert h.count(old) == 1; h = h.replace(old, cor)
+                    body.append(f"## {ch}. {h} ^{ch}-0"); continue
                 k += 1
                 txt = tagged(C[a]["a"], C[b]["b"]) if kind == "p" else "\n".join(tagged(C[x]["a"], C[x]["b"]) for x in range(a, b + 1))
+                if kind == "j": txt = txt.replace("\n", " ", 1)
                 txt = re.sub(r"(?m)^༈\n", "༈ ", txt)            # the mark opens the line that follows it
                 for fn, fid, old, cor in FIXES:
                     if fn == n + 1 and fid == f"{ch}-{k}": assert txt.count(old) == 1; txt = txt.replace(old, cor)
@@ -89,7 +94,7 @@ if __name__ == "__main__":
         last = C[nxt - 1]; endp = out[last["b"] - 1][2] - 3
         fm = ["---", f'title: "{title}"', f'title_in_english: "{en}"', f'author: "{author}"' if author else "author:", "language: Tibetan", "script: Unicode Tibetan", "lang_tag: bo", "file_type: root-text", f"chapters: {chapters or 1}", "verse_id_format: chapter-verse",
               'collection: "རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས"', f'collection_order: "{n+1}"', f'source_pages: "{page}-{endp}"' if endp != page else f'source_pages: "{page}"',
-              f'source_description: "Text layer of 0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས.pdf (112 pages, made with Pages, 15 December 2026), read with 0-INBOX/temp/tungshak-bumsok/scripts. {source_note(n + 1)} Small print (yigchung) is marked with small tags from the printed type size. Title from the contents page."',
+              f'source_description: "Text layer of 0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས.pdf (112 pages, made with Pages, 15 December 2026), read with 0-INBOX/temp/tungshak-bumsok/scripts. {source_note(n + 1)} Small print (yigchung) is marked with small tags from the printed type size.{SMALL_HEADINGS.get(n + 1, "")} Title from the contents page."',
               "bdrc_work_id:", "source:", "license:", "category_id:", "status: 0-raw", "---"]
         open(path, "w", encoding="utf-8", newline="\n").write("\n".join(fm) + f"\n\n# {title}\n\n" + "\n\n".join(body) + "\n")
         print(f"{name} p{page}-{endp} blocks {len(body)}")

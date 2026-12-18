@@ -3,5 +3,6 @@
     "footnote-kinds"
   ],
   "showRibbon": true,
-  "baseFontSizeAction": true
+  "baseFontSizeAction": true,
+  "monospaceFontFamily": "Arial,Qomolangma-Uchen Sarchung"
 }

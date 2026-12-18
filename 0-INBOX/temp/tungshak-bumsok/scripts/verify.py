@@ -80,7 +80,7 @@ for f in files:
                 if b.count(cor) != 1: problems.append(f"{name}: correction missing {m[0]}")
                 b = b.replace(cor, old); fixed += 1
         if b.count("<small>") != b.count("</small>"): problems.append(f"{name}: tags {m[0]}")
-        small = False
+        small = h and int(name[:2]) in SMALL_HEADINGS          # title printed small, now a heading
         for x in re.split(r"(</?small>)", b):
             if x == "<small>": small = True; nsmall += 1
             elif x == "</small>": small = False

@@ -10,13 +10,16 @@ OUT = os.environ.get("TUNGSHAK_OUT") or os.path.join(VAULT, "1-SOURCES", "Text")
 
 # Misprints corrected on the contributor's instruction, 2026-12-18: (text, block, as printed, corrected)
 FIXES = [
-    (1, "1-16", "འཆང་གི་འདེབས", "འཆང་གི་གསོལ་འདེབས"),
+    (1, "5-0", "འཆང་གི་འདེབས", "འཆང་གི་གསོལ་འདེབས"),
     (7, "1-9", "ཚེ་ཚོམ༴", "ཐེ་ཚོམ༴"),
     (7, "1-10", "ཚེ་ཚོམ༴", "ཐེ་ཚོམ༴"),
     (8, "1-53", "དྲངས་པོ།།", "དྲངས་པའོ།།"),
     (17, "0-1", "གཅད་པ་", "བཅད་པ་"),
     (20, "1-39", "ལས་གྱི་", "ལས་ཀྱི་"),
 ]
+# Texts whose headings are small print in the book, made headings on the contributor's instruction, 2026-12-18
+SMALL_HEADINGS = {1: " The six prayer titles, small print in the book, are set as level-2 headings on the contributor's instruction, 2026-12-18.",
+    19: " One prayer title, small print in the book, is set as a level-2 heading on the contributor's instruction, 2026-12-18."}
 def source_note(n):
     f = [x for x in FIXES if x[0] == n]
     if not f: return "Words kept as printed, misprints included."
