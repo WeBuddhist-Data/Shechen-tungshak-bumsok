@@ -18,7 +18,7 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 - `^0-N` is the printed heading and what stands before the recited text; the recited text starts at `^1-1`. Text 10 holds four printed sections, so it has four `##` headings. Texts 1 and 4 have no printed heading. In text 1 the six prayer titles, small print in the book, are `##` headings on the contributor's instruction. In text 19 the one prayer title in small print is a `##` heading too; the three verses before it are `^0-2` to `^0-4`.
 - Line and stanza breaks are editorial: the book runs on without them. The words are as printed, apart from the corrections listed below.
 - File names are the Tibetan titles exactly as on the contents page (final shad included), with the book's order in front and `-bo` behind, on the contributor's instruction (2026-12-18). This is the "native-script filenames" alternative of `1-SOURCES/About Sources.md`; it still has to be declared in the vault annex.
-- In stanzas, joined shads (`།།`) are written with a space (`། །`) on the contributor's instruction. Small print, prose and the closing marks `།། །།` and `། །།` keep the printed form.
+- In stanzas, joined shads (`།།`) are written with a space (`། །`) on the contributor's instruction. Small print and the closing marks `།། །།` and `། །།` keep the printed form. Prose has a single shad, except after a closing particle.
 - Lines the book shortens with `༴` are written in full on the contributor's instruction, in wording printed elsewhere in the same text. `verify.py` turns them back before comparing with the PDF.
 - A short opening mantra or syllable (`ཨེ་མ་ཧོ༔`, `ན་མོ།`, `ཨ།` …) stands on the same line as the first verse line, with a space between, on the contributor's instruction.
 
@@ -52,6 +52,8 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 - 2026-12-18: text 11: the contributor joined `རྒྱ་གར་སྐད་དུ།` and `བོད་སྐད་དུ།` with the titles after them (`^0-2`, `^0-3`). Text 12: the closing mark `། །།` of `^1-25` put back as printed by the contributor. Text 10: block IDs checked, no change needed.
 - 2026-12-18: text 10: `རྒྱ་གར་སྐད་དུ།` and `བོད་སྐད་དུ།` joined with the titles after them (`^1-1`, `^1-2`) on the contributor's instruction.
 - 2026-12-18: text 9: `རྒྱ་གར་སྐད་དུ།` joined with the title after it (`^1-9`) on the contributor's instruction; `^1-10` and `^1-11` stay separate.
+- 2026-12-18: text 2: double shads in the prose made single, except after a closing particle and in the opening mark, on the contributor's instruction (35 shads fewer than printed). The last verse split in two by the contributor (`^1-15`, `^1-16`). Text 9: the double shad at the end of `^1-9` made single. `verify.py` now reports these 36 shads as a difference from the PDF. The set is now 636 blocks (625 segments and 11 headings).
+- 2026-12-18: status document for the 20 texts, their translations and transliterations: `0-INBOX/temp/20-texts-status/20-texts-status.md`.
 
 ## Misprints corrected (the list is in `scripts/common.py`)
 
