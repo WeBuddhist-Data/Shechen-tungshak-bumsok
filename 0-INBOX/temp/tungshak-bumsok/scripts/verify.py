@@ -76,6 +76,8 @@ for f in files:
         else: last[c] = k
         b = re.sub(r"^## \d+\. ", "", b[:m.start()])
         if space_shads(b) != b: problems.append(f"{name}: joined shads in stanza {m[0]}")
+        if not h: b = expand_lines(int(name[:2]), f"{c}-{k}", b, undo=True)      # back to the shortened lines of the book
+        if "༴" in b and not SHORT.get(str(int(name[:2])), {}).get(f"{c}-{k}"): problems.append(f"{name}: shortened line {m[0]}")
         for fn, fid, old, cor in FIXES:                     # undo each recorded correction, then compare with the PDF
             if fn == int(name[:2]) and fid == f"{c}-{k}":
                 if b.count(cor) != 1: problems.append(f"{name}: correction missing {m[0]}")
@@ -102,6 +104,6 @@ for n, (f, (ti, pg)) in enumerate(zip(files, toc), 1):      # file name, title, 
     if not (os.path.basename(f) == f"{n:02}-{ti}-bo.md" and f'\ntitle: "{shad(ti)}"\n' in s and f"\n# {ti}\n" in s and f'\nsource_pages: "{pg}-' in s): problems.append(f"{n:02}: differs from the contents page")
 for f in files:
     for l in open(f, encoding="utf-8").read().split("\n---\n")[0].split("\n"):
-        if re.match(r'(title|author|collection): ".*[^།]"$', l): problems.append(os.path.basename(f)[:2] + ": no final shad: " + l)
+        if re.match(r'(title|author|collection): ".*([^།ག]|ག།)"$', l): problems.append(os.path.basename(f)[:2] + ": final shad: " + l)
 print("contents page entries", len(toc))
 print("problems:", problems or "none")

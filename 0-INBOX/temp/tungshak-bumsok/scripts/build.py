@@ -12,7 +12,7 @@ T = [
 ("04-praise-of-the-buddha-gang-tshe-rkang-gnyis", "Praise of the Buddha (Gang tshe rkang gnyis)", "", "223-250/4 251-252p", None),
 ("05-offering-ritual-of-the-thirty-five-buddhas", "Offering Ritual of the Thirty-Five Buddhas", "253 254 255-261p", "262 263-267 268 269-270 271-272 273 274-278j 279-290/4 291 292-295 296 297-298 299 300-303 304 305 306 307-310 311 312 313", (312, "བཀྲ")),
 ("06-bodhisattvas-confession-of-downfalls", "The Bodhisattva's Confession of Downfalls", "314", "315-318 319 320-335/4 336-338 339-341 342-343 344-351/4 352 353 354-356p 357-359p 360-364p 365-367p 368-370p 371-374p 375-378p 379-383p 384-387p 388-389p 390-393p 394-397p 398-400p 401-404 405-408 409 410-413 414-417 418-421 422-425 426-429", None),
-("07-sampa-lhundrup", "The Prayer That Spontaneously Fulfils All Wishes", "430", "431-438 439-445 446-452 453-459 460-466 467-473 474-480 481-487 488-494 495-501 502-508 509-515 516-522 523-529 530-536 537-543 544-550 551-557", None),
+("07-sampa-lhundrup", "The Prayer That Spontaneously Fulfils All Wishes", "430", "431-438 439-441 442-445 446-448 449-452 453-455 456-459 460-462 463-466 467-469 470-473 474-476 477-480 481-483 484-487 488-490 491-494 495-497 498-501 502-504 505-508 509-511 512-515 516-518 519-522 523-525 526-529 530-532 533-536 537-539 540-543 544-546 547-550 551-553 554-557", None),
 ("08-barche-lamsel", "The Prayer That Removes All Obstacles from the Path", "558", "559 560-566 567-574 575 576-580 581-588 589 590-595 596-603 604 605-608 609-612 613-618 619-626 627 628-631 632-636 637-644 645 646-649 650-653 654-658 659-666 667 668-671 672-675 676-683 684 685-689 690-692 693-695 696-703 704 705-708 709-712 713-717 718-725 726 727-730 731-735 736-743 744 745-750 751-758 759 760-764 765-772 773 774-777 778-785 786 787 788", None),
 ("09-praises-to-tara", "Praises to Tārā", "789", "790-817/4 818 819-821 822 823 824-827 828-911/4 912-913 914-933/4 934-935 936 937-972/4", None),
 ("10-white-parasol-heart-sutra-and-lion-faced-dakini", "White Parasol, Heart Sūtra and Lion-Faced Ḍākinī", "", "973## 974-975 976-977 978 979-981p 982 983-984p 985-987p 988-989p 990-992p 993-1000p 1001-1009p 1010-1027p 1028-1032p 1033-1040p 1041-1043p 1044 1045-1051p 1052-1053p 1054 1055-1056p 1057-1064p 1065-1073p 1074 1075## 1076-1079p 1080 1081-1086 1087 1088 1089 1090-1093p 1094 1095-1102/4 1103 1104## 1105-1140/4 1141-1143 1144 1145## 1146-1149 1150 1151 1152-1157 1158-1161 1162 1163-1166 1167 1168", None),
@@ -83,6 +83,7 @@ if __name__ == "__main__":
                 txt = re.sub(r"(?m)^༈\n", "༈ ", txt)            # the mark opens the line that follows it
                 for fn, fid, old, cor in FIXES:
                     if fn == n + 1 and fid == f"{ch}-{k}": assert txt.count(old) == 1; txt = txt.replace(old, cor)
+                txt = expand_lines(n + 1, f"{ch}-{k}", txt)
                 body.append(f"{space_shads(txt)} ^{ch}-{k}")
         tot += len(body)
         assert C[first]["p"] - 3 == page, (slug, C[first]["p"] - 3, page)      # starts on the page the contents page gives
@@ -94,7 +95,7 @@ if __name__ == "__main__":
         last = C[nxt - 1]; endp = out[last["b"] - 1][2] - 3
         fm = ["---", f'title: "{shad(title)}"', f'title_in_english: "{en}"', f'author: "{shad(author)}"' if author else "author:", "language: Tibetan", "script: Unicode Tibetan", "lang_tag: bo", "file_type: root-text", f"chapters: {chapters or 1}", "verse_id_format: chapter-verse",
               'collection: "རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས།"', f'collection_order: "{n+1}"', f'source_pages: "{page}-{endp}"' if endp != page else f'source_pages: "{page}"',
-              f'source_description: "Text layer of 0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས.pdf (112 pages, made with Pages, 15 December 2026), read with 0-INBOX/temp/tungshak-bumsok/scripts. {source_note(n + 1)} Small print (yigchung) is marked with small tags from the printed type size.{SMALL_HEADINGS.get(n + 1, "")} Title from the contents page."',
+              f'source_description: "Text layer of 0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས.pdf (112 pages, made with Pages, 15 December 2026), read with 0-INBOX/temp/tungshak-bumsok/scripts. {source_note(n + 1)}{full_note(n + 1)} Small print (yigchung) is marked with small tags from the printed type size.{SMALL_HEADINGS.get(n + 1, "")} Title from the contents page."',
               "bdrc_work_id:", "source:", "license:", "category_id:", "status: 0-raw", "---"]
         open(path, "w", encoding="utf-8", newline="\n").write("\n".join(fm) + f"\n\n# {title}\n\n" + "\n\n".join(body) + "\n")
         print(f"{name} p{page}-{endp} blocks {len(body)}")

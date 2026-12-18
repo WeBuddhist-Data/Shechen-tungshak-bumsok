@@ -19,6 +19,7 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 - Line and stanza breaks are editorial: the book runs on without them. The words are as printed, apart from the corrections listed below.
 - File names are the Tibetan titles exactly as on the contents page (final shad included), with the book's order in front and `-bo` behind, on the contributor's instruction (2026-12-18). This is the "native-script filenames" alternative of `1-SOURCES/About Sources.md`; it still has to be declared in the vault annex.
 - In stanzas, joined shads (`།།`) are written with a space (`། །`) on the contributor's instruction. Small print and prose keep the printed form.
+- Lines the book shortens with `༴` are written in full on the contributor's instruction, in wording printed elsewhere in the same text. `verify.py` turns them back before comparing with the PDF.
 
 ## Scripts
 
@@ -38,7 +39,10 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 - 2026-12-18: text 6: two misprints corrected on the contributor's instruction (listed below).
 - 2026-12-18: text 6: the contributor regrouped six homage lines and the two long ones (3, 3, 2) and split `ལས་ཀྱི་སྒྲིབ་པ་གང་གིས་…` in two; blocks renumbered (`^1-1` to `^1-34`). The set is now 601 blocks.
 - 2026-12-18: joined shads separated in 15 stanza lines (texts 1, 3, 6, 9, 10, 12, 19).
-- 2026-12-18: final shad added to 25 Tibetan titles and names in the properties: `collection` in all 20 files, `author` in 5, 16, 18 and 20, `title` in 5. The file name and top heading of text 5 stay as on the contents page, without a shad.
+- 2026-12-18: final shad added to 25 Tibetan titles and names in the properties: `collection` in all 20 files, `author` in 5, 16, 18 and 20, `title` in 5.
+- 2026-12-18: rule from the contributor: no shad after a title or name that ends in the letter ག. The shad on the `title` of text 5 (`…མཆོད་ཆོག`) was taken off again, as on the contents page.
+- 2026-12-18: 66 shortened lines written in full: text 7 (44), text 8 (1), text 16 (21). The lists are in `scripts/common.py`.
+- 2026-12-18: text 7: its 17 seven-line segments split into three and four lines on the contributor's instruction; blocks renumbered (`^1-1` to `^1-35`). The set is now 618 blocks.
 
 ## Misprints corrected (the list is in `scripts/common.py`)
 
@@ -47,8 +51,8 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 | 01 | `^5-0` | `འཆང་གི་འདེབས` | `འཆང་གི་གསོལ་འདེབས` |
 | 06 | `^1-1` | `དགེ་འདུན་ལ་སྐྱབས་སུ་མཆིས་འོ` | `དགེ་འདུན་ལ་སྐྱབས་སུ་མཆིའོ` |
 | 06 | `^1-3` | `ཀླུ་དབང་གི་རྒྱལ་པོ་ལ་ཕྱག་འཚར་ལོ` | `ཀླུ་དབང་གི་རྒྱལ་པོ་ལ་ཕྱག་འཚལ་ལོ` |
-| 07 | `^1-9` | `ཚེ་ཚོམ༴` | `ཐེ་ཚོམ༴` |
-| 07 | `^1-10` | `ཚེ་ཚོམ༴` | `ཐེ་ཚོམ༴` |
+| 07 | `^1-16` | `ཚེ་ཚོམ༴` | `ཐེ་ཚོམ༴` |
+| 07 | `^1-18` | `ཚེ་ཚོམ༴` | `ཐེ་ཚོམ༴` |
 | 08 | `^1-53` | `དྲངས་པོ།།` | `དྲངས་པའོ།།` |
 | 10 | `^3-3` | `སྲུང་དུ་གསོལ༎` | `སྲུང་དུ་གསོལ། །` |
 | 17 | `^0-1` | `གཅད་པ་` | `བཅད་པ་` |
