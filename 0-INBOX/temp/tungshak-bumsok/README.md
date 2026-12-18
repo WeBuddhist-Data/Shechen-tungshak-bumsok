@@ -33,6 +33,7 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 - 2026-12-18: text 1: six prayer titles made `##` headings and its blocks renumbered (`^1-1` to `^6-3`); the contributor's own joined first line kept.
 - 2026-12-18: text 19: one prayer title made a `##` heading and its blocks renumbered (`^0-1` to `^1-15`).
 - 2026-12-18: text 5: the contributor joined the lines of ཚད་མེད་བཞི into two blocks and `ཨ།` with the line after it; blocks renumbered (`^1-1` to `^1-23`). The set is now 623 blocks.
+- 2026-12-18: text 6: 32 of the homage lines to the thirty-five buddhas grouped in stanzas of four on the contributor's instruction; blocks renumbered (`^1-1` to `^1-32`). The set is now 599 blocks.
 
 ## Misprints corrected (the list is in `scripts/common.py`)
 
