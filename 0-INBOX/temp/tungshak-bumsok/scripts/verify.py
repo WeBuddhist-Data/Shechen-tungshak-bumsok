@@ -75,6 +75,7 @@ for f in files:
         elif k != last.get(c, 0) + 1: problems.append(f"{name}: id order {m[0]}")
         else: last[c] = k
         b = re.sub(r"^## \d+\. ", "", b[:m.start()])
+        if space_shads(b) != b: problems.append(f"{name}: joined shads in stanza {m[0]}")
         for fn, fid, old, cor in FIXES:                     # undo each recorded correction, then compare with the PDF
             if fn == int(name[:2]) and fid == f"{c}-{k}":
                 if b.count(cor) != 1: problems.append(f"{name}: correction missing {m[0]}")
@@ -98,6 +99,9 @@ else:
 toc = [(m[1].replace("༌", "་").strip(), m[2]) for m in (re.match(r"^(.*?)[་༌]{6,}\s*(\d+)\s*$", l) for l in doc[2].get_text().splitlines()) if m]
 for n, (f, (ti, pg)) in enumerate(zip(files, toc), 1):      # file name, title, heading and page = contents page
     s = open(f, encoding="utf-8").read()
-    if not (os.path.basename(f) == f"{n:02}-{ti}-bo.md" and f'\ntitle: "{ti}"\n' in s and f"\n# {ti}\n" in s and f'\nsource_pages: "{pg}-' in s): problems.append(f"{n:02}: differs from the contents page")
+    if not (os.path.basename(f) == f"{n:02}-{ti}-bo.md" and f'\ntitle: "{shad(ti)}"\n' in s and f"\n# {ti}\n" in s and f'\nsource_pages: "{pg}-' in s): problems.append(f"{n:02}: differs from the contents page")
+for f in files:
+    for l in open(f, encoding="utf-8").read().split("\n---\n")[0].split("\n"):
+        if re.match(r'(title|author|collection): ".*[^།]"$', l): problems.append(os.path.basename(f)[:2] + ": no final shad: " + l)
 print("contents page entries", len(toc))
 print("problems:", problems or "none")

@@ -11,7 +11,7 @@ T = [
 ("03-praise-of-the-buddha", "Praise of the Buddha", "166", "167-222/4", None),
 ("04-praise-of-the-buddha-gang-tshe-rkang-gnyis", "Praise of the Buddha (Gang tshe rkang gnyis)", "", "223-250/4 251-252p", None),
 ("05-offering-ritual-of-the-thirty-five-buddhas", "Offering Ritual of the Thirty-Five Buddhas", "253 254 255-261p", "262 263-267 268 269-270 271-272 273 274-278j 279-290/4 291 292-295 296 297-298 299 300-303 304 305 306 307-310 311 312 313", (312, "བཀྲ")),
-("06-bodhisattvas-confession-of-downfalls", "The Bodhisattva's Confession of Downfalls", "314", "315-318 319 320-351/4 352 353 354-356p 357-359p 360-364p 365-367p 368-370p 371-378p 379-383p 384-387p 388-389p 390-393p 394-397p 398-400p 401-404 405-408 409 410-413 414-417 418-421 422-425 426-429", None),
+("06-bodhisattvas-confession-of-downfalls", "The Bodhisattva's Confession of Downfalls", "314", "315-318 319 320-335/4 336-338 339-341 342-343 344-351/4 352 353 354-356p 357-359p 360-364p 365-367p 368-370p 371-374p 375-378p 379-383p 384-387p 388-389p 390-393p 394-397p 398-400p 401-404 405-408 409 410-413 414-417 418-421 422-425 426-429", None),
 ("07-sampa-lhundrup", "The Prayer That Spontaneously Fulfils All Wishes", "430", "431-438 439-445 446-452 453-459 460-466 467-473 474-480 481-487 488-494 495-501 502-508 509-515 516-522 523-529 530-536 537-543 544-550 551-557", None),
 ("08-barche-lamsel", "The Prayer That Removes All Obstacles from the Path", "558", "559 560-566 567-574 575 576-580 581-588 589 590-595 596-603 604 605-608 609-612 613-618 619-626 627 628-631 632-636 637-644 645 646-649 650-653 654-658 659-666 667 668-671 672-675 676-683 684 685-689 690-692 693-695 696-703 704 705-708 709-712 713-717 718-725 726 727-730 731-735 736-743 744 745-750 751-758 759 760-764 765-772 773 774-777 778-785 786 787 788", None),
 ("09-praises-to-tara", "Praises to Tārā", "789", "790-817/4 818 819-821 822 823 824-827 828-911/4 912-913 914-933/4 934-935 936 937-972/4", None),
@@ -83,7 +83,7 @@ if __name__ == "__main__":
                 txt = re.sub(r"(?m)^༈\n", "༈ ", txt)            # the mark opens the line that follows it
                 for fn, fid, old, cor in FIXES:
                     if fn == n + 1 and fid == f"{ch}-{k}": assert txt.count(old) == 1; txt = txt.replace(old, cor)
-                body.append(f"{txt} ^{ch}-{k}")
+                body.append(f"{space_shads(txt)} ^{ch}-{k}")
         tot += len(body)
         assert C[first]["p"] - 3 == page, (slug, C[first]["p"] - 3, page)      # starts on the page the contents page gives
         author = ""
@@ -92,8 +92,8 @@ if __name__ == "__main__":
             pat = {5: r"བཀྲ་ཤིས་དཔལ་འབྱོར", 16: r"མི་ཕམ་འཇམ་དབྱངས་རྣམ་རྒྱལ་རྒྱ་མཚོ", 18: r"རྒྱལ་ཁམས་པ་མངྒ་ལ", 20: r"མི་ཕམ་འཇམ་དབྱངས་རྣམ་རྒྱལ་རྒྱ་མཚོ"}[n + 1]
             author = re.search(pat, full)[0]
         last = C[nxt - 1]; endp = out[last["b"] - 1][2] - 3
-        fm = ["---", f'title: "{title}"', f'title_in_english: "{en}"', f'author: "{author}"' if author else "author:", "language: Tibetan", "script: Unicode Tibetan", "lang_tag: bo", "file_type: root-text", f"chapters: {chapters or 1}", "verse_id_format: chapter-verse",
-              'collection: "རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས"', f'collection_order: "{n+1}"', f'source_pages: "{page}-{endp}"' if endp != page else f'source_pages: "{page}"',
+        fm = ["---", f'title: "{shad(title)}"', f'title_in_english: "{en}"', f'author: "{shad(author)}"' if author else "author:", "language: Tibetan", "script: Unicode Tibetan", "lang_tag: bo", "file_type: root-text", f"chapters: {chapters or 1}", "verse_id_format: chapter-verse",
+              'collection: "རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས།"', f'collection_order: "{n+1}"', f'source_pages: "{page}-{endp}"' if endp != page else f'source_pages: "{page}"',
               f'source_description: "Text layer of 0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས.pdf (112 pages, made with Pages, 15 December 2026), read with 0-INBOX/temp/tungshak-bumsok/scripts. {source_note(n + 1)} Small print (yigchung) is marked with small tags from the printed type size.{SMALL_HEADINGS.get(n + 1, "")} Title from the contents page."',
               "bdrc_work_id:", "source:", "license:", "category_id:", "status: 0-raw", "---"]
         open(path, "w", encoding="utf-8", newline="\n").write("\n".join(fm) + f"\n\n# {title}\n\n" + "\n\n".join(body) + "\n")

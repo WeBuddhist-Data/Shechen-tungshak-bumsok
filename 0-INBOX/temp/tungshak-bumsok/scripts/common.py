@@ -11,9 +11,12 @@ OUT = os.environ.get("TUNGSHAK_OUT") or os.path.join(VAULT, "1-SOURCES", "Text")
 # Misprints corrected on the contributor's instruction, 2026-12-18: (text, block, as printed, corrected)
 FIXES = [
     (1, "5-0", "འཆང་གི་འདེབས", "འཆང་གི་གསོལ་འདེབས"),
+    (6, "1-1", "དགེ་འདུན་ལ་སྐྱབས་སུ་མཆིས་འོ", "དགེ་འདུན་ལ་སྐྱབས་སུ་མཆིའོ"),
+    (6, "1-3", "ཀླུ་དབང་གི་རྒྱལ་པོ་ལ་ཕྱག་འཚར་ལོ", "ཀླུ་དབང་གི་རྒྱལ་པོ་ལ་ཕྱག་འཚལ་ལོ"),
     (7, "1-9", "ཚེ་ཚོམ༴", "ཐེ་ཚོམ༴"),
     (7, "1-10", "ཚེ་ཚོམ༴", "ཐེ་ཚོམ༴"),
     (8, "1-53", "དྲངས་པོ།།", "དྲངས་པའོ།།"),
+    (10, "3-3", "སྲུང་དུ་གསོལ༎", "སྲུང་དུ་གསོལ། །"),
     (17, "0-1", "གཅད་པ་", "བཅད་པ་"),
     (20, "1-39", "ལས་གྱི་", "ལས་ཀྱི་"),
 ]
@@ -24,6 +27,15 @@ def source_note(n):
     f = [x for x in FIXES if x[0] == n]
     if not f: return "Words kept as printed, misprints included."
     return "Words kept as printed, except misprints corrected on the contributor's instruction, 2026-12-18 (block: printed > corrected): " + "; ".join(f"{i}: {a} > {b}" for _, i, a, b in f) + "."
+
+def space_shads(txt):
+    """In a stanza (two lines or more) joined shads are separated, on the contributor's instruction, 2026-12-18. Small print is left as it is."""
+    L = txt.split("\n")
+    return txt if len(L) < 2 else "\n".join(l if "<small>" in l else re.sub("།(?=།)", "། ", l) for l in L)
+
+def shad(name):
+    """Tibetan titles and names in the properties end with a shad, on the contributor's instruction, 2026-12-18."""
+    return name if not name or name.endswith("།") else name + "།"
 
 def stream(doc):
     S = []

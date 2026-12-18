@@ -18,6 +18,7 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 - `^0-N` is the printed heading and what stands before the recited text; the recited text starts at `^1-1`. Text 10 holds four printed sections, so it has four `##` headings. Texts 1 and 4 have no printed heading. In text 1 the six prayer titles, small print in the book, are `##` headings on the contributor's instruction. In text 19 the one prayer title in small print is a `##` heading too; the three verses before it are `^0-2` to `^0-4`.
 - Line and stanza breaks are editorial: the book runs on without them. The words are as printed, apart from the corrections listed below.
 - File names are the Tibetan titles exactly as on the contents page (final shad included), with the book's order in front and `-bo` behind, on the contributor's instruction (2026-12-18). This is the "native-script filenames" alternative of `1-SOURCES/About Sources.md`; it still has to be declared in the vault annex.
+- In stanzas, joined shads (`།།`) are written with a space (`། །`) on the contributor's instruction. Small print and prose keep the printed form.
 
 ## Scripts
 
@@ -34,15 +35,22 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 - 2026-12-18: text 19: one prayer title made a `##` heading and its blocks renumbered (`^0-1` to `^1-15`).
 - 2026-12-18: text 5: the contributor joined the lines of ཚད་མེད་བཞི into two blocks and `ཨ།` with the line after it; blocks renumbered (`^1-1` to `^1-23`). The set is now 623 blocks.
 - 2026-12-18: text 6: 32 of the homage lines to the thirty-five buddhas grouped in stanzas of four on the contributor's instruction; blocks renumbered (`^1-1` to `^1-32`). The set is now 599 blocks.
+- 2026-12-18: text 6: two misprints corrected on the contributor's instruction (listed below).
+- 2026-12-18: text 6: the contributor regrouped six homage lines and the two long ones (3, 3, 2) and split `ལས་ཀྱི་སྒྲིབ་པ་གང་གིས་…` in two; blocks renumbered (`^1-1` to `^1-34`). The set is now 601 blocks.
+- 2026-12-18: joined shads separated in 15 stanza lines (texts 1, 3, 6, 9, 10, 12, 19).
+- 2026-12-18: final shad added to 25 Tibetan titles and names in the properties: `collection` in all 20 files, `author` in 5, 16, 18 and 20, `title` in 5. The file name and top heading of text 5 stay as on the contents page, without a shad.
 
 ## Misprints corrected (the list is in `scripts/common.py`)
 
 | File | Block | Printed | Corrected |
 |---|---|---|---|
 | 01 | `^5-0` | `འཆང་གི་འདེབས` | `འཆང་གི་གསོལ་འདེབས` |
+| 06 | `^1-1` | `དགེ་འདུན་ལ་སྐྱབས་སུ་མཆིས་འོ` | `དགེ་འདུན་ལ་སྐྱབས་སུ་མཆིའོ` |
+| 06 | `^1-3` | `ཀླུ་དབང་གི་རྒྱལ་པོ་ལ་ཕྱག་འཚར་ལོ` | `ཀླུ་དབང་གི་རྒྱལ་པོ་ལ་ཕྱག་འཚལ་ལོ` |
 | 07 | `^1-9` | `ཚེ་ཚོམ༴` | `ཐེ་ཚོམ༴` |
 | 07 | `^1-10` | `ཚེ་ཚོམ༴` | `ཐེ་ཚོམ༴` |
 | 08 | `^1-53` | `དྲངས་པོ།།` | `དྲངས་པའོ།།` |
+| 10 | `^3-3` | `སྲུང་དུ་གསོལ༎` | `སྲུང་དུ་གསོལ། །` |
 | 17 | `^0-1` | `གཅད་པ་` | `བཅད་པ་` |
 | 20 | `^1-39` | `ལས་གྱི་` | `ལས་ཀྱི་` |
 
