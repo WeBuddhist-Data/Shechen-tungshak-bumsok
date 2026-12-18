@@ -3,12 +3,13 @@
 segment_tibetan.py — segment a Tibetan liturgical text into chantable units.
 
   stanzas : groups of verse lines, 4 by default, 3 / 5 (rarely 6) when the
-            sense, a refrain, a meter change or the run length demands it
-  prose   : chanted prose regrouped into ~35-syllable segments that end on a
-            clause boundary (shad), never mid-word. 30-40 syllables is a hard
-            limit: a shorter segment is produced only when the whole prose run
-            between two barriers (heading, rubric, stanza, mantra) is shorter,
-            or for a line flagged as a possible rubric
+            sense, a refrain, a meter change or the run length demands it;
+            a 7-line verse that ends in a refrain is 3 + 4, an 8-line one 4 + 4
+  prose   : chanted prose cut between whole sentences and clauses, about 25-70
+            syllables (--prose sense, the default), or into ~35-syllable breaths
+            with a hard 30-40 limit (--prose breath)
+  openers : ཨེ་མ་ཧོ༔ ཧཱུྃ༔ ན་མོ། ཨོཾ་སྭསྟི། … standing alone before a verse go on its
+            first line, after a space
   embeds  : blocks made only of transclusion lines (![[…]]), such as an
             aligned Sanskrit root, are not barriers: each travels with the
             block it stood above and is re-emitted above the segment that
@@ -18,11 +19,16 @@ segment_tibetan.py — segment a Tibetan liturgical text into chantable units.
             verse or prose line (ལན་གསུམ།) stays on that line, in <small>
 
 Subcommands
-  segment <in.md> [--out OUT] [--report TSV] [--map TSV] [--target 35]
-          [--min 30] [--max 40] [--auto-small]
-  verify  <in.md> <out.md>      no-loss check: same Tibetan character stream
-  eval    <gold.md>             re-segment a hand-segmented file's verse and
-                                score boundary agreement against it
+  segment  <in.md> [--out OUT] [--report TSV] [--map TSV] [--prose sense|breath]
+           [--target 35] [--min 30] [--max 40] [--auto-small] [--regroup]
+           [--keep-shads]        segment a text that is not grouped yet
+  renumber <in.md> (--out OUT | --in-place) [--map TSV]
+                                 after hand edits: keep every segment as it is,
+                                 renew the block IDs only
+  verify   <in.md> <out.md> [--changes TSV]
+                                 no-loss check: same Tibetan character stream
+  eval     <gold.md>             re-segment a hand-segmented file's verse and
+                                 score boundary agreement against it
 
 Standard library only. Python 3.8+.
 """
@@ -104,8 +110,30 @@ def head(text, n=2):
     return "་".join(s[:n]) if s else ""
 
 
+# the mark that opens a title (༈) or a recited text (༄༅། །): it belongs to the line
+# it stands on, is not counted, and always begins a new segment
+HEAD_MARK = re.compile(r"^\s*(?:༄༅[།༎\s]*|༈\s*)")
+# an exclamation or seed syllable that opens a verse: it stands on the first verse line
+OPENER = re.compile(
+    r"^(?:ཀྱེ་ཀྱེ|ཀྱེ|ཀྱཻ|ཨེ་མ་ཧོ|ཨེ་མ|ཨ་ལ་ལ|བྷོ|ཨ|ན་མོ|ན་མཿ|ཧཱུྃ|ཧཱུཾ|ཧཱུྂ|ཧྲཱིཿ|ཧྲཱི|ཨཱཿ|"
+    r"(?:ཨོཾ|ཨོྃ|ༀ)(?:་?སྭསྟི|་?ཨཱཿ་?ཧཱུ[ྃཾྂ])?|སྭསྟི)་?[།༔]+\s*")
+
+
+def bare(text):
+    """The line without tags, opening mark and opening exclamation: what its meter is."""
+    t = HEAD_MARK.sub("", TAG.sub("", text)).strip()
+    rest = OPENER.sub("", t, count=1)
+    return rest if TIB_LETTER.search(rest) else t
+
+
+def meter_of(text):
+    return syllables(bare(text))
+
+
 def is_mantra(text):
     t = TAG.sub("", text)
+    if re.match(r"^(?:(?:ཛ་ཡ་){2}|ན་?མཿ)", HEAD_MARK.sub("", t).strip()):
+        return True
     letters = TIB_LETTER.findall(t)
     if len(letters) < 4:
         return False
@@ -134,7 +162,7 @@ def strip_id(line):
     return line.rstrip(), None
 
 
-VERSE_END = re.compile(r"(?:།\s*།|[གཀ]\s*།|༔|།༑|(?<=[ཀ-ྼ])(?<!ཱ)ཿ)\s*$")
+VERSE_END = re.compile(r"(?:།\s*།|[གཀ]\s*།|[གཀ][ི-ྼ]\s+།|༔|།༑|(?<=[ཀ-ྼ])(?<!ཱ)ཿ)\s*$")
 
 
 def split_trailing_small(text):
@@ -193,10 +221,13 @@ def explode_runon(text):
 
 # the prose range, as a hard limit; cmd_segment overrides it from the CLI
 LIMITS = {"target": 35, "min": 30, "max": 40}
+# prose cut by sense (the default): a soft range, never a reason to cut inside a clause
+SENSE = {"target": 48, "min": 25, "max": 70}
 
 # ---------------------------------------------------------------- parsing
 class Unit:
-    __slots__ = ("kind", "text", "small", "sep", "old", "block", "flags", "force_break", "chapter", "pre")
+    __slots__ = ("kind", "text", "small", "sep", "old", "block", "flags", "force_break", "chapter", "pre",
+                 "start", "own", "litany")
 
     def __init__(self, kind, text, old, block, chapter, small=""):
         self.kind = kind          # verse | prose | mantra | rubric | heading | raw
@@ -209,11 +240,14 @@ class Unit:
         self.flags = []
         self.force_break = bool(small)
         self.pre = []             # transclusion lines that stood above this unit
+        self.start = False        # always begins a segment (༈ / ༄༅ lines)
+        self.own = False          # always a segment of its own (homage, title formula)
+        self.litany = False       # a line of a same-ending litany of uneven length
 
 
 EMBED_LINE = re.compile(r"^\s*!\[\[[^\]]+\]\]\s*$")
 # a mantra opening inside a prose line: …སྔགས་ལ། ཏདྱཐཱ། ག་ཏེ་ག་ཏེ…
-MANTRA_START = re.compile(r"(?<=[།\s])\s*(?=(?:ཏདྱཱ?ཐཱ?|ཨོཾ|ཨོྃ)[་།])")
+MANTRA_START = re.compile(r"(?<=[།\s])\s*(?=(?:ཏདྱཱ?་?ཐཱ?|ཨོཾ|ཨོྃ)[་།])")
 
 
 def split_mantra_tail(text):
@@ -222,6 +256,10 @@ def split_mantra_tail(text):
     if not m:
         return text, ""
     pre, man = text[: m.start()], text[m.start():]
+    if OPENER.match(man) and not is_mantra(OPENER.sub("", man, count=1)):
+        return text, ""           # ཨོཾ་སྭསྟི། + a Tibetan verse line is not a mantra
+    if not syllables(HEAD_MARK.sub("", pre)):
+        return text, ""           # only an opening mark stands before it
     if not pre.strip() or syllables(pre) < 1:
         return text, ""
     return pre, man
@@ -377,37 +415,145 @@ def parse(path, auto_small=False):
             else:
                 flag = None
             plain = TAG.sub("", body_txt).strip()
-            n = syllables(plain)
-            if "ann-mantra" in body_txt or is_mantra(plain) or MANTRA_START.search(" " + plain):
+            core = bare(plain)
+            n = syllables(core)
+            if "ann-mantra" in body_txt or is_mantra(core) or MANTRA_START.search(" " + core):
                 kind = "mantra"
             elif VERSE_END.search(plain) and 4 <= n <= 25:
                 kind = "verse"
             else:
                 kind = "prose"
             u = Unit(kind, body_txt.strip(), bid, bi, chapter, small)
+            u.start = bool(HEAD_MARK.match(plain))
+            if "༴" in plain:
+                u.flags.append("abbreviated")
             u.sep = re.search(r"\s*$", body_txt).group() if small else ""
             if flag:
                 u.flags.append(flag)
             units.append(u)
     units = attach_embeds(units)
     units = _join_om(units)
+    units = _join_openers(units)
+    units = _join_mantras(units)
+    _mark_litany(units)
     _promote_verse(units)
     _demote_ametrical(units)
     _mark_rubric_candidates(units, auto_small)
+    _suggest_headings(units)
     return fm, units
+
+
+TITLE_FORMULA = re.compile(r"^(?:རྒྱ་གར་|བོད་|རྒྱ་ནག་)སྐད་དུ།")
+HOMAGE = re.compile(r"^ན་མོ་[^།༔]+[།༔]+\s*།?$")
+MANTRA_END = re.compile(r"(?:སྭཱ་?ཧཱ|སྭཱཧཱ|ཧཱུ[ྃཾྂ]|ཕཊ|ཧོཿ?|ཛཿ|ཨཱཿ|ཧྲཱིཿ)[་།༔\s]*$")
+
+
+def _join_openers(units):
+    """Lines that belong to the line after them are put on it, with a space:
+    a lone opening mark, an exclamation before a verse line (ཨེ་མ་ཧོ༔ ཧཱུྃ༔ ན་མོ།),
+    and རྒྱ་གར་སྐད་དུ། / བོད་སྐད་དུ། before the title it announces."""
+    out, i = [], 0
+    while i < len(units):
+        u = units[i]
+        nxt = units[i + 1] if i + 1 < len(units) else None
+        if nxt is not None and u.kind in ("prose", "verse", "mantra") and not u.small \
+                and nxt.chapter == u.chapter and not nxt.start:
+            t = TAG.sub("", u.text).strip()
+            core = HEAD_MARK.sub("", t).strip()
+            mark = bool(HEAD_MARK.match(t)) and not syllables(core)
+            opener = bool(core) and OPENER.fullmatch(core) is not None
+            formula = TITLE_FORMULA.match(core) is not None and syllables(core) <= 4
+            if (mark and nxt.kind in ("prose", "verse", "mantra", "rubric")) \
+                    or (opener and nxt.kind == "verse") \
+                    or (formula and nxt.kind in ("prose", "verse", "mantra")):
+                nxt.text = u.text.rstrip() + " " + nxt.text.lstrip()
+                nxt.pre = u.pre + nxt.pre
+                nxt.start = nxt.start or u.start or opener
+                if opener:
+                    nxt.flags.append("opener-joined")
+                if formula:
+                    nxt.kind = "prose"
+                i += 1
+                continue
+        out.append(u)
+        i += 1
+    for u in out:
+        if u.kind in ("prose", "verse", "mantra"):
+            core = HEAD_MARK.sub("", TAG.sub("", u.text)).strip()
+            if TITLE_FORMULA.match(core) or core.startswith("བམ་པོ་") or (
+                    HOMAGE.match(core) and syllables(core) <= 12):
+                u.own, u.kind = True, "prose"
+    return out
+
+
+def _join_mantras(units):
+    """One mantra written on several lines is one segment: ཏདྱ་ཐཱ། stays on the line it
+    introduces, and lines run on until one closes with སྭཱ་ཧཱ / ཧཱུྃ / ཕཊ."""
+    out = []
+    for u in units:
+        p = out[-1] if out else None
+        if (p is not None and p.kind == "mantra" and u.kind in ("prose", "verse") and not u.start
+                and p.chapter == u.chapter and not p.small):
+            t = TAG.sub("", u.text)
+            if re.search(r"ཏདྱཱ?་?ཐཱ?[་།\s]*$", TAG.sub("", p.text)) or (
+                    not MANTRA_END.search(TAG.sub("", p.text)) and syllables(t) >= 3
+                    and len(SKT.findall(t)) / syllables(t) >= 0.2):
+                u.kind = "mantra"
+        if (p is not None and p.kind == u.kind == "mantra" and p.chapter == u.chapter and not u.start
+                and not p.small and not MANTRA_END.search(TAG.sub("", p.text))
+                and syllables(p.text) + syllables(u.text) <= 2 * LIMITS["max"]):
+            short = syllables(HEAD_MARK.sub("", p.text.split("\n")[-1])) <= 3
+            p.text += (" " if short else "\n") + u.text
+            p.small, p.sep, p.force_break = u.small, u.sep, u.force_break
+            p.flags.append("mantra-joined")
+            continue
+        out.append(u)
+    return out
+
+
+def _mark_litany(units):
+    """Three or more lines in a row with one ending (…ལ་ཕྱག་འཚལ་ལོ། …སྐྱབས་སུ་མཆིའོ།
+    …གྱུར་ཅིག།) but no common meter are a litany: they keep their lines and are
+    grouped by count and breath, and are not run together as prose."""
+    i, n = 0, len(units)
+    while i < n:
+        if units[i].kind != "verse":
+            i += 1
+            continue
+        key, j = tail(units[i].text, 2), i + 1
+        while j < n and units[j].kind == "verse" and units[j].chapter == units[i].chapter \
+                and not units[j].start and tail(units[j].text, 2) == key:
+            j += 1
+        m = [meter_of(u.text) for u in units[i:j]]
+        if j - i >= 3 and max(m) - min(m) >= 2 \
+                and collections.Counter(m).most_common(1)[0][1] < 0.6 * len(m):
+            for u in units[i:j]:
+                u.litany = True
+        i = j
 
 
 def _promote_verse(units):
     """A line with a single shad inside a verse run, of the run's meter, is verse."""
     for i, u in enumerate(units):
-        if u.kind != "prose":
+        if u.kind == "mantra" and 0 < i < len(units) - 1:
+            # a Tibetan verse line that names a mantra (ཕྱག་འཚལ་ཏུཏྟཱ་ར་ཧཱུཾ་ཡི་གེ །)
+            a, b, k = units[i - 1], units[i + 1], meter_of(u.text)
+            if a.kind == b.kind == "verse" and "\n" not in u.text and not u.start \
+                    and abs(k - meter_of(a.text)) <= 1 and abs(k - meter_of(b.text)) <= 1 \
+                    and not MANTRA_START.search(" " + bare(u.text)) and not MANTRA_END.search(u.text):
+                u.kind = "verse"
+                u.flags.append("verse-with-mantra-words")
+        if u.kind != "prose" or u.own:
             continue
-        n = syllables(u.text)
+        n = meter_of(u.text)
         nb = [units[j] for j in (i - 2, i - 1, i + 1, i + 2) if 0 <= j < len(units)]
-        vs = [syllables(x.text) for x in nb if x.kind == "verse"]
+        vs = [meter_of(x.text) for x in nb if x.kind == "verse" and not x.litany]
         if len(vs) >= 2 and any(abs(n - v) <= 1 for v in vs) and n <= 25 and re.search(r"[།ག]\s*$", u.text):
             prev_v = i > 0 and units[i - 1].kind == "verse"
             next_v = i + 1 < len(units) and units[i + 1].kind == "verse"
+            if u.start:           # a title before the verse is not a verse line
+                prev_v = False
+                next_v = next_v and "༄༅" in u.text and not units[i + 1].start
             if prev_v or next_v:
                 u.kind = "verse"
                 u.flags.append("verse-single-shad")
@@ -422,17 +568,26 @@ def _demote_ametrical(units):
             i += 1
             continue
         j = i
-        while j < n and units[j].kind == "verse":
+        if units[i].litany:
+            i += 1
+            continue
+        while j < n and units[j].kind == "verse" and not units[j].litany and (j == i or not units[j].start):
             j += 1
         run = units[i:j]
-        m = [syllables(u.text) for u in run]
+        m = [meter_of(u.text) for u in run]
         prose_near = (i > 0 and units[i - 1].kind == "prose") or (j < n and units[j].kind == "prose")
         if len(run) == 1 or (len(run) == 2 and prose_near):
             # a lone '…གྱུར་ཅིག །' between prose sentences is the end of a sentence
             for u in run:
                 u.kind = "prose"
                 u.flags.append("ametrical")
-        elif len(run) <= 6 and max(m) - min(m) >= 3:
+        elif max(m) - min(m) >= 3 and len(run) <= (8 if prose_near else 6):
+            for u in run:
+                u.kind = "prose"
+                u.flags.append("ametrical")
+        elif len(run) >= 5 and sum(1 for k in range(len(run))
+                 if sum(m[k] == w for w in m[max(0, k - 4):k] + m[k + 1:k + 5]) >= 2) < 0.5 * len(run):
+            # a list of epithets ('…དང་ལྡན་པ། །བདེ་བར་གཤེགས་པ། །') has shad pairs but no meter
             for u in run:
                 u.kind = "prose"
                 u.flags.append("ametrical")
@@ -481,6 +636,26 @@ END_TITLE = re.compile(r"(?:རྫོགས་(?:སོ|སྷོ)|ཚར་ར�
 POWER_LAS = re.compile(r"(?:མཐུ|སྟོབས|བྱིན་རླབས|བྱིན་བརླབས|ནུས་པ|ནུས་མཐུ|བདེན་པ|དབང|མོས་པ|མཐུ་སྟོབས)(?:འི|ཡི)?[་\s]*(?:ལས|ལ་བརྟེན་ནས)།\s*$")
 # a short stand-alone section announcement: ཕན་ཡོན་ནི། 'the benefits:'
 ANNOUNCE = re.compile(r"ནི།\s*$")
+
+
+# the small-print title of a prayer inside a collection: ༄༅། །ཚིག་བདུན་གསོལ་འདེབས།
+PRAYER_TITLE = re.compile(
+    r"(?:གསོལ་འདེབས|སྨོན་ལམ|སྨོན་ཚིག|བསྟོད་པ|ཞབས་བརྟན|བདེན་ཚིག|བདེན་གསོལ|བསྔོ་བ|བཀྲ་ཤིས|མྱུར་བྱོན)"
+    r"(?:་(?:ནི|བཞུགས|བཞུགས་སོ))?[་།༔\s]*$")
+
+
+def _suggest_headings(units):
+    """Small print that names the prayer after it: a heading, if the file holds several."""
+    hits = []
+    for k, u in enumerate(units[:-1]):
+        if u.kind != "rubric" or "\n" in u.text or units[k + 1].kind in ("rubric", "heading", "raw"):
+            continue
+        t = TAG.sub("", u.text).strip()
+        if syllables(bare(t)) <= 16 and PRAYER_TITLE.search(t) and not re.match(r"^(?:ཞེས|ཅེས)", bare(t)):
+            hits.append(u)
+    if len(hits) >= 2:
+        for u in hits:
+            u.flags.append("suggest-heading")
 
 
 def _mark_rubric_candidates(units, auto_small):
@@ -545,27 +720,81 @@ def _periodic_keys(keys, min_occ=3, max_gap=6):
     return out
 
 
-def group_verse(run, all_lines_freq):
+def norm_line(text):
+    return re.sub(r"[\s།༎༌༔]", "", bare(text))
+
+
+# prayers that tradition recites as one unit, known by their first line
+FIXED_UNITS = {"ཨོ་རྒྱན་ཡུལ་གྱི་ནུབ་བྱང་མཚམས": 7}     # the Seven-Line Prayer
+BREATH = 46        # syllables a chanter takes in one litany segment
+
+
+def group_litany(run):
+    """Same-ending lines of uneven length: fours, fewer when the lines are long."""
+    n = len(run)
+    m = [meter_of(u.text) for u in run]
+    best, back = [0.0] + [float("inf")] * n, [0] * (n + 1)
+    for j in range(1, n + 1):
+        for size in range(1, min(5, j) + 1):
+            t = sum(m[j - size:j])
+            c = best[j - size] + (3 if size == 1 and t >= 18 else {1: 9, 2: 4, 3: 1, 4: 0, 5: 4}[size]) + max(0, t - BREATH)
+            if c < best[j]:
+                best[j], back[j] = c, size
+    sizes, j = [], n
+    while j > 0:
+        sizes.append(back[j])
+        j -= back[j]
+    return sizes[::-1]
+
+
+def group_verse(run, all_lines_freq, grams=None, beside_refrain=False):
     """DP over a run of verse units -> list of segment sizes."""
     n = len(run)
+    # a passage of six or more lines that comes back word for word (the refrain of
+    # བར་ཆད་ལམ་སེལ) is a unit: a stanza boundary stands before it and after it
+    if grams and not all(u.litany for u in run):
+        norm0 = [norm_line(u.text) for u in run]
+        rep = [False] * n
+        for k in range(n - 2):
+            if grams[tuple(norm0[k:k + 3])] >= 2:
+                rep[k] = rep[k + 1] = rep[k + 2] = True
+        edges = [k for k in range(1, n) if rep[k] != rep[k - 1]]
+        if edges:
+            cuts, sizes = [0] + edges + [n], []
+            if all(b - a >= (6 if rep[a] else 3) for a, b in zip(cuts, cuts[1:])):
+                for a, b in zip(cuts, cuts[1:]):
+                    sizes += group_verse(run[a:b], all_lines_freq, None, not rep[a])
+                return sizes
+    for first, size in FIXED_UNITS.items():
+        if n >= size and norm_line(run[0].text).startswith(first):
+            return [size] + (group_verse(run[size:], all_lines_freq, grams) if n > size else [])
+    if n and all(u.litany for u in run):
+        return group_litany(run)
     if n <= 5:
         return [n] if n != 0 else []
+    if n == 6 and beside_refrain:
+        return [3, 3]             # beside a sung refrain, six lines are two breaths of three
     tails3 = [_tail_key(u.text, 3) for u in run]
-    heads3 = [head(u.text, 3) for u in run]
+    heads3 = [head(bare(u.text), 3) for u in run]
+    # the same two opening syllables every four lines or so, five times or more
+    # (ཕྱག་འཚལ་… in the Praises to Tārā): each one opens a stanza
+    heads2 = [head(bare(u.text), 2) for u in run]
+    strong_heads = _periodic_keys(heads2, min_occ=5)
     # refrain: a 3-syllable tail that recurs at a regular interval (every 3-6
     # lines) — "…ལ་ཕྱག་འཚལ་ལོ།", "…གསོལ་བ་འདེབས།", "…མཐོལ་ལོ་བཤགས།"
     refrain_keys = _periodic_keys(tails3)
     refrain = [t in refrain_keys and len(syl_list(run[i].text)) > 3 for i, t in enumerate(tails3)]
     # identical whole lines repeated across the file (a chorus)
-    norm = [re.sub(r"[\s།༌]", "", TAG.sub("", u.text)) for u in run]
+    norm = [norm_line(u.text) for u in run]
     chorus_keys = _periodic_keys(norm, min_occ=2, max_gap=7)
     chorus = [all_lines_freq[x] >= 2 and x in chorus_keys for x in norm]
+    opens = [heads2[i] in strong_heads and not chorus[i] and not refrain[i] for i in range(n)]
     # anaphora: a recurring 3-syllable opening that begins stanzas
     anaphora_keys = _periodic_keys(heads3)
     anaphora = [h in anaphora_keys for h in heads3]
     # a vocative / exclamation opens a new stanza: ཀྱེ། ཀྱཻ། ཨེ་མ་ཧོ། ཧཱུྃ། ཨོཾ་ཨཱཿཧཱུྃ།
     vocative = [bool(VOCATIVE.match(TAG.sub("", u.text).strip())) for u in run]
-    meter = [syllables(u.text) for u in run]
+    meter = [meter_of(u.text) for u in run]
     ends = [ending_class(u.text) for u in run]
     # with no refrain or chorus to justify it, a 3- or 5-line stanza must earn
     # its place: uniform texts stay in fours
@@ -577,11 +806,18 @@ def group_verse(run, all_lines_freq):
         return 3.5 if sum(win) / len(win) <= 0.45 else 0.5
     w_close = [local_w(k) for k in range(n)]
     patterned = any(refrain) or any(chorus)
+    if not patterned and n % 4 in (0, 2) and max(meter) - min(meter) <= 1 and not any(vocative[1:]) \
+            and not any(u.force_break for u in run[:-1]) \
+            and sum(ends[k] == "open" for k in range(3, n - 1, 4)) <= 0.12 * (n / 4):
+        # plain fours, with a closing couplet if two lines remain, already end
+        # where the sense ends: nothing is gained by threes and fives
+        return [4] * (n // 4) + ([2] if n % 4 else [])
     chorus_period = 0
     blk = collections.Counter(u.block for u in run)
     size_cost = dict(SIZE_COST)
     if not patterned:
         size_cost[3] = size_cost[5] = 6.0
+        size_cost[6] = 12.0
     else:
         # a chorus (identical lines) that recurs every g lines sets the stanza length:
         # four lines + a two-line refrain (བླ་མའི་སྐུ་ཚེ་བརྟན་པ་དང༌། … རློབས།) is a 6-line stanza
@@ -593,14 +829,20 @@ def group_verse(run, all_lines_freq):
                     gaps.append(nxt - i)
         if gaps:
             g, c = collections.Counter(gaps).most_common(1)[0]
-            if g in (3, 5, 6, 7) and c >= 0.6 * len(gaps):
+            if g in (3, 5, 6) and c >= 0.6 * len(gaps):
                 size_cost[g] = 0.0
                 size_cost[4] = 2.0
+                chorus_period = g
+            elif g in (7, 8) and c >= 0.6 * len(gaps):
+                # too long for one breath: 7 = 3 + 4, 8 = 4 + 4, the refrain in the second part
+                size_cost[3] = 1.0
                 chorus_period = g
 
     def end_cost(i):  # segment ends after line i
         c = 0.0
-        if chorus_period and i + 1 < n and run[i].block == run[i + 1].block and blk[run[i].block] == chorus_period:
+        if chorus_period >= 7 and chorus[i] and (i + 1 == n or not chorus[i + 1]):
+            c -= 8.0
+        if 0 < chorus_period < 7 and i + 1 < n and run[i].block == run[i + 1].block and blk[run[i].block] == chorus_period:
             c += 8.0              # the editor's stanza is exactly one chorus period: keep it whole
         if strong[i]:
             c -= w_close[i]
@@ -617,6 +859,8 @@ def group_verse(run, all_lines_freq):
                 c += 5.0          # double refrain stays together
             if anaphora[i + 1]:
                 c -= 2.0
+            if opens[i + 1]:
+                c -= 8.0
             if vocative[i + 1]:
                 c -= 6.0
             if abs(meter[i] - meter[i + 1]) >= 2:
@@ -647,7 +891,15 @@ def group_verse(run, all_lines_freq):
                 break
             if best[i] == INF:
                 continue
-            c = best[i] + size_cost[size] + inner_cost(i, j - 1) + (end_cost(j - 1) if j < n else 0)
+            if chorus_period >= 7 and size == 3 and chorus[j - 1]:
+                c0 = 8.0          # 3 + 4, not 4 + 3
+            elif size == 2 and i == 0:
+                c0 = 5.0          # a couplet may close a prayer, it does not open one
+            elif size == 2 and j == n and n % 4 == 2 and not patterned:
+                c0 = -5.0         # fours and a closing couplet, not a stanza of six
+            else:
+                c0 = 0.0
+            c = c0 + best[i] + size_cost[size] + inner_cost(i, j - 1) + (end_cost(j - 1) if j < n else 0)
             if c < best[j]:
                 best[j], back[j] = c, size
     sizes, j = [], n
@@ -872,6 +1124,88 @@ def group_prose(items, target, mins, maxs):
     return segs[::-1]
 
 
+# a clause that opens a new step of the discourse: a segment may well begin here
+NEW_STEP = re.compile(
+    r"^\s*(?:དེ་ནས་|དེའི་ཚེ་|ཡང་དེའི་|དེ་ལྟ་བས་|དེ་ལྟར་|དེ་བཞིན་དུ|དེ་དག་ལ་སོགས|དེ་སྐད་|ཤཱ་རིའི་བུ|འདི་ལྟར་|འདི་སྐད་|"
+    r"ཇི་ལྟར་སྔོན་|བཅོམ་ལྡན་འདས་|སངས་རྒྱས་བཅོམ་ལྡན་འདས་དེ་|དུས་གསུམ་|ཐེག་པ་ཆེན་པོའི་|དམ་པའི་ཆོས་|ལེགས་སོ)")
+# … or it names its topic: དམ་པའི་ཆོས་ནི། དེ་བཞིན་གཤེགས་པ་དེ་ནི་
+TOPIC = re.compile(r"^\s*(?:[^་།\s]+་){1,7}ནི[་།]")
+SENTENCE_END = re.compile(r"(?:[ལསངཏདནརགབམ]ོ|འོ|ཤོག|ཅིག|ཤིག|གསོལ|བྱ)་?\s*[།༔]")
+
+
+def sense_break(clause, nxt):
+    """Cost of ending a segment after clause (0 = the sentence ends here)."""
+    last = (syl_list(clause) or [""])[-1]
+    if SENTENCE_END.search(clause) and not last.endswith(("པོ", "བོ", "མོ")):
+        c = 0.0
+    elif last.endswith("འམ") or last in ("བམ", "རམ", "ངམ", "སམ"):
+        c = 2.5                   # …བའམ། the member of a list of alternatives
+    elif last in ("ནས", "ཏེ", "སྟེ", "དེ"):
+        c = 3.0
+    elif last == "དང":
+        c = 4.0
+    elif last in ("ན", "ལ", "ནི", "ཕྱིར", "བུ", "ཞིང", "ཅིང", "ཤིང", "མཐུས", "དུ"):
+        c = 9.0                   # the sense hangs on what follows
+    else:
+        c = 3.0
+    if re.search(r"(?:འདི་སྐད་ཅེས་|ཞེས་|ཅེས་)(?:སྨྲས|གསུངས|གསོལ)[^།]*།", clause):
+        c += 3.0                  # the words that follow are what was said
+    if (NEW_STEP.match(nxt) or TOPIC.match(nxt)) and not (clause.strip().startswith("ལེགས་སོ") and nxt.startswith("ལེགས་སོ")):
+        c -= 4.0
+    return c
+
+
+def group_prose_sense(items):
+    """Chanted prose cut where the sense ends. Whole clauses only: a segment is a
+    sentence, or the short sentences and list members that belong together, usually
+    25-70 syllables; a long sentence stays whole rather than being cut in a phrase.
+    Same return value as group_prose."""
+    clauses = []
+    for ui, (text, unit) in enumerate(items):
+        for c in clauses_of(text):
+            clauses.append([c, syllables(c), ui, False, True, False])
+        if clauses:
+            clauses[-1][3] = True
+            if not clauses[-1][0][-1:].isspace() and not clauses[-1][0].endswith("་"):
+                clauses[-1][0] += " "
+    n = len(clauses)
+    best, back = [0.0] + [float("inf")] * n, [0] * (n + 1)
+    pre = [0]
+    for c in clauses:
+        pre.append(pre[-1] + c[1])
+    ends = [sense_break(clauses[k][0], clauses[k + 1][0]) if k + 1 < n else 0.0 for k in range(n)]
+    # a clause ending that comes back three times or more closes each member of a
+    # confession or dedication (…རྗེས་སུ་ཡི་རང་བའམ། …དགེ་བའི་རྩ་བ་གང་ལགས་པ་དང་།)
+    key = [tail(c[0], 4) if c[1] >= 4 else "" for c in clauses]
+    cnt = collections.Counter(key)
+    for k in range(n):
+        if key[k] and cnt[key[k]] >= 3:
+            ends[k] = min(ends[k], 1.0) - 2.0
+    for j in range(1, n + 1):
+        for i in range(j - 1, -1, -1):
+            t = pre[j] - pre[i]
+            if t > 110 and j - i > 1:
+                break
+            c = best[i] + 2.0 + (ends[j - 1] if j < n else 0.0)
+            if t < SENSE["min"]:
+                c += 2.0 + (SENSE["min"] - t) * 0.35
+            elif t > SENSE["max"]:
+                c += (t - SENSE["max"]) * 0.6
+            elif t > SENSE["target"]:
+                c += (t - SENSE["target"]) * 0.08
+            # a sentence that ends in mid-segment, with enough on both sides to stand alone
+            for k in range(i, j - 1):
+                if ends[k] <= 0 and pre[k + 1] - pre[i] >= SENSE["min"] and pre[j] - pre[k + 1] >= SENSE["min"]:
+                    c += 3.0
+            if c < best[j]:
+                best[j], back[j] = c, i
+    segs, j = [], n
+    while j > 0:
+        segs.append(clauses[back[j]:j])
+        j = back[j]
+    return segs[::-1]
+
+
 # ---------------------------------------------------------------- driver
 class Seg:
     def __init__(self, kind, lines, olds, chapter, flags=None, verbatim=False):
@@ -887,9 +1221,24 @@ def _verse_shaped(text):
     return "\n" not in inner and bool(VERSE_END.search(inner)) and 4 <= syllables(inner) <= 25
 
 
-def build_segments(units, target, mins, maxs):
-    freq = collections.Counter(
-        re.sub(r"[\s།༌]", "", TAG.sub("", u.text)) for u in units if u.kind == "verse")
+def line_stats(units):
+    """How often each verse line, and each group of three lines in a row, occurs."""
+    freq = collections.Counter(norm_line(u.text) for u in units if u.kind == "verse")
+    grams, row = collections.Counter(), []
+    for u in list(units) + [None]:
+        if u is not None and u.kind == "verse":
+            row.append(norm_line(u.text))
+            continue
+        grams.update(tuple(row[k:k + 3]) for k in range(len(row) - 2))
+        row = []
+    return freq, grams
+
+
+COUNT_NOTE = re.compile(r"^<small>(?:ལན|ཚར)་[^<།]{2,30}།?</small>$")
+
+
+def build_segments(units, target, mins, maxs, prose="sense"):
+    freq, grams = line_stats(units)
     segs = []
     seen = set()
 
@@ -916,12 +1265,17 @@ def build_segments(units, target, mins, maxs):
             # rubric lines in verse form (a colophon in verse, each line in <small>)
             # are grouped like stanzas; everything else is one segment per rubric
             j = i
-            while j < n and units[j].kind == "rubric" and units[j].chapter == u.chapter                     and _verse_shaped(units[j].text):
+            while j < n and units[j].kind == "rubric" and units[j].chapter == u.chapter \
+                    and _verse_shaped(units[j].text):
                 j += 1
+            if j - i >= 3 and j < n and units[j].kind == "rubric" and units[j].chapter == u.chapter \
+                    and "\n" not in units[j].text \
+                    and abs(meter_of(units[j].text) - meter_of(units[j - 1].text)) <= 1:
+                j += 1            # the last verse line, closed with a single shad
             if j - i >= 3:
                 run = units[i:j]
                 k = 0
-                for s in group_verse(run, freq):
+                for s in group_verse(run, freq, grams):
                     part = run[k:k + s]
                     k += s
                     take_pre(Seg("rubric", [p.text for p in part], [p.old for p in part],
@@ -929,10 +1283,12 @@ def build_segments(units, target, mins, maxs):
                 i = j
                 continue
             m = re.fullmatch(r"<small>([^<\n]*)</small>", u.text.strip())
-            if m and syllables(m.group(1)) > maxs * 2:
+            long_note = 130 if prose == "sense" else maxs * 2
+            if m and syllables(m.group(1)) > long_note:
                 # a long note or colophon: cut at sentence ends into ~prose-sized
                 # pieces, each its own segment in its own <small>
-                for g in group_prose([(m.group(1), u)], target + 10, mins, maxs + 15):
+                for g in (group_prose_sense([(m.group(1), u)]) if prose == "sense" else
+                          group_prose([(m.group(1), u)], target + 10, mins, maxs + 15)):
                     piece = "".join(c[0] for c in g).strip()
                     take_pre(Seg("rubric", [f"<small>{piece}</small>"], [u.old], u.chapter,
                                  list(u.flags) + ["rubric-split"]), [u])
@@ -943,12 +1299,22 @@ def build_segments(units, target, mins, maxs):
             continue
         if u.kind == "verse":
             j = i
-            while j < n and units[j].kind == "verse" and units[j].chapter == u.chapter:
+            while j < n and units[j].kind == "verse" and units[j].chapter == u.chapter \
+                    and (j == i or not units[j].start) and units[j].litany == u.litany:
                 j += 1
                 if units[j - 1].force_break:
                     break
             run = units[i:j]
-            sizes = group_verse(run, freq)
+            sizes = group_verse(run, freq, grams)
+            # the count (<small>ལན་གསུམ།</small>) on the line after a stanza belongs to it;
+            # the mantra that ends the Seven-Line Prayer is its last line
+            extra = None
+            if j < n and units[j].chapter == u.chapter and not units[j].start:
+                if COUNT_NOTE.match(units[j].text.strip()) and not run[-1].small:
+                    extra = units[j]
+                elif len(run) in FIXED_UNITS.values() and units[j].kind == "mantra" \
+                        and any(norm_line(run[0].text).startswith(f) for f in FIXED_UNITS):
+                    extra = units[j]
             k = 0
             for s in sizes:
                 part = run[k:k + s]
@@ -960,20 +1326,30 @@ def build_segments(units, target, mins, maxs):
                         ln = f"{ln}{p.sep}<small>{p.small}</small>"
                     lines.append(ln)
                 fl = [f for p in part for f in p.flags]
-                if any(STRONG_CLOSE.search(TAG.sub("", p.text)) for p in part[:-1])                         and not STRONG_CLOSE.search(TAG.sub("", part[-1].text)):
+                if any(STRONG_CLOSE.search(TAG.sub("", p.text)) for p in part[:-1]) \
+                        and not STRONG_CLOSE.search(TAG.sub("", part[-1].text)):
                     fl.append("closer-mid-stanza")
                 if s in (2, 6, 7, 8) or (s == 1 and len(run) > 1):
                     fl.append(f"stanza-{s}-lines")
+                if part[0].litany:
+                    fl.append("litany")
+                if extra is not None and k == len(run):
+                    ln = extra.text
+                    if extra.small:
+                        ln = f"{ln}{extra.sep}<small>{extra.small}</small>"
+                    lines.append(ln)
+                    part = part + [extra]
                 take_pre(Seg("stanza", lines, [p.old for p in part], u.chapter, sorted(set(fl))), part)
-            i = j
+            i = j + (1 if extra is not None else 0)
             continue
         # prose / mantra run: same kind, same chapter, stop after a trailing rubric
         kind = u.kind
         j = i
         while j < n and units[j].kind == kind and units[j].chapter == u.chapter \
-                and "suggest-small" not in units[j].flags:
+                and "suggest-small" not in units[j].flags \
+                and (j == i or not (units[j].start or units[j].own)):
             j += 1
-            if units[j - 1].force_break:
+            if units[j - 1].force_break or units[j - 1].own:
                 break
         if j == i:  # a suggest-small prose line stands alone
             j = i + 1
@@ -992,7 +1368,12 @@ def build_segments(units, target, mins, maxs):
             i = j
             continue
         run_syl = sum(syllables(p.text) for p in run)
-        groups = group_prose([(p.text, p) for p in run], target, mins, maxs)
+        if prose == "sense":
+            groups = group_prose_sense([(p.text, p) for p in run])
+            lo, hi = SENSE["min"], SENSE["max"]
+        else:
+            groups = group_prose([(p.text, p) for p in run], target, mins, maxs)
+            lo, hi = mins, maxs
         for g in groups:
             text = "".join(c[0] for c in g).strip()
             uidx = sorted(set(c[2] for c in g))
@@ -1004,15 +1385,30 @@ def build_segments(units, target, mins, maxs):
             if not g[-1][4]:
                 fl.append("agentive-cut" if g[-1][5] else "tsheg-cut")
             syl = sum(c[1] for c in g)
-            if syl > maxs:
+            if syl > hi:
                 fl.append("long-prose")
-            elif syl < mins:
+            elif syl < lo and not run[0].own:
                 # the whole run between two barriers is itself under the minimum:
                 # rule 17's first exception, not a cut the optimiser could avoid
-                fl.append("short-run" if run_syl < mins else "short-prose")
+                fl.append("short-run" if run_syl < lo else "short-prose")
             take_pre(Seg("prose", [text], [run[x].old for x in uidx], u.chapter, fl), [run[x] for x in uidx])
         i = j
     return segs
+
+
+def space_shads(line):
+    """།། at the end of a stanza line -> ། ། (a space only). Closing marks (།། །།) and
+    small print stay as printed."""
+    body, cut, rest = line.partition("<small>")
+    if not re.search(r"།\s+།།\s*$", body):
+        body = re.sub(r"།།(\s*)$", r"། །\1", body)
+    return body + cut + rest
+
+
+def already_grouped(units):
+    """True when most verse blocks of the source are stanzas of 3-8 lines."""
+    size = collections.Counter(u.block for u in units if u.kind == "verse")
+    return len(size) >= 4 and sum(3 <= v <= 8 for v in size.values()) >= 0.6 * len(size)
 
 
 def assign_ids(segs, fmt_single):
@@ -1025,6 +1421,13 @@ def assign_ids(segs, fmt_single):
         s.new = str(counters[ch]) if fmt_single else f"{ch}-{counters[ch]}"
 
 
+def own_ref(stem):
+    """Matches a reference to a block of this same file: [[#^1-6]], "<stem>#^1-6",
+    [[path/<stem>.md#^1-6]]; a reference to another file never matches."""
+    names = "|".join(re.escape(x) for x in sorted({stem, re.sub(r"-bo$", "", stem)}, key=len, reverse=True))
+    return re.compile(r"((?:(?<=\[\[)|(?<=\")|(?<![^/\[\"\s])(?:" + names + r")(?:\.md)?)#)\^([0-9][\w-]*)")
+
+
 def remap_internal_refs(segs, stem):
     """Rewrite same-file references (data-from="<stem>#^OLD", [[#^OLD]]) to the new ids."""
     first = {}
@@ -1034,13 +1437,12 @@ def remap_internal_refs(segs, stem):
         for o in s.olds:
             if o and o not in first:
                 first[o] = s.new
-    base = re.sub(r"-bo$", "", stem)
 
     def sub(m):
         pre, old = m.group(1), m.group(2)
         return f"{pre}^{first.get(old, old)}"
 
-    pat = re.compile(r"((?:" + re.escape(stem) + "|" + re.escape(base) + r")?#)\^([0-9][\w-]*)")
+    pat = own_ref(stem)
     for s in segs:
         if s.verbatim:
             continue
@@ -1078,7 +1480,16 @@ def cmd_segment(a):
     LIMITS.update(target=a.target, min=a.min, max=a.max)
     fm, units = parse(a.input, a.auto_small)
     fmt_single = bool(re.search(r"verse_id_format:\s*verse\b", fm))
-    segs = build_segments(units, a.target, a.min, a.max)
+    if already_grouped(units) and not a.regroup:
+        print("STOP  the verses of this file are already grouped in stanzas; nothing was written.\n"
+              "      If a person grouped them, keep them and run `renumber` to renew the IDs.\n"
+              "      To discard the grouping and segment again, add --regroup.")
+        return 3
+    segs = build_segments(units, a.target, a.min, a.max, a.prose)
+    if not a.keep_shads:
+        for s in segs:
+            if s.kind == "stanza":
+                s.lines = [space_shads(ln) for ln in s.lines]
     assign_ids(segs, fmt_single)
     stem = os.path.splitext(os.path.basename(a.input))[0]
     remap_internal_refs(segs, stem)
@@ -1119,10 +1530,118 @@ def cmd_segment(a):
     return 0 if ok else 2
 
 
+STRAY_ID = re.compile(r"[ \t]*(?<![#\w])\^([0-9][\w-]*)(?=\s|$)")
+
+
+def cmd_renumber(a):
+    """Keep every segment as it stands; give the blocks of each chapter 1, 2, 3 … again."""
+    with open(a.input, encoding="utf-8", newline="") as f:
+        raw = f.read()
+    eol = "\r\n" if "\r\n" in raw else "\n"
+    lines = raw.replace("\r\n", "\n").split("\n")
+    start = 0
+    if lines and lines[0] == "---" and "---" in lines[1:]:
+        start = lines.index("---", 1) + 1
+    blocks, cur = [], []
+    for k in range(start, len(lines) + 1):
+        if k < len(lines) and lines[k].strip():
+            # a heading is a block of its own even when no blank line follows it
+            if cur and (lines[k].startswith("#") or lines[cur[0]].startswith("#")):
+                blocks.append(cur)
+                cur = []
+            cur.append(k)
+        elif cur:
+            blocks.append(cur)
+            cur = []
+    ids = [STRAY_ID.findall("\n".join(lines[k] for k in b)) for b in blocks]
+    content = []
+    for b, found in zip(blocks, ids):
+        txt = "\n".join(lines[k] for k in b)
+        content.append(not txt.startswith("#") and not all(EMBED_LINE.match(lines[k]) for k in b)
+                       and bool(found or TIB.search(txt)))
+    used = [i for i, c in zip(ids, content) if c and i]
+    # how many numbers stand before the last one in this file's IDs (1 in ^2-5): deeper
+    # sub-headings (^2-1-0) do not start the count again
+    depth = collections.Counter(x.count("-") for i in used for x in i).most_common(1)[0][0] if used else 1
+    single = bool(used) and all("-" not in x for i in used for x in i)
+    chapter, governed, counters = None, False, collections.Counter()
+    mapping, no_id, warn, new_ids = collections.OrderedDict(), [], [], []
+    for n, (b, found, is_content) in enumerate(zip(blocks, ids, content)):
+        if not is_content:
+            new_ids.append(None)
+            if lines[b[0]].startswith("#"):
+                if found and found[-1].endswith("-0"):
+                    chapter, governed = "-".join(found[-1][:-2].split("-")[:max(1, depth)]), True
+                elif not lines[b[0]].startswith("# "):
+                    warn.append(f"heading without a ^N-0 ID, so it starts no chapter: {lines[b[0]][:60]}")
+            continue
+        own = [x.rsplit("-", 1)[0] for x in found if "-" in x]
+        if not governed:
+            if own:
+                chapter = own[-1]
+            elif chapter is None:      # the first block lost its ID: take the next one's chapter
+                chapter = next((x.rsplit("-", 1)[0] for i, c in zip(ids[n:], content[n:]) if c
+                                for x in i if "-" in x), "1")
+        counters[chapter] += 1
+        new = str(sum(counters.values())) if single else f"{chapter}-{counters[chapter]}"
+        new_ids.append(new)
+        for x in found:
+            mapping.setdefault(x, []).append(new)
+        if not found:
+            no_id.append(new)
+        for k in b:
+            lines[k] = STRAY_ID.sub("", lines[k]).rstrip()
+        lines[b[-1]] += f" ^{new}"
+    stem = os.path.splitext(os.path.basename(a.input))[0]
+    pat = own_ref(stem)
+    for k in range(start, len(lines)):
+        lines[k] = pat.sub(lambda m: f"{m.group(1)}^{mapping.get(m.group(2), [m.group(2)])[0]}", lines[k])
+    text = eol.join(lines)
+    before = "".join(TIB.findall(raw))
+    if before != "".join(TIB.findall(text)):
+        print("FAIL  the Tibetan text would change; nothing was written")
+        return 2
+    out = a.input if a.in_place else a.out
+    with open(out, "w", encoding="utf-8", newline="") as f:
+        f.write(text)
+    moved = [(o, n) for o, n in mapping.items() if n != [o]]
+    if a.map:
+        with open(a.map, "w", encoding="utf-8", newline="\n") as f:
+            f.write("old_id\tnew_ids\n")
+            for o, n in mapping.items():
+                f.write(f"{o}\t{','.join(n)}\n")
+    print(f"wrote {out}")
+    print(f"segments: {sum(1 for x in new_ids if x)} in chapters {dict(counters)}; IDs changed: {len(moved)}")
+    for o, n in moved[:200]:
+        print(f"  ^{o} -> {', '.join('^' + x for x in n)}")
+    if no_id:
+        print(f"blocks that had no ID (split or added by hand; an old ID may belong here too): {', '.join('^' + x for x in no_id)}")
+    for w in warn:
+        print("WARNING  " + w)
+    print("no-loss check: PASS")
+    return 0
+
+
 def cmd_verify(a):
     s1, s2 = stream(a.input), stream(a.output)
+    done = 0
+    if a.changes:
+        # approved changes, one a line: source text <TAB> output text [<TAB> times it occurs]
+        squeeze = lambda t: "".join(TIB.findall(TAG.sub("", t).replace("༌", "་")))
+        with open(a.changes, encoding="utf-8-sig") as f:
+            for ln in f:
+                if not ln.strip() or ln.startswith("#"):
+                    continue
+                c = ln.rstrip("\r\n").split("\t")
+                old, new = squeeze(c[0]), squeeze(c[1]) if len(c) > 1 else ""
+                times = int(c[2]) if len(c) > 2 and c[2].strip().isdigit() else 1
+                if not old or s1.count(old) != times:
+                    print(f"FAIL  this change should match the source {times} time(s), found {s1.count(old) if old else 0}: {c[0]}")
+                    return 1
+                s1 = s1.replace(old, new)
+                done += times
     if s1 == s2:
-        print(f"PASS  {len(s1)} Tibetan characters identical")
+        print(f"PASS  {len(s2)} Tibetan characters identical" + (f", apart from {done} approved change(s)" if a.changes else ""))
         return 0
     k = next((i for i in range(min(len(s1), len(s2))) if s1[i] != s2[i]), min(len(s1), len(s2)))
     print(f"FAIL  first difference at char {k}\n  in : …{s1[max(0,k-40):k+40]}\n  out: …{s2[max(0,k-40):k+40]}")
@@ -1132,8 +1651,7 @@ def cmd_verify(a):
 def cmd_eval(a):
     """Gold: blocks of verse lines. Flatten, re-segment verse runs, compare boundaries."""
     fm, units = parse(a.input)
-    freq = collections.Counter(
-        re.sub(r"[\s།༌]", "", TAG.sub("", u.text)) for u in units if u.kind == "verse")
+    freq, grams = line_stats(units)
     tp = fp = fn = 0
     exact = total = 0
     i, n = 0, len(units)
@@ -1149,7 +1667,7 @@ def cmd_eval(a):
                 break
         run = units[i:j]
         gold = set(k for k in range(1, len(run)) if run[k].block != run[k - 1].block)
-        sizes = group_verse(run, freq)
+        sizes = group_verse(run, freq, grams)
         pred, acc = set(), 0
         for s in sizes[:-1]:
             acc += s
@@ -1188,13 +1706,26 @@ def main():
     s.add_argument("--min", type=int, default=30)
     s.add_argument("--max", type=int, default=40)
     s.add_argument("--auto-small", action="store_true")
+    s.add_argument("--prose", choices=("sense", "breath"), default="sense",
+                   help="sense: whole sentences and clauses (default); breath: 30-40 syllables, hard limit")
+    s.add_argument("--regroup", action="store_true",
+                   help="segment again although the source is already grouped in stanzas")
+    s.add_argument("--keep-shads", action="store_true",
+                   help="leave a closed །། at the end of a stanza line as it is")
+    r = sub.add_parser("renumber")
+    r.add_argument("input")
+    g = r.add_mutually_exclusive_group(required=True)
+    g.add_argument("--out")
+    g.add_argument("--in-place", action="store_true")
+    r.add_argument("--map")
     v = sub.add_parser("verify")
     v.add_argument("input")
     v.add_argument("output")
+    v.add_argument("--changes", help="TSV of approved corrections: source text, output text, times")
     e = sub.add_parser("eval")
     e.add_argument("input")
     a = ap.parse_args()
-    return {"segment": cmd_segment, "verify": cmd_verify, "eval": cmd_eval}[a.cmd](a)
+    return {"segment": cmd_segment, "renumber": cmd_renumber, "verify": cmd_verify, "eval": cmd_eval}[a.cmd](a)
 
 
 if __name__ == "__main__":
