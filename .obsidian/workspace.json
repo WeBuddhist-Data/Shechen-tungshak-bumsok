@@ -219,8 +219,15 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "45cec268458b2c7f",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/20-texts-status/20-texts-status.md",
+    "0-INBOX/temp/20-texts-status/wording-differences.md",
+    "0-INBOX/temp/20-texts-status/README.md",
+    "0-INBOX/temp/20-texts-status",
+    "0-INBOX/temp/handover-20-texts/wording-differences.md",
+    "0-INBOX/temp/handover-20-texts/README.md",
+    "0-INBOX/temp/handover-20-texts",
     "3-TRANSFORMATIONS/Translations/en-kibi/03-ཐུབ་བསྟོད།-en.md",
     "3-TRANSFORMATIONS/Transliteration/en-phonetics/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo-phon-en.md",
     "3-TRANSFORMATIONS/Translations/en-kibi/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-en.md",
@@ -242,11 +249,6 @@
     "3-TRANSFORMATIONS/Transliteration/zh-phonetics/12-བྱམས་སྨོན།-bo-phon-zh.md",
     "3-TRANSFORMATIONS/Transliteration/vi-phonetics/12-བྱམས་སྨོན།-bo-phon-vi.md",
     "3-TRANSFORMATIONS/Transliteration/ru-phonetics/12-བྱམས་སྨོན།-bo-phon-ru.md",
-    "3-TRANSFORMATIONS/Translations/Gemini/zh/12-བྱམས་སྨོན།-zh.md",
-    "3-TRANSFORMATIONS/Translations/Gemini/vi/12-བྱམས་སྨོན།-vi.md",
-    "3-TRANSFORMATIONS/Translations/Gemini/ru/12-བྱམས་སྨོན།-ru.md",
-    "3-TRANSFORMATIONS/Translations/Gemini/it/12-བྱམས་སྨོན།-it.md",
-    "3-TRANSFORMATIONS/Translations/Gemini/fr/12-བྱམས་སྨོན།-fr.md",
     "3-TRANSFORMATIONS/Transliteration/it-phonetics",
     "3-TRANSFORMATIONS/Transliteration/fr-phonetics",
     "3-TRANSFORMATIONS/Transliteration/es-phonetics",
@@ -254,8 +256,6 @@
     "3-TRANSFORMATIONS/Transliteration/zh-phonetics",
     "3-TRANSFORMATIONS/Transliteration/vi-phonetics",
     "3-TRANSFORMATIONS/Transliteration/ru-phonetics",
-    "3-TRANSFORMATIONS/Translations/Gemini/zh",
-    "3-TRANSFORMATIONS/Translations/Gemini/vi",
-    "3-TRANSFORMATIONS/Translations/Gemini/ru"
+    "3-TRANSFORMATIONS/Translations/Gemini/zh"
   ]
 }
