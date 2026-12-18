@@ -724,8 +724,9 @@ def norm_line(text):
     return re.sub(r"[\s།༎༌༔]", "", bare(text))
 
 
-# prayers that tradition recites as one unit, known by their first line
-FIXED_UNITS = {"ཨོ་རྒྱན་ཡུལ་གྱི་ནུབ་བྱང་མཚམས": 7}     # the Seven-Line Prayer
+# prayers with a set division, known by their first line
+FIXED_UNITS = {"ཨོ་རྒྱན་ཡུལ་གྱི་ནུབ་བྱང་མཚམས": (4, 3)}     # the Seven-Line Prayer
+FIXED_CLOSE = "གུ་རུ་པདྨ་སིདྡྷི"     # its mantra, the eighth line: 4 + 4
 BREATH = 46        # syllables a chanter takes in one litany segment
 
 
@@ -765,9 +766,14 @@ def group_verse(run, all_lines_freq, grams=None, beside_refrain=False):
                 for a, b in zip(cuts, cuts[1:]):
                     sizes += group_verse(run[a:b], all_lines_freq, None, not rep[a])
                 return sizes
-    for first, size in FIXED_UNITS.items():
+    for first, parts in FIXED_UNITS.items():
+        size = sum(parts)
         if n >= size and norm_line(run[0].text).startswith(first):
-            return [size] + (group_verse(run[size:], all_lines_freq, grams) if n > size else [])
+            parts = list(parts)
+            if n > size and norm_line(run[size].text).startswith(FIXED_CLOSE):
+                parts[-1] += 1
+                size += 1
+            return parts + (group_verse(run[size:], all_lines_freq, grams) if n > size else [])
     if n and all(u.litany for u in run):
         return group_litany(run)
     if n <= 5:
@@ -1312,7 +1318,7 @@ def build_segments(units, target, mins, maxs, prose="sense"):
             if j < n and units[j].chapter == u.chapter and not units[j].start:
                 if COUNT_NOTE.match(units[j].text.strip()) and not run[-1].small:
                     extra = units[j]
-                elif len(run) in FIXED_UNITS.values() and units[j].kind == "mantra" \
+                elif len(run) in map(sum, FIXED_UNITS.values()) and units[j].kind == "mantra" \
                         and any(norm_line(run[0].text).startswith(f) for f in FIXED_UNITS):
                     extra = units[j]
             k = 0

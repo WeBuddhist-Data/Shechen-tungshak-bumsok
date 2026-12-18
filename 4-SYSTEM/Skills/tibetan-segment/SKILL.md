@@ -127,7 +127,7 @@ Shape rules:
 
 9. **Four lines is the default.** In a run of uniform meter with no refrain, keep fours; any 3- or 5-line stanza must be justified by rules 10–14.
 9a. **Seven lines that end in a refrain are 3 + 4, eight lines are 4 + 4**: in བསམ་པ་ལྷུན་གྲུབ།, three lines, then the last two with `ཨོ་རྒྱན་པདྨ་འབྱུང་གནས་ལ་གསོལ་བ་འདེབས༔ / བསམ་པ་ལྷུན་གྱིས་འགྲུབ་པར་བྱིན་གྱིས་རློབས༔`. The refrain is always in the second part. Beside a sung refrain of six or more lines (བར་ཆད་ལམ་སེལ།), six lines are 3 + 3 and nine lines 3 + 3 + 3.
-9b. **The Seven-Line Prayer** (`ཨོ་རྒྱན་ཡུལ་གྱི་ནུབ་བྱང་མཚམས། …`) stays whole, with `གུ་རུ་པདྨ་སིདྡྷི་ཧཱུྃ༔` as its last line.
+9b. **The Seven-Line Prayer** (`ཨོ་རྒྱན་ཡུལ་གྱི་ནུབ་བྱང་མཚམས། …`) is 4 + 4: `གུ་རུ་པདྨ་སིདྡྷི་ཧཱུྃ༔` counts as its eighth line and closes the second part, which begins with `འཁོར་དུ་མཁའ་འགྲོ་མང་པོས་བསྐོར༔`. Without the mantra it is 4 + 3.
 9c. **A passage that returns word for word** is the same segment every time, with a boundary before it and after it.
 10. **A refrain closes its stanza.** A tail recurring at a regular interval — `…ལ་ཕྱག་འཚལ་ལོ།`, `…ལ་གསོལ་བ་འདེབས།`, `…མཐོལ་ལོ་བཤགས།`, `…འགྲུབ་པར་ཤོག` — is the **last** line of its stanza, even when that makes the stanza 3 or 5 lines (Taklung: 5-line `…གསོལ་བ་འདེབས།` stanzas; Sukhavati: 3-line homage stanzas). Never leave a refrain as the first line of the next stanza. This is the most common error in mechanically segmented files.
 11. **A double refrain stays together**: `བླ་མ་དེ་ལ་གསོལ་བ་འདེབས། / རྗེ་ཡི་བྱིན་གྱིས་བརླབ་ཏུ་གསོལ།` closes a 6-line stanza. A **chorus** — identical whole lines recurring every 3, 5, 6 or 7 lines — sets the stanza length: four lines plus `བླ་མའི་སྐུ་ཚེ་བརྟན་པ་དང༌། / བསྟན་པ་རྒྱས་པར་བྱིན་གྱིས་རློབས།` is a 6-line stanza; a period of 7 or 8 is divided by rule 9a. A shared `…ཤོག` tail is not a chorus.
@@ -207,7 +207,7 @@ The script does not do these; they are part of formatting a new text by hand or 
    | Flag | What to check | Typical fix |
    |---|---|---|
    | `closer-mid-stanza` | A `ཤོག`/`ཕྱག་འཚལ་ལོ`/`གསོལ` line sits inside a stanza whose last line is open | Move the boundary so the closing line ends its stanza (rule 10/12) — re-balance the neighbours as 3/4/5 |
-   | `stanza-N-lines` (1, 2, 6, 7, 8) | Is it an indivisible couplet / double refrain / the Seven-Line Prayer (rules 9b, 11, 15)? | Otherwise merge or re-split with a neighbour |
+   | `stanza-N-lines` (1, 2, 6, 7, 8) | Is it an indivisible couplet / double refrain (rules 11, 15)? | Otherwise merge or re-split with a neighbour |
    | `long-prose`, `short-prose`, `short-run` | Prose outside 25–70, or outside 30–40 in breath mode (`short-run`: the whole run between two barriers is under the minimum) | Sense mode: keep it if it is a complete sentence; otherwise merge or cut at a clause. Breath mode: only the cases rule 17 lists may stay outside, each named in the report |
    | `opener-joined`, `mantra-joined` | Rules 8 / 8b applied | Undo if the word was a title or homage, or the two lines are separate mantras |
    | `litany` | Lines of unequal length with one ending, grouped by about four (rule 15a) | Divide where the list itself divides |

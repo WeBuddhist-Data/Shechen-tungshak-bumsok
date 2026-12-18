@@ -11,7 +11,7 @@ State of the work on 2026-12-18, for colleagues who continue it. This folder is 
 
 | Part | Where | State |
 |---|---|---|
-| Tibetan texts | `1-SOURCES/Text/` | 20 files, 625 segments. Segmented and numbered; every segment has an ID. All still `status: 0-raw` |
+| Tibetan texts | `1-SOURCES/Text/` | 20 files, 627 segments. Segmented and numbered; every segment has an ID. All still `status: 0-raw` |
 | Machine translations | `3-TRANSFORMATIONS/Translations/Gemini/<language>/` | 8 texts × 6 languages = 48 files. Not checked by a person. `status: draft` |
 | Transliterations | `3-TRANSFORMATIONS/Transliteration/<language>-phonetics/` | 8 texts × 7 languages = 56 files. `status: draft` |
 | English translations | – | None. Removed on purpose, see section 5 |
@@ -25,7 +25,7 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 
 | No. | Text | English title | PDF pages | Segments | Sections | Author in the properties |
 |---|---|---|---|---|---|---|
-| 1 | [གསོལ་འདེབས།](../../../1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md) | Supplication Prayers | 1–4 | 15 | 6 | – |
+| 1 | [གསོལ་འདེབས།](../../../1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md) | Supplication Prayers | 1–4 | 17 | 6 | – |
 | 2 | [དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།](../../../1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md) | The Sūtra of the Recollection of the Three Jewels | 4–8 | 18 | – | – |
 | 3 | [ཐུབ་བསྟོད།](../../../1-SOURCES/Text/03-ཐུབ་བསྟོད།-bo.md) | Praise of the Buddha | 8–11 | 15 | – | – |
 | 4 | [གང་ཚེ་རྐང་གཉིས།](../../../1-SOURCES/Text/04-གང་ཚེ་རྐང་གཉིས།-bo.md) | Praise of the Buddha (Gang tshe rkang gnyis) | 11–13 | 8 | – | – |
@@ -58,7 +58,7 @@ These were decided by the contributor. Please keep to them.
 - Prayer titles inside texts 1, 10 and 19 are `##` headings.
 
 **Segments**
-- A verse of four lines is one segment. Seven lines are split 3 + 4, and eight lines 4 + 4. The Seven-Line Prayer (text 1, `^1-1`) is an exception: it stays whole, with its mantra.
+- A verse of four lines is one segment. Seven lines are split 3 + 4, and eight lines 4 + 4. The Seven-Line Prayer (text 1) has eight lines with its mantra, so it is split 4 + 4 (`^1-1`, `^1-2`).
 - A short opening mantra or syllable (`ཨེ་མ་ཧོ༔`, `ཧཱུྃ༔`, `ན་མོ།`) stays on the same line as the first verse line, with a space.
 - Prose is divided by meaning.
 - If someone has grouped a text by hand, their grouping is kept.

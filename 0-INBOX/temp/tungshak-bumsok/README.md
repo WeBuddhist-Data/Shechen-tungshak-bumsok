@@ -54,6 +54,7 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 - 2026-12-18: text 9: `རྒྱ་གར་སྐད་དུ།` joined with the title after it (`^1-9`) on the contributor's instruction; `^1-10` and `^1-11` stay separate.
 - 2026-12-18: text 2: double shads in the prose made single, except after a closing particle and in the opening mark, on the contributor's instruction (35 shads fewer than printed). The last verse split in two by the contributor (`^1-15`, `^1-16`). Text 9: the double shad at the end of `^1-9` made single. `verify.py` now reports these 36 shads as a difference from the PDF. The set is now 636 blocks (625 segments and 11 headings).
 - 2026-12-18: status document for the 20 texts, their translations and transliterations: `0-INBOX/temp/20-texts-status/20-texts-status.md`.
+- 2026-12-18: text 1: the contributor split the Seven-Line Prayer into four and four lines, and the first verse of section 2 into three and three; blocks renumbered (`^1-1` to `^6-3`). The set is now 638 blocks (627 segments and 11 headings).
 
 ## Misprints corrected (the list is in `scripts/common.py`)
 
