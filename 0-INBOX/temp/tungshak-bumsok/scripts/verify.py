@@ -58,7 +58,7 @@ for pi in range(3, len(doc)):
                 assert all(c in m or c == 32 for c in codes), (pi + 1, codes)      # only the space has no mapping
                 txt = "".join(m.get(c, " ") for c in codes)
             src += [(c.replace("༌", "་"), size == 25.0) for c in txt if not c.isspace()]
-got = []; problems = []; nsmall = 0; blocks = 0
+got = []; problems = []; nsmall = 0; blocks = 0; fixed = 0
 files = sorted(glob.glob(os.path.join(OUT, "[0-9][0-9]-*-bo.md")))
 for f in files:
     s = open(f, encoding="utf-8").read(); body = s.split("---\n", 2)[2]; name = os.path.basename(f)
@@ -75,6 +75,10 @@ for f in files:
         elif k != last.get(c, 0) + 1: problems.append(f"{name}: id order {m[0]}")
         else: last[c] = k
         b = re.sub(r"^## \d+\. ", "", b[:m.start()])
+        for fn, fid, old, cor in FIXES:                     # undo each recorded correction, then compare with the PDF
+            if fn == int(name[:2]) and fid == f"{c}-{k}":
+                if b.count(cor) != 1: problems.append(f"{name}: correction missing {m[0]}")
+                b = b.replace(cor, old); fixed += 1
         if b.count("<small>") != b.count("</small>"): problems.append(f"{name}: tags {m[0]}")
         small = False
         for x in re.split(r"(</?small>)", b):
@@ -82,7 +86,7 @@ for f in files:
             elif x == "</small>": small = False
             else: got += [(q, small) for q in x if not q.isspace()]
 a = "".join(c for c, _ in src); b = "".join(c for c, _ in got)
-print("files", len(files), "| blocks", blocks, "| small tags", nsmall)
+print("files", len(files), "| blocks", blocks, "| small tags", nsmall, "| recorded corrections", fixed)
 print("characters  PDF", len(a), "files", len(b), "| identical:", a == b)
 if a == b:
     d = [i for i in range(len(a)) if src[i][1] != got[i][1]]
@@ -91,4 +95,9 @@ if a == b:
         if a[i] not in "།་༔": print(i, a[i-10:i+10])
 else:
     i = next(i for i in range(min(len(a), len(b))) if a[i] != b[i]); print("first difference", i, a[i-15:i+15], "|", b[i-15:i+15])
+toc = [(m[1].replace("༌", "་").strip(), m[2]) for m in (re.match(r"^(.*?)[་༌]{6,}\s*(\d+)\s*$", l) for l in doc[2].get_text().splitlines()) if m]
+for n, (f, (ti, pg)) in enumerate(zip(files, toc), 1):      # file name, title, heading and page = contents page
+    s = open(f, encoding="utf-8").read()
+    if not (os.path.basename(f) == f"{n:02}-{ti}-bo.md" and f'\ntitle: "{ti}"\n' in s and f"\n# {ti}\n" in s and f'\nsource_pages: "{pg}-' in s): problems.append(f"{n:02}: differs from the contents page")
+print("contents page entries", len(toc))
 print("problems:", problems or "none")

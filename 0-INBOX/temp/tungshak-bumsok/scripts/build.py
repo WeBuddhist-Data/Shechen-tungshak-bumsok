@@ -4,7 +4,7 @@ import re, sys
 from common import *
 doc = pymupdf.open(PDF); out = stream(doc); t, sty, C = clauses(out)
 assert len(C) == 2230, len(C)
-# (slug, English gloss, chapter-0 spec, chapter-1 spec, author slice clause or None)
+# (short id used in messages only, English gloss, chapter-0 spec, chapter-1 spec, author slice clause or None)
 T = [
 ("01-supplication-prayers", "Supplication Prayers", "", "0 1-9 10-13 14 15-18 19 20-23 24 25 26-31 32 33 34-37 38 39-42 43 44-47 48 49-52 53-56 57-60", None),
 ("02-sutra-of-the-recollection-of-the-three-jewels", "The Sūtra of the Recollection of the Three Jewels", "61 62", "63-69p 70-78p 79-84p 85-93p 94-102p 103-109p 110-118p 119-125p 126-132p 133-143p 144-159/4 160-165", None),
@@ -61,9 +61,11 @@ def expand(spec):
 if __name__ == "__main__":
     nxt = 0; force = "--overwrite-own" in sys.argv; tot = 0
     for n, (slug, en, c0, c1, au) in enumerate(T):
-        path = os.path.join(OUT, slug + "-bo.md")
+        title, page = toc[n]
+        name = f"{n + 1:02}-" + title + "-bo.md"      # file name = title exactly as on the contents page
+        path = os.path.join(OUT, name)
         if os.path.exists(path) and not force: sys.exit("already there, not touched: " + path)
-        title, page = toc[n]; body = []; first = nxt; chapters = 0
+        body = []; first = nxt; chapters = 0
         for ch, spec in ((0, c0), (1, c1)):
             k = 0
             for a, b, kind in expand(spec):
@@ -74,6 +76,8 @@ if __name__ == "__main__":
                 k += 1
                 txt = tagged(C[a]["a"], C[b]["b"]) if kind == "p" else "\n".join(tagged(C[x]["a"], C[x]["b"]) for x in range(a, b + 1))
                 txt = re.sub(r"(?m)^༈\n", "༈ ", txt)            # the mark opens the line that follows it
+                for fn, fid, old, cor in FIXES:
+                    if fn == n + 1 and fid == f"{ch}-{k}": assert txt.count(old) == 1; txt = txt.replace(old, cor)
                 body.append(f"{txt} ^{ch}-{k}")
         tot += len(body)
         assert C[first]["p"] - 3 == page, (slug, C[first]["p"] - 3, page)      # starts on the page the contents page gives
@@ -85,10 +89,10 @@ if __name__ == "__main__":
         last = C[nxt - 1]; endp = out[last["b"] - 1][2] - 3
         fm = ["---", f'title: "{title}"', f'title_in_english: "{en}"', f'author: "{author}"' if author else "author:", "language: Tibetan", "script: Unicode Tibetan", "lang_tag: bo", "file_type: root-text", f"chapters: {chapters or 1}", "verse_id_format: chapter-verse",
               'collection: "རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས"', f'collection_order: "{n+1}"', f'source_pages: "{page}-{endp}"' if endp != page else f'source_pages: "{page}"',
-              'source_description: "Text layer of 0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས.pdf (112 pages, made with Pages, 15 December 2026), read with 0-INBOX/temp/tungshak-bumsok/scripts. Words kept as printed, misprints included. Small print (yigchung) is marked with small tags from the printed type size. Title from the contents page."',
+              f'source_description: "Text layer of 0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས.pdf (112 pages, made with Pages, 15 December 2026), read with 0-INBOX/temp/tungshak-bumsok/scripts. {source_note(n + 1)} Small print (yigchung) is marked with small tags from the printed type size. Title from the contents page."',
               "bdrc_work_id:", "source:", "license:", "category_id:", "status: 0-raw", "---"]
         open(path, "w", encoding="utf-8", newline="\n").write("\n".join(fm) + f"\n\n# {title}\n\n" + "\n\n".join(body) + "\n")
-        print(f"{slug:75} p{page}-{endp} blocks {len(body)}")
+        print(f"{name} p{page}-{endp} blocks {len(body)}")
     assert nxt == len(C), (nxt, len(C)); print("blocks", tot)
     cut = [C[next(expand(c0 + " " + c1))[0]]["a"] for _, _, c0, c1, _ in T] + [len(t)]
     open(os.path.join(HERE, "..", "cleaned.md"), "w", encoding="utf-8", newline="\n").write("\n\n".join(t[a:b].strip() for a, b in zip(cut, cut[1:])) + "\n")

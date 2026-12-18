@@ -6,7 +6,21 @@ sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
 VAULT = os.path.abspath(os.path.join(HERE, "..", "..", "..", ".."))
 PDF = os.path.join(VAULT, "0-INBOX", "raw-data", "རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས.pdf")
-OUT = os.path.join(VAULT, "1-SOURCES", "Text")
+OUT = os.environ.get("TUNGSHAK_OUT") or os.path.join(VAULT, "1-SOURCES", "Text")
+
+# Misprints corrected on the contributor's instruction, 2026-12-18: (text, block, as printed, corrected)
+FIXES = [
+    (1, "1-16", "འཆང་གི་འདེབས", "འཆང་གི་གསོལ་འདེབས"),
+    (7, "1-9", "ཚེ་ཚོམ༴", "ཐེ་ཚོམ༴"),
+    (7, "1-10", "ཚེ་ཚོམ༴", "ཐེ་ཚོམ༴"),
+    (8, "1-53", "དྲངས་པོ།།", "དྲངས་པའོ།།"),
+    (17, "0-1", "གཅད་པ་", "བཅད་པ་"),
+    (20, "1-39", "ལས་གྱི་", "ལས་ཀྱི་"),
+]
+def source_note(n):
+    f = [x for x in FIXES if x[0] == n]
+    if not f: return "Words kept as printed, misprints included."
+    return "Words kept as printed, except misprints corrected on the contributor's instruction, 2026-12-18 (block: printed > corrected): " + "; ".join(f"{i}: {a} > {b}" for _, i, a, b in f) + "."
 
 def stream(doc):
     S = []
