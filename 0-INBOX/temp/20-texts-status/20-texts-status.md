@@ -11,7 +11,7 @@ State of the work on 2026-12-18, for colleagues who continue it. This folder is 
 
 | Part | Where | State |
 |---|---|---|
-| Tibetan texts | `1-SOURCES/Text/` | 20 files, 627 segments. Segmented and numbered; every segment has an ID. All still `status: 0-raw` |
+| Tibetan texts | `1-SOURCES/Text/` | 20 files, 640 segments. Segmented and numbered; every segment has an ID. All still `status: 0-raw` |
 | Machine translations | `3-TRANSFORMATIONS/Translations/Gemini/<language>/` | 8 texts × 6 languages = 48 files. Not checked by a person. `status: draft` |
 | Transliterations | `3-TRANSFORMATIONS/Transliteration/<language>-phonetics/` | 8 texts × 7 languages = 56 files. `status: draft` |
 | English translations | – | None. Removed on purpose, see section 5 |
@@ -37,7 +37,7 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 | 10 | [གདུགས་ཤེར་སེང་གསུམ།](../../../1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md) | White Parasol, Heart Sūtra and Lion-Faced Ḍākinī | 48–57 | 54 | 4 | – |
 | 11 | [བཟང་སྤྱོད་སྨོན་ལམ།](../../../1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md) | The King of Aspiration Prayers: Excellent Conduct | 57–70 | 68 | – | – |
 | 12 | [བྱམས་སྨོན།](../../../1-SOURCES/Text/12-བྱམས་སྨོན།-bo.md) | The Aspiration Prayer of Maitreya | 70–75 | 26 | – | – |
-| 13 | [ཀུན་བཟང་སྨོན་ལམ།](../../../1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md) | The Aspiration Prayer of Samantabhadra | 75–81 | 32 | – | – |
+| 13 | [ཀུན་བཟང་སྨོན་ལམ།](../../../1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md) | The Aspiration Prayer of Samantabhadra | 75–81 | 45 | – | – |
 | 14 | [མཚོ་རྒྱལ་སྨོན་ལམ་མཧཱ་གུ་རུ།](../../../1-SOURCES/Text/14-མཚོ་རྒྱལ་སྨོན་ལམ་མཧཱ་གུ་རུ།-bo.md) | Yeshe Tsogyal's Aspiration Prayer, Mahā Guru | 81–85 | 23 | – | – |
 | 15 | [ཕྱོགས་བཅུ་དུས་བཞི།](../../../1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md) | The Aspiration Prayer of the Ten Directions and Four Times | 85–87 | 16 | – | – |
 | 16 | [སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།](../../../1-SOURCES/Text/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo.md) | Aspiration Prayer for the Flourishing of the Early Translation Teachings | 88–93 | 32 | – | མི་ཕམ་འཇམ་དབྱངས་རྣམ་རྒྱལ་རྒྱ་མཚོ། |
