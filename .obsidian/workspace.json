@@ -198,8 +198,12 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "45cec268458b2c7f",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "4-SYSTEM/Skills/tibetan-segment/scripts/segment_tibetan.py",
+    "4-SYSTEM/Skills/tibetan-segment/SKILL.md",
+    "4-SYSTEM/Skills/tibetan-segment/scripts",
+    "4-SYSTEM/Skills/tibetan-segment",
     "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md",
     "1-SOURCES/Text/18-རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.md",
@@ -224,8 +228,6 @@
     "1-SOURCES/Text/20-ཐུབ་ཆོག་བྱིན་རླབས་གཏེར་མཛོད-bo.md",
     "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ-bo.md",
     "1-SOURCES/Text/18-རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས-bo.md",
-    "1-SOURCES/Text/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ-bo.md",
-    "1-SOURCES/Text/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ-bo.md",
     "0-INBOX/temp/tungshak-bumsok/scripts/verify.py",
     "0-INBOX/temp/tungshak-bumsok/scripts/sedR2Mhs3",
     "0-INBOX/temp/tungshak-bumsok/scripts/build.py",
@@ -233,8 +235,6 @@
     "0-INBOX/temp/tungshak-bumsok/scripts",
     "0-INBOX/temp/tungshak-bumsok",
     "0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས་འདོན་བསྒྲིགས.pdf",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks"
+    "gemini-scribe/Scheduled-Tasks/Runs"
   ]
 }
