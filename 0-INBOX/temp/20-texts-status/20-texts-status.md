@@ -70,7 +70,7 @@ These were decided by the contributor. Please keep to them.
 - Tibetan titles and names in the properties end with a shad, except after the letter ག.
 
 **Small print**
-- Small letters in the book (yigchung) are marked `<small>…</small>`, judged by print size, not by meaning.
+- Small letters in the book (yigchung) are marked `<small>…</small>`, judged by print size, not by meaning. One exception: a first line that ends in `ནི།`, such as `༈ ཀུན་ཏུ་བཟང་པོའི་སྨོན་ལམ་ནི།`, is always marked as yigchung, though the book prints it in large letters. This applies to texts 6, 9, 12, 13 and 17. Text 10 begins with a section heading, which is not tagged.
 
 ## 4. Translations and transliterations
 

@@ -347,6 +347,20 @@ def attach_embeds(units):
     return out
 
 
+def _announces_text(lines):
+    """The first line of a file that ends in ནི། (༈ ཀུན་ཏུ་བཟང་པོའི་སྨོན་ལམ་ནི།) announces the
+    text: yigchung, whatever its print size. A verse line is not meant: it closes
+    with ། །, or the line under it in the same block has its meter."""
+    t = strip_id(lines[0])[0].strip()
+    if "<" in t or not re.search(r"ནི།$", t) or syllables(t) > 60:
+        return False
+    if len(lines) > 1:
+        nxt = TAG.sub("", strip_id(lines[1])[0]).strip()
+        if not HEAD_MARK.match(nxt) and meter_of(nxt) == meter_of(t):
+            return False
+    return True
+
+
 def parse(path, auto_small=False):
     raw = open(path, encoding="utf-8").read().replace("\r\n", "\n")
     fm, body = "", raw
@@ -381,8 +395,14 @@ def parse(path, auto_small=False):
             units.append(Unit("rubric", joined, bid, bi, chapter))
             continue
         phys = []
+        opens = all(u.kind in ("heading", "raw", "embed") for u in units)
         for li, line in enumerate(lines):
             text = strip_id(line)[0] if li == len(lines) - 1 else line.rstrip()
+            if li == 0 and opens and _announces_text(lines):
+                u = Unit("rubric", f"<small>{text.strip()}</small>", bid, bi, chapter)
+                u.flags.append("auto-small-first-line")
+                units.append(u)
+                continue
             om = re.match(r"^(.*?(?:[།༔ཿ]|\S\s))\s*(ༀ[་།]?)\s*$", text)
             if om and TIB_LETTER.search(TAG.sub("", om.group(1))):
                 text = om.group(1)

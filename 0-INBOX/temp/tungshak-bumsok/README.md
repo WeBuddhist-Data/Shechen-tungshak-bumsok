@@ -14,7 +14,7 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 
 ## Rules used
 
-- Small print (25 pt; the body is 47 pt) is `<small>…</small>`. Nothing was judged by meaning.
+- Small print (25 pt; the body is 47 pt) is `<small>…</small>`. Nothing was judged by meaning. One exception: a first line that ends in `ནི།`, such as `༈ ཀུན་ཏུ་བཟང་པོའི་སྨོན་ལམ་ནི།`, is marked as yigchung on the contributor's instruction, though the book prints it in large letters.
 - `^0-N` is the printed heading and what stands before the recited text; the recited text starts at `^1-1`. Text 10 holds four printed sections, so it has four `##` headings. Texts 1 and 4 have no printed heading. In text 1 the six prayer titles, small print in the book, are `##` headings on the contributor's instruction. In text 19 the one prayer title in small print is a `##` heading too; the three verses before it are `^0-2` to `^0-4`.
 - Line and stanza breaks are editorial: the book runs on without them. The words are as printed, apart from the corrections listed below.
 - File names are the Tibetan titles exactly as on the contents page (final shad included), with the book's order in front and `-bo` behind, on the contributor's instruction (2026-12-18). This is the "native-script filenames" alternative of `1-SOURCES/About Sources.md`; it still has to be declared in the vault annex.
@@ -58,6 +58,7 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 - 2026-12-18: text 13: the contributor split the six- and seven-line segments into parts of two to four lines, and moved the last line of four five-line segments to the segment after it; blocks renumbered (`^1-1` to `^1-45`). The set is now 652 blocks (641 segments and 11 headings).
 - 2026-12-18: text 13: `འབྲས་བུ་དམྱལ་བའི་གནས་སུ་ལྟུང་༔` moved back from `^1-34` to the end of `^1-33` on the contributor's instruction; no ID changed.
 - 2026-12-18: text 13: the contributor joined `^1-34` and `^1-35`; blocks renumbered (`^1-1` to `^1-44`). The set is now 651 blocks (640 segments and 11 headings).
+- 2026-12-18: first lines that end in `ནི།` marked as yigchung on the contributor's instruction: `^0-1` of texts 6, 9, 12, 13 and 17. The heading that opens text 10 is left as it is. No word and no ID changed.
 
 ## Misprints corrected (the list is in `scripts/common.py`)
 
