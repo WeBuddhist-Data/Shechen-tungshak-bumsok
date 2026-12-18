@@ -29,9 +29,9 @@ def source_note(n):
     return "Words kept as printed, except misprints corrected on the contributor's instruction, 2026-12-18 (block: printed > corrected): " + "; ".join(f"{i}: {a} > {b}" for _, i, a, b in f) + "."
 
 def space_shads(txt):
-    """In a stanza (two lines or more) joined shads are separated, on the contributor's instruction, 2026-12-18. Small print and the closing mark །། །། are left as they are."""
+    """In a stanza (two lines or more) joined shads are separated, on the contributor's instruction, 2026-12-18. Small print and the closing marks །། །། and ། །། are left as they are."""
     L = txt.split("\n")
-    return txt if len(L) < 2 else "\n".join(l if "<small>" in l or l.endswith("།། །།") else re.sub("།(?=།)", "། ", l) for l in L)
+    return txt if len(L) < 2 else "\n".join(l if "<small>" in l or l.endswith("། །།") else re.sub("།(?=།)", "། ", l) for l in L)
 
 # Lines the book shortens with ༴, written in full on the contributor's instruction, 2026-12-18.
 # FULL: text -> shortened line -> the full line as printed elsewhere in the same text. SHORT: text -> block -> its shortened lines.
