@@ -11,7 +11,7 @@ State of the work on 2026-12-18, for colleagues who continue it. This folder is 
 
 | Part | Where | State |
 |---|---|---|
-| Tibetan texts | `1-SOURCES/Text/` | 20 files, 640 segments. Segmented and numbered; every segment has an ID. All still `status: 0-raw` |
+| Tibetan texts | `1-SOURCES/Text/` | 20 files, 639 segments. Segmented and numbered; every segment has an ID. All still `status: 0-raw` |
 | Machine translations | `3-TRANSFORMATIONS/Translations/Gemini/<language>/` | 8 texts × 6 languages = 48 files. Not checked by a person. `status: draft` |
 | Transliterations | `3-TRANSFORMATIONS/Transliteration/<language>-phonetics/` | 8 texts × 7 languages = 56 files. `status: draft` |
 | English translations | – | None. Removed on purpose, see section 5 |
@@ -40,7 +40,7 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 | 13 | [ཀུན་བཟང་སྨོན་ལམ།](../../../1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md) | The Aspiration Prayer of Samantabhadra | 75–81 | 45 | – | – |
 | 14 | [མཚོ་རྒྱལ་སྨོན་ལམ་མཧཱ་གུ་རུ།](../../../1-SOURCES/Text/14-མཚོ་རྒྱལ་སྨོན་ལམ་མཧཱ་གུ་རུ།-bo.md) | Yeshe Tsogyal's Aspiration Prayer, Mahā Guru | 81–85 | 23 | – | – |
 | 15 | [ཕྱོགས་བཅུ་དུས་བཞི།](../../../1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md) | The Aspiration Prayer of the Ten Directions and Four Times | 85–87 | 16 | – | – |
-| 16 | [སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།](../../../1-SOURCES/Text/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo.md) | Aspiration Prayer for the Flourishing of the Early Translation Teachings | 88–93 | 32 | – | མི་ཕམ་འཇམ་དབྱངས་རྣམ་རྒྱལ་རྒྱ་མཚོ། |
+| 16 | [སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།](../../../1-SOURCES/Text/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo.md) | Aspiration Prayer for the Flourishing of the Early Translation Teachings | 88–93 | 31 | – | མི་ཕམ་འཇམ་དབྱངས་རྣམ་རྒྱལ་རྒྱ་མཚོ། |
 | 17 | [བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།](../../../1-SOURCES/Text/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.md) | Verses of Auspiciousness | 93–97 | 22 | – | – |
 | 18 | [རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས།](../../../1-SOURCES/Text/18-རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས།-bo.md) | Supplication of Vajrāsana | 98–100 | 11 | – | རྒྱལ་ཁམས་པ་མངྒ་ལ། |
 | 19 | [ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།](../../../1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md) | Long Life, Dedication and Aspiration Prayers | 100–103 | 19 | 1 | – |
@@ -55,6 +55,7 @@ These were decided by the contributor. Please keep to them.
 **Names and IDs**
 - File name: number, Tibetan title as on the contents page, then `-bo.md`.
 - Every segment ends with an ID such as `^1-5`. `^0-N` is the printed heading and what stands before the recited text. A section heading has `^N-0`.
+- The `#` heading is the text's own full title line and keeps its ID `^0-1` (changed 2026-12-27). Texts 1, 4, 10 and 17 have no such line; their heading is the title on the contents page.
 - Prayer titles inside texts 1, 10 and 19 are `##` headings.
 
 **Segments**
@@ -70,7 +71,7 @@ These were decided by the contributor. Please keep to them.
 - Tibetan titles and names in the properties end with a shad, except after the letter ག.
 
 **Small print**
-- Small letters in the book (yigchung) are marked `<small>…</small>`, judged by print size, not by meaning. One exception: a first line that ends in `ནི།`, such as `༈ ཀུན་ཏུ་བཟང་པོའི་སྨོན་ལམ་ནི།`, is always marked as yigchung, though the book prints it in large letters. This applies to texts 6, 9, 12, 13 and 17. Text 10 begins with a section heading, which is not tagged.
+- Small letters in the book (yigchung) are marked `<small>…</small>`, judged by print size, not by meaning. One exception: a first line that ends in `ནི།`, such as `༈ ཀུན་ཏུ་བཟང་པོའི་སྨོན་ལམ་ནི།`, is always marked as yigchung, though the book prints it in large letters. This applies to text 17. A heading is not tagged, so the title lines of texts 6, 9, 12 and 13 are not tagged since they became `#` headings.
 
 ## 4. Translations and transliterations
 

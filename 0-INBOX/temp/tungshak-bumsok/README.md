@@ -59,6 +59,8 @@ Source: `0-INBOX/raw-data/རྡོར་གདན་ལྟུང་བཤགས
 - 2026-12-18: text 13: `འབྲས་བུ་དམྱལ་བའི་གནས་སུ་ལྟུང་༔` moved back from `^1-34` to the end of `^1-33` on the contributor's instruction; no ID changed.
 - 2026-12-18: text 13: the contributor joined `^1-34` and `^1-35`; blocks renumbered (`^1-1` to `^1-44`). The set is now 651 blocks (640 segments and 11 headings).
 - 2026-12-18: first lines that end in `ནི།` marked as yigchung on the contributor's instruction: `^0-1` of texts 6, 9, 12, 13 and 17. The heading that opens text 10 is left as it is. No word and no ID changed.
+- 2026-12-27: the short contents-page title above each text removed and the text's own full title line made the `#` heading, on the contributor's instruction, with `scripts/full_titles.py` (texts 2, 3, 5 to 9, 11 to 16, 18 to 20, and text 21). The line keeps its ID `^0-1`, because translations link to it and list it. As headings, the title lines of texts 6, 9, 12 and 13 no longer have `<small>` tags. Texts 1, 4, 10 and 17 have no full title line and keep the short title. `build.py` still writes the old layout.
+- 2026-12-27: text 16: the longer title line (`…ཞལ་ལུང་ཞེས་བྱ་བ།`, before `^0-2`) made the `#` heading as `^0-1`, on the contributor's instruction. The printed short heading `༈ སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།` left out, and `^0-3`, `^0-4` renumbered `^0-2`, `^0-3`. Nothing linked to them. Text 16 has one segment fewer.
 
 ## Misprints corrected (the list is in `scripts/common.py`)
 
