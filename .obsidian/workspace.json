@@ -15,7 +15,10 @@
               "state": {
                 "file": "1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "13-ཀུན་བཟང་སྨོན་ལམ།-bo"
