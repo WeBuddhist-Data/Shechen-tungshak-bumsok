@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md",
+                "file": "1-SOURCES/Text/21-འཕགས་པ་བཀྲ་ཤིས་བརྒྱད་པ།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "13-ཀུན་བཟང་སྨོན་ལམ།-bo"
+              "title": "21-འཕགས་པ་བཀྲ་ཤིས་བརྒྱད་པ།-bo"
             }
           }
         ]
@@ -204,6 +204,7 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
+    "1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md",
     "0-INBOX/temp/bkra-shis-brgyad-pa/sed8wh9Dz",
     "0-INBOX/temp/bkra-shis-brgyad-pa/segment-bkra-shis-brgyad-pa.py",
     "1-SOURCES/Text/21-འཕགས་པ་བཀྲ་ཤིས་བརྒྱད་པ།-bo.md",
@@ -228,7 +229,6 @@
     "1-SOURCES/Text/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo.md",
     "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md",
     "1-SOURCES/Text/14-མཚོ་རྒྱལ་སྨོན་ལམ་མཧཱ་གུ་རུ།-bo.md",
-    "1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md",
     "1-SOURCES/Text/12-བྱམས་སྨོན།-bo.md",
     "1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
@@ -240,7 +240,6 @@
     "0-INBOX/temp/20-texts-status",
     "0-INBOX/temp/handover-20-texts",
     "3-TRANSFORMATIONS/Transliteration/it-phonetics",
-    "3-TRANSFORMATIONS/Transliteration/fr-phonetics",
-    "3-TRANSFORMATIONS/Transliteration/es-phonetics"
+    "3-TRANSFORMATIONS/Transliteration/fr-phonetics"
   ]
 }
