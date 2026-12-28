@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: italian
 transliteration_of: "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md"
-segments_without_source: [0-1, 1-29, 1-30]
+segments_without_source: [0, 1-29, 1-30]
 segments_from_other_texts: "1-32 from text 35 ^1-9; 1-34 from text 35 ^1-13"
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/it-phonetics/13-the-branch-of-confession-bo-phon-it.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3

@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Cyrl
 phonetics_for: russian
 transliteration_of: "1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md"
-segments_without_source: [0-1, 1-64]
+segments_without_source: [0, 1-64]
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/ru-phonetics/35-samantabhadras-king-of-aspiration-prayers-bo-phon-ru.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
 source_description: "Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."
@@ -19,19 +19,19 @@ status: draft
 
 # Владыка пожеланий: пожелание о совершении благодеяний
 
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-1]]
 
 ГЬЯ КАР КЭ ДУ
-АРЬЯ БхАДРАЧАРЬЯ ПРАНИДхАНА РАДЖА ^0-2
+АРЬЯ БхАДРАЧАРЬЯ ПРАНИДхАНА РАДЖА ^0-1
+
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+
+БЁ КЭ ДУ
+ПхАК ПА САНг ПО ЧЁ ПЭЙ МЁН ЛАМ ГЬИ ГЬЯЛ ПО ^0-2
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-3]]
 
-БЁ КЭ ДУ
-ПхАК ПА САНг ПО ЧЁ ПЭЙ МЁН ЛАМ ГЬИ ГЬЯЛ ПО ^0-3
-
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-4]]
-
-ПхАК ПА ДЖАМ ПАЛ ШЁН НУР ГЬЮР ПА ЛА ЧхАК ЦхАЛ ЛО ^0-4
+ПхАК ПА ДЖАМ ПАЛ ШЁН НУР ГЬЮР ПА ЛА ЧхАК ЦхАЛ ЛО ^0-3
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^1-1]]
 

@@ -12,9 +12,11 @@ Source: `0-INBOX/raw-data/BDE GSHEGS SO LNGAI MCHOD CHOG - P-1 PDF 1.pdf` (7 pag
 - Shads follow the rules of the other texts. The line-start shad `༑` is written `།`.
 - Segments follow texts 05 and 06. Small print was judged by print size.
 
-## Possible misprints, kept as printed
+## Misprints corrected
 
-| Block | Printed | Texts 05 / 06 |
+Corrected in text 22 on 2026-12-27 with the user's approval, to the wording of texts 05 and 06. `transcription.txt` keeps the printed forms, and `build.py` rebuilds the text without these corrections.
+
+| Block | Printed | Corrected to |
 |---|---|---|
 | `^1-4` | `མངོན་གསུམ་` | `མངོན་སུམ་` |
 | `^1-12` | `ཆེན་པའི་ངོ་བོར་བལྟར་ཞིང་` | `ཆེན་པོའི་ངོ་བོར་བལྟ་ཞིང་` |

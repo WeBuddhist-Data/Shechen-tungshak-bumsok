@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Cyrl
 phonetics_for: russian
 transliteration_of: "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md"
-segments_without_source: [0-1, 1-14, 1-15, 1-16]
+segments_without_source: [0, 1-14, 1-15, 1-16]
 segments_from_other_texts: "1-11 from text 11 ^1-7; 1-12 from text 11 ^1-8; 1-13 from text 11 ^1-9"
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/ru-phonetics/04-recollection-of-the-three-jewels-bo-phon-ru.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
@@ -20,9 +20,9 @@ status: draft
 
 # Памятование о Трех Драгоценностях
 
-![[1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md#^0-2]]
+![[1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md#^0-1]]
 
-ТхАМ ЧЕ КЬЕН ПА ЛА ЧхАК ЦхАЛ ЛО ^0-2
+ТхАМ ЧЕ КЬЕН ПА ЛА ЧхАК ЦхАЛ ЛО ^0-1
 
 ![[1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md#^1-1]]
 

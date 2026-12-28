@@ -43,7 +43,10 @@ if hasattr(sys.stdout, "reconfigure"):
 
 TIB = re.compile(r"[ༀ-࿿]")
 TIB_LETTER = re.compile(r"[ཀ-ྼ]")
-ID_RE = re.compile(r"\s*\^([0-9][\w-]*)\s*$")
+# a block ID: ^0 (title), ^1-0 / ^1-2-0 (headings), ^1-5 (segments); the part before the first
+# hyphen may also be a Roman numeral (front matter, ^I-1) or a lowercase letter (back matter, ^a-1)
+ID = r"(?:[0-9]|[IVX]+-|[a-z]-)[\w-]*"
+ID_RE = re.compile(r"\s*\^(" + ID + r")\s*$")
 SMALL_FULL = re.compile(r"^\s*(?:<span[^>]*>\s*)?<small>(.*?)</small>\s*(?:</span>\s*)?$", re.S)
 SPAN_OPEN = re.compile(r"<span[^>]*>")
 TAG = re.compile(r"</?(?:small|span)[^>]*>")
@@ -1437,6 +1440,12 @@ def already_grouped(units):
     return len(size) >= 4 and sum(3 <= v <= 8 for v in size.values()) >= 0.6 * len(size)
 
 
+def title_id(line):
+    """The title of the text (its `# ` line) always carries ^0. Returns (line, the old ID)."""
+    text, old = strip_id(line)
+    return f"{text} ^0", old
+
+
 def assign_ids(segs, fmt_single):
     counters = collections.defaultdict(int)
     for s in segs:
@@ -1451,7 +1460,7 @@ def own_ref(stem):
     """Matches a reference to a block of this same file: [[#^1-6]], "<stem>#^1-6",
     [[path/<stem>.md#^1-6]]; a reference to another file never matches."""
     names = "|".join(re.escape(x) for x in sorted({stem, re.sub(r"-bo$", "", stem)}, key=len, reverse=True))
-    return re.compile(r"((?:(?<=\[\[)|(?<=\")|(?<![^/\[\"\s])(?:" + names + r")(?:\.md)?)#)\^([0-9][\w-]*)")
+    return re.compile(r"((?:(?<=\[\[)|(?<=\")|(?<![^/\[\"\s])(?:" + names + r")(?:\.md)?)#)\^(" + ID + r")")
 
 
 def remap_internal_refs(segs, stem):
@@ -1497,7 +1506,7 @@ def stream(path):
         end = raw.find("\n---\n", 4)
         if end != -1:
             raw = raw[end + 5:]
-    raw = re.sub(r"(?m)\s*\^[0-9][\w-]*\s*$", "", raw)
+    raw = re.sub(r"(?m)\s*\^" + ID + r"\s*$", "", raw)
     raw = TAG.sub("", raw)
     return "".join(TIB.findall(raw.replace("༌", "་")))
 
@@ -1517,6 +1526,13 @@ def cmd_segment(a):
             if s.kind == "stanza":
                 s.lines = [space_shads(ln) for ln in s.lines]
     assign_ids(segs, fmt_single)
+    old_title = None
+    for s in segs:
+        if s.verbatim and s.lines[0].startswith("# "):
+            first, *rest = s.lines[0].split("\n")
+            first, old_title = title_id(first)
+            s.lines[0] = "\n".join([first] + rest)
+            break
     stem = os.path.splitext(os.path.basename(a.input))[0]
     remap_internal_refs(segs, stem)
     out = a.out or os.path.join(os.path.dirname(a.input), f"{stem}.segmented.md")
@@ -1534,7 +1550,7 @@ def cmd_segment(a):
                     f"{','.join(s.flags)}\t{TAG.sub('', txt)[:90]}\n")
     with open(mp, "w", encoding="utf-8", newline="\n") as f:
         f.write("old_id\tnew_ids\n")
-        m = collections.OrderedDict()
+        m = collections.OrderedDict([(old_title, ["0"])] if old_title else [])
         for s in segs:
             if s.verbatim:
                 continue
@@ -1556,11 +1572,11 @@ def cmd_segment(a):
     return 0 if ok else 2
 
 
-STRAY_ID = re.compile(r"[ \t]*(?<![#\w])\^([0-9][\w-]*)(?=\s|$)")
+STRAY_ID = re.compile(r"[ \t]*(?<![#\w])\^(" + ID + r")(?=\s|$)")
 
 
 def cmd_renumber(a):
-    """Keep every segment as it stands; give the blocks of each chapter 1, 2, 3 … again."""
+    """Keep every segment as it stands; give the title ^0 and the blocks of each chapter 1, 2, 3 …"""
     with open(a.input, encoding="utf-8", newline="") as f:
         raw = f.read()
     eol = "\r\n" if "\r\n" in raw else "\n"
@@ -1592,13 +1608,23 @@ def cmd_renumber(a):
     single = bool(used) and all("-" not in x for i in used for x in i)
     chapter, governed, counters = None, False, collections.Counter()
     mapping, no_id, warn, new_ids = collections.OrderedDict(), [], [], []
+    titled = False
     for n, (b, found, is_content) in enumerate(zip(blocks, ids, content)):
         if not is_content:
             new_ids.append(None)
+            if lines[b[0]].startswith("# "):
+                if titled:
+                    warn.append(f"a second `# ` title (a text has one): {lines[b[0]][:60]}")
+                else:
+                    titled = True
+                    lines[b[0]], old = title_id(lines[b[0]])
+                    if old:
+                        mapping.setdefault(old, []).append("0")
+                continue
             if lines[b[0]].startswith("#"):
                 if found and found[-1].endswith("-0"):
                     chapter, governed = "-".join(found[-1][:-2].split("-")[:max(1, depth)]), True
-                elif not lines[b[0]].startswith("# "):
+                else:
                     warn.append(f"heading without a ^N-0 ID, so it starts no chapter: {lines[b[0]][:60]}")
             continue
         own = [x.rsplit("-", 1)[0] for x in found if "-" in x]

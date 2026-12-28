@@ -191,7 +191,7 @@ Inserts root-verse transclusion links into a commentary or a second version of t
 → [`transclusion/SKILL.md`](transclusion/SKILL.md)
 
 ### `tibetan-segment`
-Segments a Tibetan liturgical text into chantable units: stanzas of 4 lines (3, 5 or 6 where a refrain, meter change or the sense requires), prose cut between whole sentences and clauses (a 30–40 syllable breath mode on request), opening words joined to the first verse line, whole mantras, and every instruction, note and colophon in `<small>`. Also renews the block IDs of a hand-edited file without changing its segments (`renumber`). Writes the segmented copy, a review report and an old→new ID map to `0-INBOX/temp/`; the source is replaced only on human confirmation.
+Segments a Tibetan liturgical text into chantable units: stanzas of 4 lines (3, 5 or 6 where a refrain, meter change or the sense requires), prose cut between whole sentences and clauses (a 30–40 syllable breath mode on request), opening words joined to the first verse line, whole mantras, and every instruction, note and colophon in `<small>`. Also renews the block IDs of a hand-edited file without changing its segments (`renumber`). Gives the `#` title `^0`. Writes the segmented copy, a review report and an old→new ID map to `0-INBOX/temp/`; the source is replaced only on human confirmation.
 → [`tibetan-segment/SKILL.md`](tibetan-segment/SKILL.md)
 
 ---

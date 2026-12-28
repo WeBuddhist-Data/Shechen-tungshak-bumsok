@@ -8,7 +8,8 @@ description: >
   (about 25–70 syllables; a 30–40 syllable breath mode on request), short opening words
   such as ཨེ་མ་ཧོ༔ joined to the first verse line, mantras kept whole, and every
   instruction, note and colophon (yigchung) set apart in <small>…</small> — with short
-  rubrics such as ལན་གསུམ། kept on the line they follow. Also renews the segment IDs of a
+  rubrics such as ལན་གསུམ། kept on the line they follow. The title of the text carries ^0
+  and every other heading an ID ending in -0. Also renews the segment IDs of a
   file that was segmented or edited by hand, without touching its segments. A bundled
   script does the deterministic pass and proves nothing was lost; the model then reviews
   every flagged segment by meaning, rhyme and rhythm.
@@ -55,7 +56,7 @@ All written to `0-INBOX/temp/` — never over the source:
 
 | File | Content |
 |---|---|
-| `0-INBOX/temp/<stem>.segmented.md` | The segmented text, same frontmatter, headings unchanged, new block IDs |
+| `0-INBOX/temp/<stem>.segmented.md` | The segmented text, same frontmatter, same headings (the title gets `^0`), new block IDs |
 | `0-INBOX/temp/<stem>.segreport.tsv` | One row per segment: new ID, kind, lines, syllables, old IDs, flags, preview |
 | `0-INBOX/temp/<stem>.idmap.tsv` | `old_id → new_id(s)` for every old block — needed by every file that transcludes the source |
 
@@ -98,7 +99,7 @@ Shape rules:
 - **Shads** — at the end of a stanza line a closed `།།` is written `། །`. The closing mark of a text or section (`། །།`, `།། །།`), prose and small print stay as printed. `--keep-shads` turns this off.
 - **Rubric** — `<small>…</small>` alone in its block; an existing `<span class="ann-…">` wrapper is kept.
 - **Inline rubric** — a short instruction after a verse or prose line stays on that line in `<small>`, with exactly the spacing the source had before it.
-- **IDs** — `^chapter-n` renumbered from 1 within each chapter (`^n` when the frontmatter says `verse_id_format: verse`); headings and their `-0` IDs are untouched. A same-file reference such as `data-from="<stem>#^1-6"` is rewritten to the new ID.
+- **IDs** — `^chapter-n` renumbered from 1 within each chapter (`^n` when the frontmatter says `verse_id_format: verse`); the title takes `^0`; the other headings and their `-0` IDs are untouched (rule 26). A same-file reference such as `data-from="<stem>#^1-6"` is rewritten to the new ID.
 
 ---
 
@@ -119,7 +120,7 @@ Shape rules:
 7. A **rubric** is anything not chanted: instructions (`ཞེས་ལན་གསུམ།`, `ཅི་ནུས་བཟླ།`, `…བྱའོ།`, `…ཕུལ།`), section announcements (`སེམས་བསྐྱེད་ནི།`, `བྱིན་གྱིས་བརླབ་པ་ནི།`), source notes (`སྤྱོད་འཇུག་ལས།`), and colophons (`…མཛད་པའོ།`, `…སྦྱར་བ་དགེའོ།`, `…རྫོགས་སོ།`, `སརྦ་མངྒ་ལཾ།`). Every rubric is wrapped in `<small>`.
    **The end-title of a work is a colophon**, even when it is the sūtra's or dhāraṇī's own closing line and even though it is printed like text: `འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ་རྫོགས་སོ། །` ("This completes the Heart Sūtra") is `<small>`, never chanted. Any line `<title> རྫོགས་སོ། །` (also `རྫོགས་སྷོ`, `ཚར་རོ`, `གྲུབ་བོ`, `རྫོགས་པའོ`) gets this treatment; the script wraps it automatically and flags it `auto-small-colophon`. Wrap the corresponding line of each block-aligned translation in `<small>` too.
 7a. **Print size decides what is yigchung**, where the print is at hand: what is set in small type is `<small>`, what is set in large type is not, whatever it means. The formulas of rule 7 are for sources that do not show the size. Rule 7b is the one exception.
-7b. **A first line that ends in `ནི།` is yigchung**, in every file, even when the book prints it in large type: `<small>༈ ཀུན་ཏུ་བཟང་པོའི་སྨོན་ལམ་ནི།</small> ^0-1`. It announces the text and is not recited. The whole line goes inside the tag with its opening mark; the ID stays outside. The script does this and flags it `auto-small-first-line`. It does not apply to a `##` heading, nor to the first line of a stanza (`…ཚོགས་གཉིས་ནི། །`). `renumber` changes only IDs, so in a hand-edited file add the tag by hand.
+7b. **A first line that ends in `ནི།` is yigchung**, in every file, even when the book prints it in large type: `<small>༈ ཀུན་ཏུ་བཟང་པོའི་སྨོན་ལམ་ནི།</small> ^0-1`. Once that line is made the `#` title of the file, rule 26 applies instead: no `<small>`, and `^0`. It announces the text and is not recited. The whole line goes inside the tag with its opening mark; the ID stays outside. The script does this and flags it `auto-small-first-line`. It does not apply to a `#` or `##` heading, nor to the first line of a stanza (`…ཚོགས་གཉིས་ནི། །`). `renumber` changes only IDs, so in a hand-edited file add the tag by hand.
 8. **A short opening word goes on the first verse line**, after one space: `ཨེ་མ་ཧོ༔ སྐྱེས་མཆོག་…`, `ཧཱུྃ༔ …`, `ན་མོ། …`, `ཨ། …`, `ཨོཾ་སྭསྟི། …`. It opens the stanza and does not count as a line or in the meter (flag `opener-joined`). Before prose, or with nothing after it, it stays a segment of its own.
 8a. **These stand alone**: a homage `ན་མོ་གུ་རུ༔` / `…ལ་ཕྱག་འཚལ་ལོ། །` before a sūtra, `བམ་པོ་དང་པོ།`, and a title marked with ༈ or ༄༅. The two title formulas `རྒྱ་གར་སྐད་དུ། …` and `བོད་སྐད་དུ། …` are each one segment with the title that follows them.
 8b. **A mantra printed over several lines is one segment**: `ཨོཾ་ཡེ་དྷརྨཱ་…`, `ཏདྱ་ཐཱ།` + `ག་ཏེ་ག་ཏེ་…` (flag `mantra-joined`). Two mantras that each end in སྭཱ་ཧཱ / ཧཱུྃ / ཕཊ stay apart.
@@ -176,10 +177,21 @@ Shape rules:
 
 ### F. The finished source file
 
-The script does not do these; they are part of formatting a new text by hand or from a PDF.
+Apart from the title's `^0`, the script does not do these; they are part of formatting a new text by hand or from a PDF.
 
-26. **Headings.** One file that holds several prayers gets a level-2 heading for each, taken from its small-print title without the ༄༅: `## 2. ཚིག་བདུན་གསོལ་འདེབས། ^2-0`, and its segments run `^2-1, ^2-2 …`. Flag `suggest-heading` marks the candidates; a lone prayer keeps its title as small print.
-27. **`^0-N` is for what comes before the recited text**: the printed heading, the title line, an introduction. The recitation starts at `^1-1`.
+26. **Heading IDs — one rule for every text.** Every heading, the title included, carries an ID at the end of its line. Only the title is `^0`; every other heading ID ends in `-0`, and no segment ID ever does.
+
+    | Heading | ID | Its segments |
+    |---|---|---|
+    | `#` title of the text or book, one per file | `^0` | `^0-1, ^0-2 …` (rule 27) |
+    | `##` introduction or front matter | `^I-0`, `^II-0` | `^I-1, ^I-2 …` |
+    | `##` chapter, or one prayer of several | `^1-0`, `^2-0` | `^1-1, ^1-2 …` |
+    | `###` and deeper | full path + `-0`: `^1-2-0`, `^1-2-1-0`; no depth limit | numbered as the file already does; this rule sets only heading IDs |
+    | `##` back matter, colophon | `^a-0`, `^b-0` | `^a-1, ^a-2 …` |
+
+    The title is never `^0-1`: that is the first block after it. Never add a heading only to have a place for an ID. If the `#` line names a **collection** and the book stands at `##`, the collection still takes `^0` and the book `^1-0`. `segment` and `renumber` write the title's `^0` themselves; the other heading IDs are given by hand, and `renumber` warns about a heading that has none.
+26a. **Headings of a file with several prayers.** One file that holds several prayers gets a level-2 heading for each, taken from its small-print title without the ༄༅: `## 2. ཚིག་བདུན་གསོལ་འདེབས། ^2-0`, and its segments run `^2-1, ^2-2 …`. Flag `suggest-heading` marks the candidates; a lone prayer has only its `#` title.
+27. **`^0-N` is for what stands between the title and the recited text** when it has no heading of its own: a homage, the title in Sanskrit and Tibetan, an introduction. It starts at `^0-1`. The recitation starts at `^1-1`.
 28. **Shortened lines are written in full.** A line the print cuts short with ༴ is completed only from wording printed elsewhere in the same text, and only with the person's approval (flag `abbreviated`). Each such line, and every approved correction, goes into a changes file, one a line: `source text<TAB>text in the file<TAB>times it occurs`.
 29. **Names in the frontmatter.** A Tibetan title or name ends in a shad, except after ག: `ཐུབ་བསྟོད།`, but `བདེ་གཤེགས་སོ་ལྔའི་མཆོད་ཆོག`.
 30. **Nothing from memory.** Never complete, correct or supply a line because you know the prayer; another edition may be worded differently.
@@ -213,7 +225,7 @@ The script does not do these; they are part of formatting a new text by hand or 
    | `opener-joined`, `mantra-joined` | Rules 8 / 8b applied | Undo if the word was a title or homage, or the two lines are separate mantras |
    | `litany` | Lines of unequal length with one ending, grouped by about four (rule 15a) | Divide where the list itself divides |
    | `verse-with-mantra-words` | A verse line full of Sanskrit (`ཨོཾ་ཨཱཿཧཱུྃ་བཛྲ་གུ་རུ་…`) kept in its stanza | If it is recited as a mantra, give it its own segment |
-   | `suggest-heading` | A small-print prayer title in a file with several prayers (rule 26) | Make it a `## N. … ^N-0` heading and start its segments at `^N-1` |
+   | `suggest-heading` | A small-print prayer title in a file with several prayers (rule 26a) | Make it a `## N. … ^N-0` heading and start its segments at `^N-1` |
    | `abbreviated` | The line is cut short with ༴ (rule 28) | Show the person the full wording found in the same text; complete it only on their yes |
    | `suggest-small`, `check-rubric` | Is the line chanted or an instruction / colophon? | Wrap in `<small>` if not chanted (rule 7); otherwise leave |
    | `auto-small-trailing` | Was the trailing text really an instruction? | Unwrap if it is part of the chanted line |
@@ -259,7 +271,7 @@ For "update the segment IDs on this file": the person has joined, split or moved
 3. If the person named this file and asked for its IDs to be updated, that is the confirmation rule 3 needs: run it again with `--in-place`. Otherwise ask.
 4. Tell them what moved, and name any odd spot (a single line standing alone, a stanza of unusual length) as a question. Do not fix it unasked. Pass the map on if other files link to this one.
 
-`renumber` keeps every segment, heading and character. It removes an old ID left in the middle of a joined segment, gives an ID to a block that has none, starts again from 1 under each `^N-0` heading, and updates links inside the same file. A block without an ID is listed, because the map cannot tell which old segment it came from.
+`renumber` keeps every segment, heading and character. It gives the title `^0` (an old `^0-1` there is replaced, and the blocks after it move up to start at `^0-1`). It removes an old ID left in the middle of a joined segment, gives an ID to a block that has none, starts again from 1 under each `^N-0` heading, and updates links inside the same file. A block without an ID is listed, because the map cannot tell which old segment it came from.
 
 ---
 
@@ -276,5 +288,5 @@ For "update the segment IDs on this file": the person has joined, split or moved
 - [ ] No segment the person made by hand was changed, and every approved correction is in the changes file
 - [ ] Every distinct transclusion target of the source is still in the output, above the segment that holds its block
 - [ ] Every instruction, note and colophon is in `<small>`; short trailing rubrics (ལན་གསུམ།) stay on their line
-- [ ] Block IDs run in order within each chapter; headings and `-0` IDs unchanged; same-file `data-from` references point at the new IDs
+- [ ] Block IDs run in order within each chapter; the `#` title carries `^0`, every other heading an ID ending in `-0` (rule 26); same-file `data-from` references point at the new IDs
 - [ ] The person has the list of dependent files and the ID map; nothing in `1-SOURCES/` was replaced without their explicit confirmation

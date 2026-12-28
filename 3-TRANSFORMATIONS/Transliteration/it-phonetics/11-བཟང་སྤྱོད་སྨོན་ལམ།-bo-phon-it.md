@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: italian
 transliteration_of: "1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md"
-segments_without_source: [0-1, 1-64]
+segments_without_source: [0, 1-64]
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/it-phonetics/35-samantabhadras-king-of-aspiration-prayers-bo-phon-it.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
 source_description: "Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."
@@ -19,19 +19,19 @@ status: draft
 
 # Il Re delle Preghiere di Aspirazione di Samantabhadra
 
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-1]]
 
 GHIA KAR / KE DU
-ARYA BHADRACARYA PRANIDHANA RAJA ^0-2
+ARYA BHADRACARYA PRANIDHANA RAJA ^0-1
+
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+
+BÖ KE DU
+PAg PA / SANg PO / CIÖ PE / MÖN LAM / GHI GHIAL PO ^0-2
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-3]]
 
-BÖ KE DU
-PAg PA / SANg PO / CIÖ PE / MÖN LAM / GHI GHIAL PO ^0-3
-
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-4]]
-
-PAg PA / GIAM PAL / SCIÖN NUR / GHIUR PA / LA CIAg / TSAL LO ^0-4
+PAg PA / GIAM PAL / SCIÖN NUR / GHIUR PA / LA CIAg / TSAL LO ^0-3
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^1-1]]
 

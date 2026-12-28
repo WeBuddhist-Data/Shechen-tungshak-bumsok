@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: spanish
 transliteration_of: "1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md"
-segments_without_source: [0-1, 1-64]
+segments_without_source: [0, 1-64]
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/es-phonetics/35-samantabhadras-king-of-aspiration-prayers-bo-phon-es.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
 source_description: "Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."
@@ -19,19 +19,19 @@ status: draft
 
 # La Reina de las Plegarias de Aspiración: la Aspiración a la Conducta Excelente de los Seres Superiores
 
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-1]]
 
 gyagar kedu
-ārya bhadracarya praṇidhāna rāja ^0-2
+ārya bhadracarya praṇidhāna rāja ^0-1
+
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+
+böke du
+pagpa sangpo chöpe mönlam gyi gyalpo ^0-2
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-3]]
 
-böke du
-pagpa sangpo chöpe mönlam gyi gyalpo ^0-3
-
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-4]]
-
-pagpa jampal shönnur gyurpa la chagtsal lo ^0-4
+pagpa jampal shönnur gyurpa la chagtsal lo ^0-3
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^1-1]]
 

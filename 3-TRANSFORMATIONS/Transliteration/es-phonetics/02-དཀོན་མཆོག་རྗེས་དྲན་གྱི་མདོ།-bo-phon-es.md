@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: spanish
 transliteration_of: "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md"
-segments_without_source: [0-1, 1-14, 1-15, 1-16]
+segments_without_source: [0, 1-14, 1-15, 1-16]
 segments_from_other_texts: "1-11 from text 11 ^1-7; 1-12 from text 11 ^1-8; 1-13 from text 11 ^1-9"
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/es-phonetics/04-recollection-of-the-three-jewels-bo-phon-es.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
@@ -20,9 +20,9 @@ status: draft
 
 # La rememoración de las Tres Joyas
 
-![[1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md#^0-2]]
+![[1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md#^0-1]]
 
-tamche khyenpa la chagtsal lo ^0-2
+tamche khyenpa la chagtsal lo ^0-1
 
 ![[1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md#^1-1]]
 

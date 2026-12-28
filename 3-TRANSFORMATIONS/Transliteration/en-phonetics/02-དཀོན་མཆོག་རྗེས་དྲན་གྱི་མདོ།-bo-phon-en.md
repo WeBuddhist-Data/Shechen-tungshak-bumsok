@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: english
 transliteration_of: "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md"
-segments_without_source: [0-1, 1-14, 1-15, 1-16]
+segments_without_source: [0, 1-14, 1-15, 1-16]
 segments_from_other_texts: "1-11 from text 11 ^1-7; 1-12 from text 11 ^1-8; 1-13 from text 11 ^1-9"
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 1-SOURCES/Transliteration/04-recollection-of-the-three-jewels-bo-phon-en.md"
 copied_from_commit: f1bbae6e49bdc6e40277ed961bd4e24206a103be
@@ -20,9 +20,9 @@ status: draft
 
 # Recollection of the Three Jewels
 
-![[1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md#^0-2]]
+![[1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md#^0-1]]
 
-thamche khyenpa la chhagtshal lo ^0-2
+thamche khyenpa la chhagtshal lo ^0-1
 
 ![[1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md#^1-1]]
 

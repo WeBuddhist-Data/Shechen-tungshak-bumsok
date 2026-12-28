@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: english
 transliteration_of: "1-SOURCES/Text/12-བྱམས་སྨོན།-bo.md"
-segments_without_source: [0-1, 1-25]
+segments_without_source: [0, 1-25]
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 1-SOURCES/Transliteration/36-aspiration-prayer-of-maitreya-bo-phon-en.md"
 copied_from_commit: f1bbae6e49bdc6e40277ed961bd4e24206a103be
 source_description: "KIBI Publications, The Gate of Two Merits: Prayer Compilation of the Grand Kagyü Monlam (New Delhi, 2026). Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."

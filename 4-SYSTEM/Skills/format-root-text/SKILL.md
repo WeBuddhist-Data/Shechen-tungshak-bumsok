@@ -32,7 +32,7 @@ spec for block IDs and heading hierarchy. The block ID is the single most
 important linking mechanism for verse-level references.
 
 ### 1. Heading Structure (TOC)
-- **Level 1 (`#`)**: the title of the work. No block ID.
+- **Level 1 (`#`)**: the title of the work, one per file. Always `^0`: `# [Title] ^0`.
 - **Level 2 (`##`)**: author-defined books or chapters. `^N-0`.
 - **Level 3 (`###`)**: author-defined sub-sections (e.g. from the author's own table of contents). `^N-N-0`.
 - **Level 4 and deeper (`####`, `#####`, `######`)**: only where the author's own structure genuinely goes that deep. Markdown level follows tree depth and the block ID carries the full decimal path plus `-0` (`4-SYSTEM/Guidelines/annotation-conventions.md` §2). Do **not** invent sub-headings the source does not have — a verse does not need a heading, its block ID addresses it.
