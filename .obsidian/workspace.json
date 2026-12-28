@@ -204,6 +204,13 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
+    "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
+    "1-SOURCES/Text/23-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད།-bo.md",
+    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/build.py",
+    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/transcription-24.txt",
+    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/transcription-24.txt.tmp.11036.9ae83408b19d",
+    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/transcription-23.txt",
+    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed",
     "0-INBOX/raw-data/W21809-v2_img165-174.pdf",
     "0-INBOX/raw-data/W21809-v2_img141-158.pdf",
     "1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md",
@@ -223,14 +230,8 @@
     "0-INBOX/temp/bde-gshegs-so-lnga-pecha/README.md",
     "0-INBOX/temp/bde-gshegs-so-lnga-pecha/build.py",
     "0-INBOX/temp/bde-gshegs-so-lnga-pecha/transcription.txt",
-    "0-INBOX/temp/bde-gshegs-so-lnga-pecha",
-    "0-INBOX/temp/tungshak-bumsok/scripts/full_titles.py",
-    "0-INBOX/temp/bkra-shis-brgyad-pa/sed8wh9Dz",
-    "0-INBOX/temp/bkra-shis-brgyad-pa/segment-bkra-shis-brgyad-pa.py",
     "0-INBOX/temp/bkra-shis-brgyad-pa/cleaned.md",
     "0-INBOX/temp/bkra-shis-brgyad-pa/README.md",
-    "0-INBOX/temp/bkra-shis-brgyad-pa/clean-bkra-shis-brgyad-pa.py",
-    "0-INBOX/temp/bkra-shis-brgyad-pa",
     "0-INBOX/raw-data/Content_02.jpeg",
     "0-INBOX/raw-data/Content_01.jpeg",
     "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
@@ -240,7 +241,6 @@
     "1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "1-SOURCES/Text/09-སྒྲོལ་མ།-bo.md",
-    "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
-    "3-TRANSFORMATIONS/Translations/Gemini/fr/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-fr.md"
+    "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md"
   ]
 }
