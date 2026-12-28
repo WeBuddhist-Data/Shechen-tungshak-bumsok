@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: vietnamese
 transliteration_of: "1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md"
-segments_without_source: [0-1, 1-64]
+segments_without_source: [0, 1-64]
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/vi-phonetics/35-samantabhadras-king-of-aspiration-prayers-bo-phon-vi.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
 source_description: "Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."
@@ -19,19 +19,19 @@ status: draft
 
 # Vua Của Cầu Nguyện Đức Phổ Hiền Hạnh Nguyện
 
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-1]]
 
 gya kar ke du
-ārya bhadracarya praṇidhāna rāja ^0-2
+ārya bhadracarya praṇidhāna rāja ^0-1
+
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+
+bö ke du
+pak pa sang po chö pay mön lam gyi gyal po ^0-2
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-3]]
 
-bö ke du
-pak pa sang po chö pay mön lam gyi gyal po ^0-3
-
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-4]]
-
-pak pa jam pal shön nur gyur pa la chak tsal lo ^0-4
+pak pa jam pal shön nur gyur pa la chak tsal lo ^0-3
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^1-1]]
 

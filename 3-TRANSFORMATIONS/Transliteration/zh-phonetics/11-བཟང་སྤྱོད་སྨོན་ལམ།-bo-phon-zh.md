@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Hant
 phonetics_for: chinese
 transliteration_of: "1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md"
-segments_without_source: [0-1, 1-64]
+segments_without_source: [0, 1-64]
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/zh-phonetics/35-samantabhadras-king-of-aspiration-prayers-bo-phon-zh.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
 source_description: "Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."
@@ -19,19 +19,19 @@ status: draft
 
 # 普賢行願品
 
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-1]]
 
 甲噶 給篤
-阿惹雅 巴札紮惹雅 札尼達那 惹匝 ^0-2
+阿惹雅 巴札紮惹雅 札尼達那 惹匝 ^0-1
+
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+
+皮給篤
+帕巴 桑波 訣貝 門朗 吉嘉波 ^0-2
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-3]]
 
-皮給篤
-帕巴 桑波 訣貝 門朗 吉嘉波 ^0-3
-
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-4]]
-
-帕巴 蔣巴 玄努 久巴 拉恰 擦羅 ^0-4
+帕巴 蔣巴 玄努 久巴 拉恰 擦羅 ^0-3
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^1-1]]
 

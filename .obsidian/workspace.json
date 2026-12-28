@@ -11,12 +11,17 @@
             "id": "4cd04927e70a74a5",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "0-INBOX/raw-data/BDE GSHEGS SO LNGAI MCHOD CHOG - P-1 PDF 1.pdf"
+                "file": "1-SOURCES/Text/14-མཚོ་རྒྱལ་སྨོན་ལམ་མཧཱ་གུ་རུ།-bo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-file-text",
-              "title": "BDE GSHEGS SO LNGAI MCHOD CHOG - P-1 PDF 1"
+              "icon": "lucide-file",
+              "title": "14-མཚོ་རྒྱལ་སྨོན་ལམ་མཧཱ་གུ་རུ།-bo"
             }
           }
         ]
@@ -199,15 +204,22 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
-    "0-INBOX/temp/bde-gshegs-so-lnga-pecha/README.md",
-    "1-SOURCES/Text/22-བདེ་གཤེགས་སོ་ལྔའི་མཆོད་ཆོག-bo.md",
-    "0-INBOX/temp/bde-gshegs-so-lnga-pecha/build.py",
-    "0-INBOX/temp/bde-gshegs-so-lnga-pecha/transcription.txt",
-    "0-INBOX/temp/bde-gshegs-so-lnga-pecha",
+    "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md",
+    "1-SOURCES/Text/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo.md",
+    "1-SOURCES/Text/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.md",
     "1-SOURCES/Text/18-རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md",
     "1-SOURCES/Text/20-ཐུབ་ཆོག་བྱིན་རླབས་གཏེར་མཛོད།-bo.md",
     "1-SOURCES/Text/21-འཕགས་པ་བཀྲ་ཤིས་བརྒྱད་པ།-bo.md",
+    "1-SOURCES/Text/22-བདེ་གཤེགས་སོ་ལྔའི་མཆོད་ཆོག-bo.md",
+    "1-SOURCES/Text/03-ཐུབ་བསྟོད།-bo.md",
+    "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md",
+    "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
+    "0-INBOX/raw-data/BDE GSHEGS SO LNGAI MCHOD CHOG - P-1 PDF 1.pdf",
+    "0-INBOX/temp/bde-gshegs-so-lnga-pecha/README.md",
+    "0-INBOX/temp/bde-gshegs-so-lnga-pecha/build.py",
+    "0-INBOX/temp/bde-gshegs-so-lnga-pecha/transcription.txt",
+    "0-INBOX/temp/bde-gshegs-so-lnga-pecha",
     "0-INBOX/temp/tungshak-bumsok/scripts/full_titles.py",
     "1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md",
     "0-INBOX/temp/bkra-shis-brgyad-pa/sed8wh9Dz",
@@ -217,25 +229,17 @@
     "0-INBOX/temp/bkra-shis-brgyad-pa/clean-bkra-shis-brgyad-pa.py",
     "0-INBOX/temp/bkra-shis-brgyad-pa",
     "0-INBOX/raw-data/UTMW1PD100944_D54143_I1PD106559_bo,sa,zh.txt",
-    "0-INBOX/raw-data/BDE GSHEGS SO LNGAI MCHOD CHOG - P-1 PDF 1.pdf",
     "0-INBOX/raw-data/Content_02.jpeg",
     "0-INBOX/raw-data/Content_01.jpeg",
     "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "1-SOURCES/Text/05-བདེ་གཤེགས་སོ་ལྔའི་མཆོད་ཆོག-bo.md",
     "1-SOURCES/Text/04-གང་ཚེ་རྐང་གཉིས།-bo.md",
-    "1-SOURCES/Text/03-ཐུབ་བསྟོད།-bo.md",
-    "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md",
-    "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
-    "1-SOURCES/Text/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.md",
-    "1-SOURCES/Text/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo.md",
-    "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md",
     "1-SOURCES/Text/14-མཚོ་རྒྱལ་སྨོན་ལམ་མཧཱ་གུ་རུ།-bo.md",
     "1-SOURCES/Text/12-བྱམས་སྨོན།-bo.md",
     "1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "1-SOURCES/Text/09-སྒྲོལ་མ།-bo.md",
     "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
-    "3-TRANSFORMATIONS/Translations/Gemini/fr/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-fr.md",
-    "0-INBOX/temp/20-texts-status/20-texts-status.md"
+    "3-TRANSFORMATIONS/Translations/Gemini/fr/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-fr.md"
   ]
 }

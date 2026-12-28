@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: french
 transliteration_of: "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md"
-segments_without_source: [0-1, 0-2, 0-3, 1-12, 1-13]
+segments_without_source: [0, 0-1, 0-2, 1-12, 1-13]
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/fr-phonetics/45-aspiration-prayer-for-the-flourishing-of-the-sangha-bo-phon-fr.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
 source_description: "Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."

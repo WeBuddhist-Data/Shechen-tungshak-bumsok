@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Cyrl
 phonetics_for: russian
 transliteration_of: "1-SOURCES/Text/03-ཐུབ་བསྟོད།-bo.md"
-segments_without_source: [0-1]
+segments_without_source: [0]
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/ru-phonetics/22-praise-of-the-twelve-deeds-of-buddha-sakyamuni-by-nagarjuna-bo-phon-ru.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
 source_description: "Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."

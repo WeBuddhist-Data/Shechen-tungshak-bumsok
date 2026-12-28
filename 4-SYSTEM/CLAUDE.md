@@ -156,11 +156,11 @@ Use full paths in all `1-SOURCES/` and `2-RAILS/` files. Short wiki links are ac
 
 ## 5a. Heading hierarchy for source text files
 
-Headings are **editorial structure added to the original text** — they are not themselves original content. To mark this distinction and prevent any collision with verse/block IDs, every heading block ID ends with **`-0`** (the zero slot is reserved for the heading; original content always starts at `1`).
+Headings are **editorial structure added to the original text** — they are not themselves original content. To mark this distinction and prevent any collision with verse/block IDs, every heading block ID ends with **`-0`**, and the title of the work is plain **`^0`** (the zero slot is reserved for the heading; original content always starts at `1`).
 
 | Level | Markdown | Purpose | Block ID format | Example |
 |---|---|---|---|---|
-| 1 | `#` | Title of the work | none | `# [Title of the work]` |
+| 1 | `#` | Title of the work | `^0` | `# [Title of the work] ^0` |
 | 2 | `##` | Chapter | `^N-0` | `## 1. [Chapter title] ^1-0` |
 | 3 | `###` | Section (from author's own TOC) | `^N-N-0` | `### 1.2 [Section title] ^1-2-0` |
 | 4 | `####` | Sub-section | `^N-N-N-0` | `#### 1.2.3 [Sub-section title] ^1-2-3-0` |
@@ -168,6 +168,8 @@ Headings are **editorial structure added to the original text** — they are not
 Content blocks beneath a heading use the same numeric path but replace the trailing `0` with the sequential block number starting at `1`:
 
 ```
+# [Title of the work] ^0
+
 ## 0. Introduction ^0-0
 
 [pre-chapter / homage / colophon block] ^0-1
@@ -183,7 +185,7 @@ Second prose block here. ^1-2-2
 ```
 
 Rules:
-- The `#` title line takes **no** block ID.
+- The `#` title line always takes **`^0`**, never `^0-1` (that is the first block after the title).
 - `##` headings use `^N-0`. Chapter `0` is always the pre-chapter introduction (`## 0. Introduction ^0-0`).
 - `###` headings use `^N-N-0`, where the first segment is the parent chapter and the second is the section's ordinal within that chapter.
 - `####` headings use `^N-N-N-0`.

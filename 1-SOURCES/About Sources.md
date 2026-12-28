@@ -319,6 +319,7 @@ Author-defined structural divisions map directly to the Markdown heading hierarc
 ### 6.2 [Section title] ^6-2-0
 ```
 
+- `#` — the title of the work, one per file → `^0`
 - `##` — author-defined books or chapters → `^chapter-0`
 - `###` — author-defined sub-sections (from the author's own TOC) → `^chapter-section-0`
 - `####` — only used where a deeper TOC level exists in the original → `^chapter-section-subsection-0`
@@ -363,7 +364,7 @@ Some editions carry front matter, chapter introductions and colophons that the f
 
 **Zone by content, not by position** — a colophon is a colophon wherever it sits. **Verse numbers come from the source, not from a counter**: read the edition's own verse markers rather than numbering sequentially, so that a source's own gaps and repetitions survive into the IDs.
 
-Where this scheme is in use, the `#` title line takes `^0` when the book *is* the root text. When the book sits inside a larger collection — so `##` is the book level — the `#` line goes unlabelled as usual.
+The `#` title line takes `^0` here as in every other text. When the book sits inside a larger collection — so `##` is the book level — the collection title takes `^0` and the book `^N-0`.
 
 The full specification of every scheme, including the deviations a vault may register, is in [`../4-SYSTEM/Guidelines/annotation-conventions.md`](../4-SYSTEM/Guidelines/annotation-conventions.md).
 
@@ -722,7 +723,7 @@ For languages not listed, use the appropriate ISO 639-1 code. When a resource is
 - [ ] `source_url` included if sourced digitally.
 - [ ] `verse_id_format` declared in frontmatter.
 - [ ] Every verse has a block ID on its last line.
-- [ ] Every chapter heading carries `^chapter-0`; every sub-section heading carries `^chapter-section-0`.
+- [ ] The `#` title carries `^0`. Every chapter heading carries `^chapter-0`; every sub-section heading carries `^chapter-section-0`.
 - [ ] No zero-padding in block IDs.
 - [ ] Chapter headings `##`, sub-sections `###`.
 - [ ] Commentary has its own TOC headings independent of root text structure.

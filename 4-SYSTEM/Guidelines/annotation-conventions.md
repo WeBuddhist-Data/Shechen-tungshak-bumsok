@@ -53,10 +53,7 @@ flat scheme cannot address, so they use zones:
 (`॥24॥ … ॥24॥`), the second occurrence takes `^C-Vx1`, the third `^C-Vx2`. The
 counter always starts at `1`, even for a single duplicate. Never a bare `^C-Vx`.
 
-**Book title ID.** The generic rule below says the `#` title line takes no ID.
-Sanskrit is the one documented exception: when the book *is* the root (nothing
-above it), `#` takes `^0`. Only when the book sits inside a larger collection —
-so `##` is the book level — does `#` go unlabelled.
+**Book title ID.** The `#` title line takes `^0`, as in every other text (§2).
 
 ---
 
@@ -64,12 +61,13 @@ so `##` is the book level — does `#` go unlabelled.
 
 Headings are **editorial structure added to the text**, not original content.
 To mark that distinction and to guarantee no collision with content IDs, every
-heading block ID ends in **`-0`**. The zero slot is reserved for the heading;
+heading block ID ends in **`-0`**; the title of the work, which has no number
+before the zero, is plain **`^0`**. The zero slot is reserved for the heading;
 original content in that section always starts at `1`.
 
 | Level | Markdown | Purpose | Block ID | Example |
 |---|---|---|---|---|
-| 1 | `#` | Title of the work | none (see §1b) | `# [Title of the work]` |
+| 1 | `#` | Title of the work | `^0` | `# [Title of the work] ^0` |
 | 2 | `##` | Chapter / top-level division | `^N-0` | `## 1. ལེའུ་དང་པོ། ^1-0` |
 | 3 | `###` | Section | `^N-N-0` | `### 1.2 Some Section ^1-2-0` |
 | 4 | `####` | Sub-section | `^N-N-N-0` | `#### 1.2.3 Sub-section ^1-2-3-0` |
@@ -79,6 +77,8 @@ original content in that section always starts at `1`.
 | 8+ | one more `#` per level + `**bold**` title | Deeper nodes | full path + `-0` | `######## **1.2.3.1.1.4.2 …** ^1-2-3-1-1-4-2-0` |
 
 ```markdown
+# བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ། ^0
+
 ## 0. Introduction ^0-0
 
 ༄། །བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ་བཞུགས་སོ། ། ^0-1
@@ -95,6 +95,10 @@ Second prose block. ^1-2-2
 ```
 
 Rules:
+- **The `#` title always takes `^0`**, in every language and file type, and a
+  file has one title. It is never `^0-1`: that is the first block after the
+  title. When `#` names a larger collection and the book stands at `##`, the
+  collection takes `^0` and the book `^N-0`.
 - Chapter `0` is always the pre-chapter introduction (`## 0. Introduction ^0-0`).
 - **Heading block IDs use the full decimal path of the structural tree plus
   the `-0` slot. There is no segment cap.** A node numbered `1.2.2.1.1.4` in
@@ -134,7 +138,7 @@ label:
 ![[bo-root-text#^1-1]]                    ← transclusion: never consumes a counter value
 ```
 
-The `#` title is the one auto-generated ID (`^0`). Transclusion lines are
+The `#` title takes `^0`, as everywhere (§2); a skill may write it. Transclusion lines are
 structural, not content — they never take an ID and never advance the body
 counter.
 

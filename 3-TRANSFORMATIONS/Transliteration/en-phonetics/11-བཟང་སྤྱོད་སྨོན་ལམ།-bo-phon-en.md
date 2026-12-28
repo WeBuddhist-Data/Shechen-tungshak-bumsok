@@ -6,7 +6,7 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: english
 transliteration_of: "1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md"
-segments_without_source: [0-1, 1-64]
+segments_without_source: [0, 1-64]
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 1-SOURCES/Transliteration/35-samantabhadras-king-of-aspiration-prayers-bo-phon-en.md"
 copied_from_commit: f1bbae6e49bdc6e40277ed961bd4e24206a103be
 source_description: "KIBI Publications, The Gate of Two Merits: Prayer Compilation of the Grand Kagyü Monlam (New Delhi, 2026). Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."
@@ -19,19 +19,19 @@ status: draft
 
 # Samantabhadra's King of Aspiration Prayers
 
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-1]]
 
 gyagar ke du
-ārya bhadracarya praṇidhāna rāja ^0-2
+ārya bhadracarya praṇidhāna rāja ^0-1
+
+![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-2]]
+
+bö ke du
+phagpa zangpo chöpe mönlam gyi gyalpo ^0-2
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-3]]
 
-bö ke du
-phagpa zangpo chöpe mönlam gyi gyalpo ^0-3
-
-![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^0-4]]
-
-phagpa jampal zhönnur gyurpa la chhagtshal lo ^0-4
+phagpa jampal zhönnur gyurpa la chhagtshal lo ^0-3
 
 ![[1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md#^1-1]]
 

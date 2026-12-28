@@ -94,7 +94,7 @@ heading level:
 | Heading level and role | ID format | Example |
 |---|---|---|
 | `#` — book is the root (no collection above it) | `^0` | `# शबोधिचर्यावतारः ^0` |
-| `#` — collection title (book is at `##`) | no ID | `# Abhidhammapiṭake` |
+| `#` — collection title (book is at `##`) | `^0` | `# Abhidhammapiṭake ^0` |
 | `##` — book under a collection | `^1-0`, `^2-0`… | `## Dhammasaṅgaṇī ^1-0` |
 | `##` or `###` — front matter section heading | `^I-0`, `^II-0`… | `## Introduction ^I-0` |
 | `##` or `###` — chapter heading | `^N-0` | `## 1. Chapter One ^1-0` |
@@ -228,7 +228,7 @@ Note any existing block IDs and whether they follow the convention above.
 
 ## Step 2 — Apply heading IDs
 
-- `#` book title → `^0` (if book is root) or no ID (if collection).
+- `#` title → `^0`, whether it names the book or a collection.
 - `##`/`###` front matter headings → `^I-0`, `^II-0`… in order of appearance.
 - `##`/`###` chapter headings → `^N-0` where N matches the chapter number.
 
