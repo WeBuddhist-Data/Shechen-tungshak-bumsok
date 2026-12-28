@@ -350,6 +350,9 @@ def attach_embeds(units):
     return out
 
 
+HEADING_LINE = re.compile(r"\s*#+[ \t]")
+
+
 def _announces_text(lines):
     """The first line of a file that ends in ནི། (༈ ཀུན་ཏུ་བཟང་པོའི་སྨོན་ལམ་ནི།) announces the
     text: yigchung, whatever its print size. A verse line is not meant: it closes
@@ -364,6 +367,19 @@ def _announces_text(lines):
     return True
 
 
+def split_headings(block):
+    """A heading is a block of its own even when no blank line stands around it."""
+    parts, cur = [], []
+    for l in block.split("\n"):
+        is_head = bool(HEADING_LINE.match(l))
+        if is_head or (cur and HEADING_LINE.match(cur[0])):
+            parts.append(cur)
+            cur = []
+        cur.append(l)
+    parts.append(cur)
+    return ["\n".join(p) for p in parts if p]
+
+
 def parse(path, auto_small=False):
     raw = open(path, encoding="utf-8").read().replace("\r\n", "\n")
     fm, body = "", raw
@@ -371,7 +387,7 @@ def parse(path, auto_small=False):
         end = raw.find("\n---\n", 4)
         if end != -1:
             fm, body = raw[: end + 5], raw[end + 5:]
-    blocks = [b for b in re.split(r"\n[ \t]*\n", body)]
+    blocks = [p for b in re.split(r"\n[ \t]*\n", body) for p in split_headings(b)]
     units = []
     chapter = "1"
     for bi, b in enumerate(blocks):
@@ -1463,9 +1479,10 @@ def own_ref(stem):
     return re.compile(r"((?:(?<=\[\[)|(?<=\")|(?<![^/\[\"\s])(?:" + names + r")(?:\.md)?)#)\^(" + ID + r")")
 
 
-def remap_internal_refs(segs, stem):
-    """Rewrite same-file references (data-from="<stem>#^OLD", [[#^OLD]]) to the new ids."""
-    first = {}
+def remap_internal_refs(segs, stem, old_title=None):
+    """Rewrite same-file references (data-from="<stem>#^OLD", [[#^OLD]]) to the new ids.
+    old_title is the ID the title had before it took ^0."""
+    first = {old_title: "0"} if old_title else {}
     for s in segs:
         if s.verbatim:
             continue
@@ -1479,8 +1496,6 @@ def remap_internal_refs(segs, stem):
 
     pat = own_ref(stem)
     for s in segs:
-        if s.verbatim:
-            continue
         s.lines = [pat.sub(sub, ln) for ln in s.lines]
 
 
@@ -1534,7 +1549,7 @@ def cmd_segment(a):
             s.lines[0] = "\n".join([first] + rest)
             break
     stem = os.path.splitext(os.path.basename(a.input))[0]
-    remap_internal_refs(segs, stem)
+    remap_internal_refs(segs, stem, old_title)
     out = a.out or os.path.join(os.path.dirname(a.input), f"{stem}.segmented.md")
     open(out, "w", encoding="utf-8", newline="\n").write(render(fm, segs))
     rep = a.report or os.path.splitext(out)[0] + ".segreport.tsv"
