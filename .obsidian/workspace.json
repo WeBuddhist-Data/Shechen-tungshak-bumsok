@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
+                "file": "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།"
+              "title": "ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.16668701171875
+    "width": 404.13342666625977
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
+                "file": "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -223,27 +223,29 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
-    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md.tmp.6424.ff7953dbfc30",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md.tmp.6424.6e25ce179ddc",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md.tmp.6424.0d2bac3e4ead",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md.tmp.6424.87f2dfec6eb2",
+    "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས། ཀརྨ་ཆགས་མེད། TOC Tree.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md.tmp.6424.26b2d547a942",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md.tmp.6424.32fa40340e45",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md.tmp.6424.638a704612f6",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
+    "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས། ཀརྨ་ཆགས་མེད། TOC Tree.md.tmp.6424.44ce0c6d954e",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
+    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས། TOC Tree.md",
     "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས། TOC Tree.md.tmp.6424.28d620826261",
     "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
     "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md",
     "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md.tmp.6424.626bd29a1270",
     "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md.tmp.6424.e15876a5d185",
-    "0-INBOX/Toc",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
-    "1-SOURCES/Commentaries/13 ཀརྨ་ཆགས་མེད.txt",
-    "1-SOURCES/Commentaries/05 ཏཱ་ར་ནཱ་ཐ.txt",
-    "1-SOURCES/Commentaries/04 རྒྱལ་ཚབ་རྗེ.txt",
-    "1-SOURCES/Commentaries/03 ཤྲཱི་སིདྷ.txt",
-    "1-SOURCES/Commentaries/01 ཀླུ་སྒྲུབ.txt",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
     "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/README.md",
     "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
     "1-SOURCES/Text/23-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད།-bo.md",
@@ -257,8 +259,6 @@
     "1-SOURCES/Text/14-མཚོ་རྒྱལ་སྨོན་ལམ་མཧཱ་གུ་རུ།-bo.md",
     "1-SOURCES/Text/18-རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md",
-    "1-SOURCES/Text/03-ཐུབ་བསྟོད།-bo.md",
-    "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md",
     "0-INBOX/raw-data/Content_02.jpeg",
     "0-INBOX/raw-data/Content_01.jpeg"
   ]
