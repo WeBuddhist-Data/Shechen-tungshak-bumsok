@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
+                "file": "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།"
+              "title": "ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.16668701171875
+    "width": 346.16668701171875,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -161,13 +162,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -179,14 +180,33 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "44652b035ae2bd54",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
+          },
+          {
+            "id": "8808b461506cc597",
+            "type": "leaf",
+            "state": {
+              "type": "footnote-list",
+              "state": {},
+              "icon": "list-ordered",
+              "title": "Footnote list"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -204,8 +224,10 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
-    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
+    "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས། TOC Tree.md",
+    "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས། TOC Tree.md.tmp.6424.28d620826261",
     "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
+    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md",
     "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md.tmp.6424.626bd29a1270",
     "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md.tmp.6424.e15876a5d185",
@@ -223,7 +245,6 @@
     "1-SOURCES/Commentaries/01 ཀླུ་སྒྲུབ.txt",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
     "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/README.md",
     "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
     "1-SOURCES/Text/23-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད།-bo.md",
