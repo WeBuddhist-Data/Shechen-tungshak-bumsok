@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/04 རྒྱལ་ཚབ་རྗེ.md",
+                "file": "1-SOURCES/Commentaries/ཀརྨ་ཆགས་མེད།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "04 རྒྱལ་ཚབ་རྗེ"
+              "title": "ཀརྨ་ཆགས་མེད།"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.16668701171875,
-    "collapsed": true
+    "width": 346.16668701171875
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -205,17 +204,17 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/05 ཏཱ་ར་ནཱ་ཐ.md",
+    "1-SOURCES/Commentaries/04 རྒྱལ་ཚབ་རྗེ.md",
     "1-SOURCES/Commentaries/03 ཤྲཱི་སིདྷ.md",
     "1-SOURCES/Commentaries/01 ཀླུ་སྒྲུབ.md",
     "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
-    "1-SOURCES/Commentaries/13 ཀརྨ་ཆགས་མེད.md",
+    "1-SOURCES/Commentaries/ཀརྨ་ཆགས་མེད།.md",
     "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
     "1-SOURCES/Commentaries/13 ཀརྨ་ཆགས་མེད.txt",
     "1-SOURCES/Commentaries/05 ཏཱ་ར་ནཱ་ཐ.txt",
-    "1-SOURCES/Commentaries/05 ཏཱ་ར་ནཱ་ཐ.md",
     "1-SOURCES/Commentaries/04 རྒྱལ་ཚབ་རྗེ.txt",
-    "1-SOURCES/Commentaries/04 རྒྱལ་ཚབ་རྗེ.md",
     "1-SOURCES/Commentaries/03 ཤྲཱི་སིདྷ.txt",
     "1-SOURCES/Commentaries/01 ཀླུ་སྒྲུབ.txt",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
