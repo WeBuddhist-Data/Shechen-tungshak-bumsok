@@ -4,5 +4,6 @@
   ],
   "showRibbon": true,
   "baseFontSizeAction": true,
-  "monospaceFontFamily": "Qomolangma-Uchen Sarchung,Arial"
+  "monospaceFontFamily": "Qomolangma-Uchen Sarchung,Arial",
+  "textFontFamily": "Monlam Uni OuChan2"
 }
