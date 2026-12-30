@@ -20,7 +20,8 @@ status: draft
 
 # Chi Phần Sám Hối
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1b]]
 
 sem chen tam che tak par la ma la kyap su chi o
 sang gye la kyap su chi o

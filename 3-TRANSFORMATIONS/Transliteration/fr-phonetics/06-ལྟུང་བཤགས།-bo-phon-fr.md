@@ -20,7 +20,8 @@ status: draft
 
 # La branche de la confession
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1b]]
 
 sèm chèn tam ché tak par la ma la kyap sou chio
 sang gyé la kyap sou chio

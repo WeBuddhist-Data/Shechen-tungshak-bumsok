@@ -20,7 +20,8 @@ status: draft
 
 # 懺悔支
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1b]]
 
 森間 湯界 大巴 喇嘛 喇迦 速沃
 桑傑 喇迦 速沃

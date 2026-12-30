@@ -20,7 +20,8 @@ status: draft
 
 # The Branch of Confession
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1b]]
 
 semchen thamche tagpar lama la kyab su chhi’o
 sanggye la kyab su chhi’o

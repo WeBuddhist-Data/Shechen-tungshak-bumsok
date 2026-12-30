@@ -20,7 +20,8 @@ status: draft
 
 # Il Ramo della Confessione
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1b]]
 
 SEM CEN / TAM CE / TAg PAR / LA MA / LA KIAB / SU CI O
 SANg GHIE / LA KIAB / SU CI O

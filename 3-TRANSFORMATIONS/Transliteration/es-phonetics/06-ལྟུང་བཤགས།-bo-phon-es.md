@@ -20,7 +20,8 @@ status: draft
 
 # La rama de la confesión
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1b]]
 
 semchen tamche tagpar lama la kyabsum chio
 sangye la kyabsum chio
