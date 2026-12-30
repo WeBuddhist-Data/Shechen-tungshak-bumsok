@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
+                "file": "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།"
+              "title": "06-ལྟུང་བཤགས།-bo"
             }
           }
         ]
@@ -204,11 +204,15 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
+    "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md",
+    "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md.tmp.6424.626bd29a1270",
+    "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md.tmp.6424.e15876a5d185",
+    "0-INBOX/Toc",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
-    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
     "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
@@ -220,12 +224,9 @@
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/README.md",
     "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
     "1-SOURCES/Text/23-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད།-bo.md",
-    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/build.py",
     "1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md",
     "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md",
     "1-SOURCES/Text/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo.md",
@@ -238,8 +239,6 @@
     "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md",
     "1-SOURCES/Text/03-ཐུབ་བསྟོད།-bo.md",
     "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md",
-    "0-INBOX/temp/bde-gshegs-so-lnga-pecha/README.md",
-    "0-INBOX/temp/bkra-shis-brgyad-pa/cleaned.md",
     "0-INBOX/raw-data/Content_02.jpeg",
     "0-INBOX/raw-data/Content_01.jpeg"
   ]
