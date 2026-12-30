@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/03 ཤྲཱི་སིདྷ.md",
+                "file": "1-SOURCES/Commentaries/04 རྒྱལ་ཚབ་རྗེ.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "03 ཤྲཱི་སིདྷ"
+              "title": "04 རྒྱལ་ཚབ་རྗེ"
             }
           }
         ]
@@ -205,6 +205,7 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/03 ཤྲཱི་སིདྷ.md",
     "1-SOURCES/Commentaries/01 ཀླུ་སྒྲུབ.md",
     "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
@@ -216,7 +217,6 @@
     "1-SOURCES/Commentaries/04 རྒྱལ་ཚབ་རྗེ.txt",
     "1-SOURCES/Commentaries/04 རྒྱལ་ཚབ་རྗེ.md",
     "1-SOURCES/Commentaries/03 ཤྲཱི་སིདྷ.txt",
-    "1-SOURCES/Commentaries/03 ཤྲཱི་སིདྷ.md",
     "1-SOURCES/Commentaries/01 ཀླུ་སྒྲུབ.txt",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
