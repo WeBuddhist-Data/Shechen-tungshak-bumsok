@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/01 ཀླུ་སྒྲུབ.md",
+                "file": "1-SOURCES/Commentaries/03 ཤྲཱི་སིདྷ.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01 ཀླུ་སྒྲུབ"
+              "title": "03 ཤྲཱི་སིདྷ"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.16668701171875
+    "width": 346.16668701171875,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -185,7 +186,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -203,6 +205,7 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/01 ཀླུ་སྒྲུབ.md",
     "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Commentaries/13 ཀརྨ་ཆགས་མེད.md",
@@ -215,7 +218,6 @@
     "1-SOURCES/Commentaries/03 ཤྲཱི་སིདྷ.txt",
     "1-SOURCES/Commentaries/03 ཤྲཱི་སིདྷ.md",
     "1-SOURCES/Commentaries/01 ཀླུ་སྒྲུབ.txt",
-    "1-SOURCES/Commentaries/01 ཀླུ་སྒྲུབ.md",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
