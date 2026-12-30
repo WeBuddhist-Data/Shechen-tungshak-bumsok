@@ -31,66 +31,89 @@ chhö la kyab su chhi’o gendün la kyab su chhi’o ^1-1
 chomdende dezhin shegpa drachompa
 yangdagpar dzogpe sanggye shākya thubpa la chhagtshal lo ^1-2
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3d]]
 
 dorje nyingpö rabtu jom pa la chhagtshal lo
 rinchhen öthro la chhagtshal lo
 luwang gi gyalpo la chhagtshal lo
 pawo'i de la chhagtshal lo ^1-3
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4d]]
 
 palgye la chhagtshal lo
 rinchhen me la chhagtshal lo
 rinchhen da-ö la chhagtshal lo
 thongwa dönyö la chhagtshal lo ^1-4
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5d]]
 
 rinchhen dawa la chhagtshal lo ་
 drima mepa la chhagtshal lo
 pejin la chhagtshal lo
 tshangpa la chhagtshal lo ^1-5
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6d]]
 
 tshangpe jin la chhagtshal lo
 chhu lha la chhagtshal lo
 chhu lhe lha la chhagtshal lo
 palzang la chhagtshal lo ^1-6
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-7]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8c]]
 
 tsenden-pal la chhagtshal lo
 ziji thaye la chhagtshal lo
 ö-pal la chhagtshal lo ^1-7
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8d]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8e]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8f]]
 
 nyangen mepe-pal la chhagtshal lo
 semekyi-bu la chhagtshal lo
 metog-pal la chhagtshal lo ^1-8
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-9]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-9a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-9b]]
 
 dezhin shegpa tshangpe özer nampar röl pa ngönpar khyenpa la chhagtshal lo
 dezhin shegpa peme özer nampar röl pa ngönpar khyenpa la chhagtshal lo ^1-9
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10d]]
 
 nor-pal la chhagtshal lo
 drenpe-pal la chhagtshal lo
 tshenpal shintu yongdrag la chhagtshal lo
 wangpo'i tog-gi gyaltshen gyi gyalpo la chhagtshal lo ^1-10
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-11]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12d]]
 
 shintu nampar nönpe-pal la chhagtshal lo
 yül-le shintu nampar gyalwa la chhagtshal lo
 nampar nönpe shegpe-pal la chhagtshal lo
 kün-ne nangwa köpe-pal la chhagtshal lo ^1-11
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12e]]
 
 rinchhen pema nampar nönpa la chhagtshal lo ^1-12
 
@@ -98,7 +121,8 @@ rinchhen pema nampar nönpa la chhagtshal lo ^1-12
 
 dezhin shegpa drachompa yangdagpar dzogpe sanggye rinpochhe'i pema la rabtu zhug pa riwang-gi gyalpo la chhagtshal lo ^1-13
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-14]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-14a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-14b]]
 
 dedag lasogpa chhog chu'i jigten gyi kham thamche na dezhin shegpa drachompa
 yangdagpar dzogpe sanggye chomdende gang jinye chig zhug te tsho zhing zhepe
@@ -118,24 +142,30 @@ chhog chu'i gendün gyi kor throg pa dang
 throg tu tsal wa dang
 throg pa la je su yirang wa’am ^1-16
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-17]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18a]]
 
 tsham ma chhipa nge le gyi pa dang gyi du tsal wa dang
 gyi pa la je su yirang wa’am ^1-17
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18b]]
 
 mi gewa chu'i le kyi lam yang dag par lang pa la zhug pa dang
 jug tu tsal wa dang jugpa la je su yirang wa’am ^1-18
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-19]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20d]]
 
 le kyi dribpa gang gi drib ne
 dag semchen nyalwar chhi wa’am
 dündro'i kye ne su chhi wa’am
 yidag kyi yül du chhi wa’am yül thakhob tu kye wa’am ^1-19
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20e]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20f]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20g]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20h]]
 
 lalor kye wa’am
 lha-tse ringpo nam su kye wa’am
@@ -149,7 +179,8 @@ le kyi dribpa gang lagpa dedag thamche sanggye chomdende yeshe su gyur pa
 chen du gyur pa pang du gyur pa tshemar gyur pa khyen pa
 zig pa de dag gi chen ngar thöl lo ^1-21
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22b]]
 
 chhag so
 mi chhab bo mi be do
@@ -162,7 +193,10 @@ dag gi kyewa di dang kyewa thogma dang thama ma chhi pa ne
 khorwa na khorwe kye ne zhen dag tu jinpa thana dündro'i kye ne su
 kye pa la ze kham chig tsam tsalwe gewe tsawa ganglagpa dang ^1-23
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24d]]
 
 dag gi tshülthrim sungpe gewe tsawa ganglagpa dang
 dag gi tshangpar chöpa la nepe gewe tsawa ganglagpa dang
@@ -184,7 +218,8 @@ jitar ma jönpe sanggye chomdende nam kyi yongsu ngowar gyur wa dang
 jitar datar jungwe sanggye chomdende nam kyi yongsu ngowar dzepa dezhin du
 dag gi kyang yongsu ngo war gyi’o ^1-26
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27b]]
 
 digpa thamche ni sosor shag so
 sönam thamche la je su yirang ngo sanggye thamche la kül zhing sölwa deb so

@@ -31,66 +31,89 @@ chö la kyap su chi o ge dün la kyap su chi o ^1-1
 chom den de de shin shek pa dra chom pa
 yangdagpar dzogpe sanggye shākya thubpa la chhagtshal lo ^1-2
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3d]]
 
 dor je nying pö rap tu jom pa la chak tsal lo
 rin chen ö tro la chak tsal lo
 lu wang gi gyal po la chak tsal lo
 pa woy de la chak tsal lo ^1-3
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4d]]
 
 pal gye la chak tsal lo
 rin chen me la chak tsal lo
 rin chen da ö la chak tsal lo
 tong wa dön yö la chak tsal lo ^1-4
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5d]]
 
 rin chen da wa la chak tsal lo
 dri ma me pa la chak tsal lo
 pal jin la chak tsal lo
 tsang pa la chak tsal lo ^1-5
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6d]]
 
 tsang pay jin la chak tsal lo
 chu lha la chak tsal lo
 chu lhay lha la chak tsal lo
 pal sang la chak tsal lo ^1-6
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-7]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8c]]
 
 tsen den pal la chak tsal lo
 si ji ta ye la chak tsal lo
 ö pal la chak tsal lo ^1-7
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8d]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8e]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8f]]
 
 nya ngen me pay pal la chak tsal lo
 se me kyi bu la chak tsal lo
 me tok pal la chak tsal lo ^1-8
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-9]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-9a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-9b]]
 
 de shin shek pa tsang pay ö ser nam par röl pa ngön par khyen pa la chak tsal lo
 de shin shek pa pe may ö ser nam par röl pa ngön par khyen pa la chak tsal lo ^1-9
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10d]]
 
 nor pal la chak tsal lo
 dren pay pal la chak tsal lo
 tsen pal shin tu yong drak la chak tsal lo
 wang po tok gi gyal tsen gyi gyal po la chak tsal lo ^1-10
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-11]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12d]]
 
 shin tu nam par nön pay pal la chak tsal lo
 yül le shin tu nam par gyal wa la chak tsal lo
 nam par nön pay shek pay pal la chak tsal lo
 kün ne nang wa kö pay pal la chak tsal lo ^1-11
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12e]]
 
 rin chen pe may nam par nön pa la chak tsal lo ^1-12
 
@@ -98,7 +121,8 @@ rin chen pe may nam par nön pa la chak tsal lo ^1-12
 
 de shin shek pa dra chom pa yang dak par dzok pay sang gye rin po chey pe ma la rap tu shuk pa ri wang gi gyal po la chak tsal lo ^1-13
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-14]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-14a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-14b]]
 
 de dak la sok pa chok chuy jik ten gyi kham tam che na de shin shek pa dra chom pa
 yang dak par dzok pay sang gye chom den de gang ji nye chik shuk te tso shing she pay
@@ -118,24 +142,30 @@ chok chuy ge dün gyi kor trok pa dang
 trok tu tsal wa dang
 trok pa la je su yi rang wa’am ^1-16
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-17]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18a]]
 
 tsam ma chi pa ngay le gyi pa dang gyi du tsal wa dang
 gyi pa la je su yi rang wa’am ^1-17
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18b]]
 
 mi ge wa chuy le kyi lam yang dak par lang wa la shuk pa dang
 juk tu tsal wa dang juk pa la je su yi rang wa’am ^1-18
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-19]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20d]]
 
 le kyi drip pa gang gi drip ne
 dak sem chen nyal war chi wa’am
 dü droy kye ne su chi wa’am
 yi dak kyi yül du chi wa’am yül ta khop tu kye wa’am ^1-19
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20e]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20f]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20g]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20h]]
 
 la lor kye wa’am
 lha tse ring po nam su kye wa’am
@@ -149,7 +179,8 @@ le kyi drip pa gang lak pa de dak tam che sang gye chom den de ye she su gyur pa
 chen du gyur pa pang du gyur pa tse mar gyur pa khyen pa
 sik pa de dak gi chen ngar tol lo ^1-21
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22b]]
 
 chak so
 mi chap wo mi be do
@@ -162,7 +193,10 @@ dak gi kye wa di dang kye wa tok ma dang tha ma ma chi pa ne
 khor wa na khor way kye ne shen dak tu jin pa ta na dü droy kye ne su
 kye pa la se kham chik tsam tsal way ge way tsa wa gang lak pa dang ^1-23
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24d]]
 
 dak gi tsul trim sung pay ge way tsa wa gang lak pa dang
 dak gi tsang par chö pa la ne pay ge way tsa wa gang lak pa dang
@@ -184,7 +218,8 @@ ji tar ma ong pay sang gye chom den de nam kyi yong su ngo war gyur wa dang
 ji tar da tar jung way sang gye chom den de nam kyi yong su ngo war dze pa de shin du
 dak gi kyang yong su ngo war gyi o ^1-26
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27b]]
 
 dik pa tam che ni so sor shak so
 sö nam tam che la je su yi rang ngo sang gye tam che la kül shing söl wa dep so
