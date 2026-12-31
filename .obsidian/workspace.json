@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md",
+                "file": "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo"
+              "title": "31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo"
             }
           }
         ]
@@ -204,19 +204,23 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
+    "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
+    "1-SOURCES/Text/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
+    "3-TRANSFORMATIONS/Translations/Gemini/es/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-es.md",
+    "1-SOURCES/Text/sedaNOggQ",
+    "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md",
+    "1-SOURCES/Text/sedszgYQo",
     "1-SOURCES/Text/sedU8Xg0B",
     "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
     "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "0-INBOX/Livestream assets/Livestream_Image_02.png",
     "0-INBOX/Livestream assets/Livestream_Image_01.png",
-    "1-SOURCES/Text/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "0-INBOX/temp/text-from-new-images.md",
     "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md",
     "35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
-    "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
     "0-INBOX/temp/35-segment/final-body-bo.md",
     "0-INBOX/temp/35-segment/original.md",
     "0-INBOX/temp/35-segment/in-bo.segmented.idmap.tsv",
@@ -238,17 +242,13 @@
     "1-SOURCES/Text/27-བརྒྱུད་འདེབས།-bo.md",
     "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
-    "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md",
     "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
     "0-INBOX/Livestream assets/Unconfirmed 326664.crdownload",
     "0-INBOX/Livestream assets/Unconfirmed 669590.crdownload",
     "0-INBOX/Livestream assets/Shechen_Rabjam_Rinpoche.jfif",
-    "0-INBOX/Livestream assets/Unconfirmed 318325.crdownload",
-    "0-INBOX/Livestream assets/Unconfirmed 139792.crdownload",
     "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
-    "0-INBOX/Livestream assets/Unconfirmed 81587.crdownload"
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md"
   ]
 }
