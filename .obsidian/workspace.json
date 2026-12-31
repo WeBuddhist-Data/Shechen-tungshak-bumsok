@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
+                "file": "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "10-གདུགས་ཤེར་སེང་གསུམ།-bo"
+              "title": "25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo"
             }
           }
         ]
@@ -79,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -205,21 +204,13 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
-    "0-INBOX/Livestream assets/Shechen_YouTube_profile.png",
-    "0-INBOX/Livestream assets/HE Dilgo Khyentse Rinpoche Stupa.jpg",
-    "0-INBOX/Livestream assets/Unconfirmed 780681.crdownload",
-    "0-INBOX/Livestream assets/Shechen_Logo.png",
-    "0-INBOX/Livestream assets",
-    "0-INBOX/New folder",
-    "conflict-files-obsidian-git.md",
-    "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ། (1).md",
-    "1-SOURCES/Text/seddjhNfz",
-    "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/shortened.py",
-    "0-INBOX/temp/rang-byung-padmai-snying-thig/README.md",
-    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
-    "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
+    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
     "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
+    "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
     "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
     "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
@@ -227,16 +218,25 @@
     "1-SOURCES/Text/27-བརྒྱུད་འདེབས།-bo.md",
     "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
+    "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
+    "0-INBOX/Livestream assets/Shechen_Monastery_Bodhgaya.jpg",
+    "0-INBOX/Livestream assets/Unconfirmed 81587.crdownload",
+    "0-INBOX/Livestream assets/Shechen_YouTube_profile.png",
+    "0-INBOX/Livestream assets/HE Dilgo Khyentse Rinpoche Stupa.jpg",
+    "0-INBOX/Livestream assets/Unconfirmed 780681.crdownload",
+    "0-INBOX/Livestream assets/Shechen_Logo.png",
+    "0-INBOX/Livestream assets",
+    "0-INBOX/New folder",
+    "conflict-files-obsidian-git.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ། (1).md",
+    "1-SOURCES/Text/seddjhNfz",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/shortened.py",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/README.md",
+    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/verify.py",
     "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/sedMz7o7S",
     "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/build.py",
     "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/layout.py",
-    "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/pdfstream.py",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
-    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
     "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ། TOC Tree.md",
     "0-INBOX/Toc/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད། TOC Tree.md",
     "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས། ཀརྨ་ཆགས་མེད། TOC Tree.md",
