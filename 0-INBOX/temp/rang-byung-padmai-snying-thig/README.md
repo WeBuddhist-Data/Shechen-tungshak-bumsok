@@ -16,10 +16,16 @@ Skill: `tibetan-segment`. Its drafts are in `draft/` (its IDs are not the final 
 - English titles are renderings made for the frontmatter, not from the book.
 - File name and collection keep the PDF's spelling རང་འབྱུང; the book prints རང་བྱུང.
 
-## Shortened lines (༴), left as printed: 31, all in file 34
-- `^2-15`, `^2-16`: 7 lines གཤེགས༴ (full form in the same passage: གཤེགས་སུ་གསོལ། །)
-- `^6-2` to `^6-12`: 20 lines ཐུགས༴ (full form in the same passage: ཐུགས་དམ་བསྐང་། །)
-- `^9-2` to `^9-5`: 4 lines ཐུགས༴ (full form in the same passage: ཐུགས་དམ་བསྐང་། །)
+## Shortened lines (༴), written in full: 31, all in file 34
+On the contributor's instruction, 31 December 2026. The full wording is the one printed in the same passages. Misprints were not touched.
+
+| Blocks | Lines | Printed | Written in full |
+|---|---|---|---|
+| `^2-15`, `^2-16` | 7 | གཤེགས༴ | གཤེགས་སུ་གསོལ། ། |
+| `^6-2` to `^6-12` | 20 | ཐུགས༴ | ཐུགས་དམ་བསྐང་། ། |
+| `^9-2` to `^9-5` | 4 | ཐུགས༴ | ཐུགས་དམ་བསྐང་། ། |
+
+Each line is listed by block and line number in `scripts/shortened.py`; `verify.py` turns them back into the printed form before it compares the file with the PDF.
 
 ## Doubtful readings, left as printed
 | Block | Printed | Perhaps |
@@ -37,6 +43,6 @@ Skill: `tibetan-segment`. Its drafts are in `draft/` (its IDs are not the final 
 Also to look at: 30 `^1-28` ཀུན་གཟིགས་དྷརྨ་མ་ཏིའི་གསང་མཚན། མཆན། reads like a note but is printed in large type, so it has no small tag. 25 and 32 keep any emphasis mark ༵ as printed. This list is what was noticed while segmenting, not a full proofreading.
 
 ## Checks (31 December 2026)
-- `verify.py`: 95,174 characters in the PDF and in the files, identical; 13,309 small-print characters, none differing outside the headings; IDs in order; tags balanced.
+- `verify.py`: 95,174 characters in the PDF and in the files, identical once the 31 completed lines are turned back into their printed form; 13,309 small-print characters, none differing outside the headings; IDs in order; tags balanced.
 - Sample pages rendered and compared by eye with the text layer (PDF pages 4, 21, 23, 34, 40, 46).
 - Not proofread by a person. Files 01-24 not changed.

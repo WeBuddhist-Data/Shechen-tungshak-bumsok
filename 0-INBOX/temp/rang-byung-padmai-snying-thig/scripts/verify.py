@@ -1,6 +1,7 @@
 """Compares files 25-34 with the PDF (every character and its size) and checks IDs, tags and layout. Argument: folder (default 1-SOURCES/Text)."""
 import glob, os, re, sys
 from pdfstream import stream, VAULT
+from shortened import shorten, LINES
 D = sys.argv[1] if len(sys.argv) > 1 else os.path.join(VAULT, "1-SOURCES", "Text")
 F = [f for n in range(25, 35) for f in glob.glob(os.path.join(D, f"{n}-*-bo.md"))]
 src = stream(); got = []; bad = []; look = []; tot = 0
@@ -13,6 +14,9 @@ for f in F:
         m = re.search(r" \^(\S+)$", b)
         if not m or b.count("^") != 1: bad.append((n, "id", b[:40])); continue
         t = b[:m.start()]; i = m[1]; small = False
+        if n == "34":
+            if "༴" in t: bad.append((n, "still shortened", i))
+            t = shorten(i, t)
         if t.startswith("# "): ok = i == "0"; t = t[2:]
         elif t.startswith("## "):
             ch += 1; k = 0; h = re.match(r"## (\d+)\. ", t); ok = i == f"{ch}-0" and int(h[1]) == ch; t = t[h.end():]; small = None
@@ -39,5 +43,5 @@ if a == b:
     print("small characters PDF", sum(x[1] for x in src), "| differing outside headings:", len(d), [(got[i][2], a[i-8:i+8]) for i in d[:20]])
 else:
     i = next(i for i in range(min(len(a), len(b))) if a[i] != b[i]); print("first difference", got[i][2], a[i-15:i+15], "|", b[i-15:i+15])
-print("problems:", bad or "none"); print("shortened lines ༴:", b.count("༴"))
+print("problems:", bad or "none"); print("lines written in full, shortened with ༴ in the PDF:", sum(map(len, LINES.values())), "| in the PDF:", a.count("༴"))
 if "--look" in sys.argv: print("\n".join(look))
