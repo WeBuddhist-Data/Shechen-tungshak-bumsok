@@ -42,6 +42,23 @@
             }
           },
           {
+            "id": "50d9b540556cb0cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "32-ན་རཀ་བཤགས་པ།-bo"
+            }
+          },
+          {
             "id": "f5c492ac95a1eddf",
             "type": "leaf",
             "state": {
@@ -57,9 +74,26 @@
               "icon": "lucide-file",
               "title": "text-from-new-images"
             }
+          },
+          {
+            "id": "0290322d326b2d65",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -237,12 +271,22 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "239c5825a3357f7f",
+  "active": "f5c492ac95a1eddf",
   "lastOpenFiles": [
+    "0-INBOX/temp/35-segment/final-body-bo.md",
+    "0-INBOX/temp/35-segment/original.md",
+    "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
+    "0-INBOX/temp/35-segment/in-bo.segmented.idmap.tsv",
+    "0-INBOX/temp/35-segment/in-bo.segmented.segreport.tsv",
+    "0-INBOX/temp/35-segment/in-bo.segmented.md",
+    "0-INBOX/temp/35-segment/in-bo.md",
+    "0-INBOX/temp/35-segment",
+    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
+    "0-INBOX/temp/text-from-new-images.md",
+    "35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
-    "0-INBOX/temp/text-from-new-images.md",
     "0-INBOX/raw-data/ན་མོ། རིག་འཛིན་རྩ་རྒྱུད།_01.jpeg",
     "0-INBOX/temp/text-from-new-images.md.tmp.15864.24f15b92dbe2",
     "0-INBOX/raw-data/ཨོཾ་ཡེ་དྷརྨ།_01.jpeg",
@@ -260,13 +304,11 @@
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
     "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
     "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
-    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "0-INBOX/Livestream assets/Rabjam_Rinpoche.avif",
     "0-INBOX/Livestream assets/Unconfirmed 326664.crdownload",
     "0-INBOX/Livestream assets/Unconfirmed 669590.crdownload",
     "0-INBOX/Livestream assets/Shechen_Rabjam_Rinpoche.jfif",
     "0-INBOX/Livestream assets/Unconfirmed 318325.crdownload",
-    "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
     "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
     "0-INBOX/Livestream assets/Unconfirmed 139792.crdownload",
     "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
@@ -276,13 +318,6 @@
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "0-INBOX/Livestream assets/Unconfirmed 81587.crdownload",
-    "0-INBOX/Livestream assets/Unconfirmed 780681.crdownload",
-    "0-INBOX/Livestream assets",
-    "0-INBOX/New folder",
-    "conflict-files-obsidian-git.md",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ། (1).md",
-    "0-INBOX/temp/rang-byung-padmai-snying-thig/README.md",
-    "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ། TOC Tree.md",
-    "0-INBOX/Toc/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད། TOC Tree.md"
+    "conflict-files-obsidian-git.md"
   ]
 }
