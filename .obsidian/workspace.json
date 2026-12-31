@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
+                "file": "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "29-ཚོགས་བསྡུས།-bo"
+              "title": "34-དམ་ཅན་སྤྱི་གཏོར།-bo"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ཕྲིན་ལས་འགྲུབ་པ",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -205,6 +204,11 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
+    "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
+    "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
+    "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
+    "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
+    "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
     "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "1-SOURCES/Text/27-བརྒྱུད་འདེབས།-bo.md",
     "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
@@ -219,11 +223,6 @@
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
-    "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
-    "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
-    "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
-    "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
-    "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "0-INBOX/Livestream assets/Shechen_Monastery_Bodhgaya.jpg",
     "0-INBOX/Livestream assets/Unconfirmed 81587.crdownload",
