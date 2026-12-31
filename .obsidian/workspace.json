@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
+                "file": "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "28-འཕྲིན་ལས་འབྲིང་པོ།-bo"
+              "title": "29-ཚོགས་བསྡུས།-bo"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "ཕྲིན་ལས་འགྲུབ་པ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -203,8 +203,9 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "8d189c2007d0d3b7",
+  "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
+    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "1-SOURCES/Text/27-བརྒྱུད་འདེབས།-bo.md",
     "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
@@ -223,7 +224,6 @@
     "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
     "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
-    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "0-INBOX/Livestream assets/Shechen_Monastery_Bodhgaya.jpg",
     "0-INBOX/Livestream assets/Unconfirmed 81587.crdownload",
