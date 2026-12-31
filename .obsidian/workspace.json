@@ -23,94 +23,8 @@
               "icon": "lucide-file",
               "title": "28-འཕྲིན་ལས་འབྲིང་པོ།-bo"
             }
-          },
-          {
-            "id": "08ffbf60b9d045f2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "33-མར་མེ་སྨོན་ལམ།-bo"
-            }
-          },
-          {
-            "id": "239c5825a3357f7f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "34-དམ་ཅན་སྤྱི་གཏོར།-bo"
-            }
-          },
-          {
-            "id": "50d9b540556cb0cb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "33-མར་མེ་སྨོན་ལམ།-bo"
-            }
-          },
-          {
-            "id": "f5c492ac95a1eddf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "0-INBOX/temp/text-from-new-images.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "text-from-new-images"
-            }
-          },
-          {
-            "id": "0290322d326b2d65",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo"
-            }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -144,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "སྐྱབས་གནས་བསླུ་མེད",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -165,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -289,15 +202,17 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "f5c492ac95a1eddf",
+  "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
-    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
-    "0-INBOX/temp/text-from-new-images.md",
-    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
+    "1-SOURCES/Text/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
+    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
+    "0-INBOX/temp/text-from-new-images.md",
+    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
+    "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md",
+    "35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
-    "35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
     "0-INBOX/temp/35-segment/final-body-bo.md",
     "0-INBOX/temp/35-segment/original.md",
@@ -334,8 +249,6 @@
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
-    "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
-    "0-INBOX/Livestream assets/Unconfirmed 81587.crdownload",
-    "conflict-files-obsidian-git.md"
+    "0-INBOX/Livestream assets/Unconfirmed 81587.crdownload"
   ]
 }
