@@ -11,10 +11,17 @@
             "id": "6e548f7cf64648ba",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།"
             }
           }
         ]
@@ -197,6 +204,8 @@
   "active": "6e548f7cf64648ba",
   "lastOpenFiles": [
     "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ། (1).md",
     "conflict-files-obsidian-git.md",
     "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
@@ -230,8 +239,6 @@
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/README.md",
     "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
-    "1-SOURCES/Text/23-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད།-bo.md",
-    "1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md",
     "0-INBOX/raw-data/Content_02.jpeg",
     "0-INBOX/raw-data/Content_01.jpeg"
   ]
