@@ -1,0 +1,44 @@
+{
+  "status": "error",
+  "source": "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
+  "validated_at": "2026-12-31T21:10:03.021604+00:00",
+  "error_count": 1,
+  "errors": [
+    "category_id: expected string with at least one character"
+  ],
+  "notes": [
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "translation_of: not set (optional)",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://shechen.org/'",
+    "toc: 1 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now"
+  ],
+  "resolved": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "རྒྱུན་གྱི་གསོལ་འདེབས།-SC",
+      "en": "Regular Prayer-SC"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "commentary_of": null,
+    "translation_of": null,
+    "category_id": null,
+    "license": "public",
+    "contributions": [
+      {
+        "type": "person",
+        "role": "author",
+        "bdrc_id": "P625"
+      }
+    ],
+    "tag_ids": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": {
+    "bo": "ཚོགས་བསྡུས།-SC",
+    "en": "Condensed Feast Offering-SC"
+  },
+  "language": "bo",
+  "category_id": "LCorCb2K98p3TICt3UCDm",
+  "license": "public",
+  "contributions": [
+    {
+      "type": "person",
+      "role": "author",
+      "bdrc_id": "P625"
+    }
+  ]
+}

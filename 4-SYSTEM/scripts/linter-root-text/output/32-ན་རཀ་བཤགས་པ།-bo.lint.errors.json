@@ -1,0 +1,39 @@
+{
+  "status": "error",
+  "source": "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
+  "validated_at": "2026-12-31T21:10:03.266310+00:00",
+  "error_count": 1,
+  "errors": [
+    "category_id: expected string with at least one character"
+  ],
+  "notes": [
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "translation_of: not set (optional)",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://shechen.org/'",
+    "toc: 1 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "alt_titles: missing — ignored for now"
+  ],
+  "resolved": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "ན་རཀ་བཤགས་པ།-SC",
+      "en": "Narak Confession-SC"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "commentary_of": null,
+    "translation_of": null,
+    "category_id": null,
+    "license": "public",
+    "contributions": null,
+    "tag_ids": null
+  }
+}

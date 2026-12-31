@@ -1,0 +1,16 @@
+{
+  "title": {
+    "bo": "རྒྱུན་གྱི་གསོལ་འདེབས།-SC",
+    "en": "Regular Prayer-SC"
+  },
+  "language": "bo",
+  "category_id": "LCorCb2K98p3TICt3UCDm",
+  "license": "public",
+  "contributions": [
+    {
+      "type": "person",
+      "role": "author",
+      "bdrc_id": "P625"
+    }
+  ]
+}

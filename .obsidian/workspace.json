@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
+                "file": "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo"
+              "title": "33-མར་མེ་སྨོན་ལམ།-bo"
             }
           }
         ]
@@ -202,19 +202,20 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
-    "1-SOURCES/Text/sedBLBhrq",
-    "1-SOURCES/Text/sedLbr6PV",
-    "1-SOURCES/Text/sedF5hqLy",
-    "1-SOURCES/Text/sed7ehD1A",
-    "1-SOURCES/Text/sedTEqE0M",
-    "1-SOURCES/Text/sedQ77xwg",
-    "1-SOURCES/Text/seddlDE7e",
-    "1-SOURCES/Text/sed1ZZJJ6",
-    "1-SOURCES/Text/sedH80e5T",
-    "1-SOURCES/Text/sednzAS8i",
-    "1-SOURCES/Text/sedqjvU6Y",
+    "4-SYSTEM/scripts/parser-root-text/output/09-སྒྲོལ་མ།-bo/09-སྒྲོལ་མ།-bo.toc.json",
+    "4-SYSTEM/scripts/parser-root-text/output/09-སྒྲོལ་མ།-bo/09-སྒྲོལ་མ།-bo.yigchungs.json",
+    "4-SYSTEM/scripts/parser-root-text/output/09-སྒྲོལ་མ།-bo/09-སྒྲོལ་མ།-bo.edition.json",
+    "4-SYSTEM/scripts/parser-root-text/output/09-སྒྲོལ་མ།-bo/09-སྒྲོལ་མ།-bo.text.json",
+    "4-SYSTEM/scripts/parser-root-text/output/09-སྒྲོལ་མ།-bo",
+    "4-SYSTEM/scripts/parser-root-text/output/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.toc.json",
+    "4-SYSTEM/scripts/parser-root-text/output/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.yigchungs.json",
+    "4-SYSTEM/scripts/parser-root-text/output/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.edition.json",
+    "4-SYSTEM/scripts/parser-root-text/output/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.text.json",
+    "4-SYSTEM/scripts/parser-root-text/output/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo",
+    "4-SYSTEM/scripts/parser-root-text/output/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.toc.json",
+    "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
     "1-SOURCES/Text/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "3-TRANSFORMATIONS/Translations/Gemini/es/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-es.md",
@@ -233,7 +234,6 @@
     "0-INBOX/temp/35-segment/original.md",
     "0-INBOX/temp/35-segment/in-bo.segmented.md",
     "0-INBOX/temp/35-segment/in-bo.md",
-    "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "0-INBOX/raw-data/ན་མོ། རིག་འཛིན་རྩ་རྒྱུད།_01.jpeg",
     "0-INBOX/raw-data/ཨོཾ་ཡེ་དྷརྨ།_01.jpeg",
