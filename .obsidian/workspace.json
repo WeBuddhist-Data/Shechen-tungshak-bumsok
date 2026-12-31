@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "10-གདུགས་ཤེར་སེང་གསུམ།-bo"
             }
+          },
+          {
+            "id": "7115d7fe1264040e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "conflict-files-obsidian-git.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "conflict-files-obsidian-git"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -79,7 +97,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -202,8 +221,10 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "4cd04927e70a74a5",
+  "active": "7115d7fe1264040e",
   "lastOpenFiles": [
+    "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
+    "conflict-files-obsidian-git.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ། (1).md",
     "1-SOURCES/Text/seddjhNfz",
     "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/shortened.py",
@@ -238,8 +259,6 @@
     "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md",
     "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/README.md",
     "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
-    "1-SOURCES/Text/23-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད།-bo.md",
-    "1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md",
     "0-INBOX/raw-data/Content_02.jpeg",
     "0-INBOX/raw-data/Content_01.jpeg"
   ]
