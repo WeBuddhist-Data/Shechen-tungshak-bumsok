@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
+                "file": "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "29-ཚོགས་བསྡུས།-bo"
+              "title": "34-དམ་ཅན་སྤྱི་གཏོར།-bo"
             }
           }
         ]
@@ -100,7 +100,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.16668701171875
+    "width": 246.16668701171875
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -221,6 +221,9 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
+    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
+    "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
+    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "0-INBOX/Livestream assets/Rabjam_Rinpoche.avif",
     "0-INBOX/Livestream assets/Unconfirmed 326664.crdownload",
     "0-INBOX/Livestream assets/Facebook_Livestream_General_3-6_January_2027.jpg",
@@ -234,19 +237,15 @@
     "0-INBOX/Livestream assets/Shechen_Rabjam_Rinpoche.jfif",
     "0-INBOX/Livestream assets/Unconfirmed 318325.crdownload",
     "0-INBOX/Livestream assets/35_Buddha.jpg",
-    "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
     "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
-    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
     "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
-    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/27-བརྒྱུད་འདེབས།-bo.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md",
     "0-INBOX/Livestream assets/Collection_cover_Rangjung_Pema_Nyingthig_square.jpg",
-    "0-INBOX/Livestream assets/Collection_cover_Rangjung_Pema_Nyingthig.jpg",
     "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
     "0-INBOX/Livestream assets/Unconfirmed 139792.crdownload",
     "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
