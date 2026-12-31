@@ -4,29 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "9b5db3c0ac59f8a8",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "4cd04927e70a74a5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "0-INBOX/Toc/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད། TOC Tree.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད། TOC Tree"
-            }
-          }
-        ]
-      },
-      {
         "id": "65ae2e5cc3098413",
         "type": "tabs",
         "children": [
@@ -45,6 +22,29 @@
               },
               "icon": "lucide-file",
               "title": "ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།"
+            }
+          }
+        ]
+      },
+      {
+        "id": "44499bd49d6e8e80",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6aabe1522d9c0699",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "06-ལྟུང་བཤགས།-bo"
             }
           }
         ]
@@ -106,7 +106,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -247,8 +248,9 @@
   },
   "active": "2688a3c140672fc1",
   "lastOpenFiles": [
-    "0-INBOX/Toc/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད། TOC Tree.md",
+    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
+    "0-INBOX/Toc/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད། TOC Tree.md",
     "0-INBOX/Toc/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད། TOC Tree.md.tmp.21548.d3c53aea08fd",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md.tmp.21548.345fec3adbf7",
@@ -264,7 +266,6 @@
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md.tmp.6424.6e25ce179ddc",
     "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས། ཀརྨ་ཆགས་མེད། TOC Tree.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
-    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས། TOC Tree.md",
     "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
     "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md",
