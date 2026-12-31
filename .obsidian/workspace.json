@@ -41,7 +41,8 @@
               "title": "01-གསོལ་འདེབས།-bo"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -219,8 +220,11 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "4cd04927e70a74a5",
+  "active": "239c5825a3357f7f",
   "lastOpenFiles": [
+    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
+    "0-INBOX/temp/text-from-new-images.md",
+    "0-INBOX/temp/text-from-new-images.md.tmp.15864.24f15b92dbe2",
     "0-INBOX/raw-data/ཨོཾ་ཡེ་དྷརྨ།_01.jpeg",
     "0-INBOX/raw-data/ན་མོ། རིག་འཛིན་རྩ་རྒྱུད།_02.jpeg",
     "0-INBOX/raw-data/ན་མོ། རིག་འཛིན་རྩ་རྒྱུད།_01.jpeg",
@@ -238,12 +242,10 @@
     "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
     "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
-    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
     "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "0-INBOX/Livestream assets/Rabjam_Rinpoche.avif",
     "0-INBOX/Livestream assets/Unconfirmed 326664.crdownload",
-    "0-INBOX/Livestream assets/Facebook_Livestream_General_3-6_January_2027.jpg",
     "0-INBOX/Livestream assets/Unconfirmed 669590.crdownload",
     "0-INBOX/Livestream assets/Shechen_Rabjam_Rinpoche.jfif",
     "0-INBOX/Livestream assets/Unconfirmed 318325.crdownload",
@@ -262,7 +264,6 @@
     "0-INBOX/New folder",
     "conflict-files-obsidian-git.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ། (1).md",
-    "1-SOURCES/Text/seddjhNfz",
     "0-INBOX/temp/rang-byung-padmai-snying-thig/README.md",
     "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ། TOC Tree.md",
     "0-INBOX/Toc/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད། TOC Tree.md",
