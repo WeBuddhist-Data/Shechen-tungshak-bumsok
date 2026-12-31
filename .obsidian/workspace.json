@@ -79,7 +79,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -202,7 +203,7 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "4cd04927e70a74a5",
+  "active": "8d189c2007d0d3b7",
   "lastOpenFiles": [
     "1-SOURCES/Text/27-བརྒྱུད་འདེབས།-bo.md",
     "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
