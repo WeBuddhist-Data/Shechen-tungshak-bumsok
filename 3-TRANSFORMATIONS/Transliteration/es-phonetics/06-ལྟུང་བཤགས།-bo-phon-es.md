@@ -20,7 +20,8 @@ status: draft
 
 # La rama de la confesión
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-1b]]
 
 semchen tamche tagpar lama la kyabsum chio
 sangye la kyabsum chio
@@ -31,66 +32,89 @@ chöla kyabsum chio guendün la kyabsum chio ^1-1
 chomdende deshin shegpa drachompa
 yang dagpar dsogpe sangye shakya tubpa la chagtsal lo ^1-2
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-3d]]
 
 dorje ñingpö rabtu jompa la chagtsal lo
 rinchen ötro la chagtsal lo
 lu wangui gyalpo la chagtsal lo
 pawoi dela chagtsal lo ^1-3
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-4d]]
 
 palgye la chagtsal lo
 rinchen me la chagtsal lo
 rinchen daö la chak tsal lo
 tongwa dönyö la chagtsal lo ^1-4
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-5d]]
 
 rinchen dawa la chagtsal lo
 drima mepa la chagtsal lo
 paljin la chagtsal lo
 tsangpa la chagtsal lo ^1-5
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-6d]]
 
 tsangpe jin la chagtsal lo
 chuhla la chagtsal lo
 chuhle hla la chagtsal lo
 palsang la chagtsal lo ^1-6
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-7]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8c]]
 
 tsenden pal la chagtsal lo
 siji taye la chagtsal lo
 öpal la chagtsal lo ^1-7
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8d]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8e]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-8f]]
 
 ña-nguen mepe pal la chagtsal lo
 seme kyi bu la chagtsal lo
 metog pal la chagtsal lo ^1-8
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-9]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-9a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-9b]]
 
 deshin shegpa tsangpe öser nampar rölpa ngönpar khyenpa la chagtsal lo
 deshin shegpa peme öser nampar rölpa ngönpar khyenpa la chagtsal lo ^1-9
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-10d]]
 
 norpal la chagtsal lo
 drenpe pal la chagtsal lo
 tsenpal shintu yongdrag la chagtsal lo
 wangpo togui gyaltsen gyi gyalpo la chagtsal lo ^1-10
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-11]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12d]]
 
 shintu nampar nönpe pal la chagtsal lo
 yül-le shintu nampar gyalwa la chagtsal lo
 nampar nönpe shegpe pal-la chagtsal lo
 künne nangwa köpe pal la chagtsal lo ^1-11
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-12e]]
 
 rinchen peme nampar nönpa la chagtsal lo ^1-12
 
@@ -98,7 +122,8 @@ rinchen peme nampar nönpa la chagtsal lo ^1-12
 
 deshin shegpa drachompa yangdagpar dsogpe sangye rinpochei pema la rabtu shugpa riwang gui gyalpo la chagtsal lo ^1-13
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-14]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-14a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-14b]]
 
 dedag lasogpa chogchui jigten gyi kham tamche na deshin shegpa drachompa
 yangdagpar dsogpe sangye chomdende gang jiñe chig shugte tsoshing shepe
@@ -118,24 +143,30 @@ chogchui guendün gyi kor trogpa dang
 trog tu tsalwa dang
 trogpa la jesu yi rangwa’am ^1-16
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-17]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18a]]
 
 tsam ma chipa nguele gyipa dang gyidu tsalwa dang
 gyipa la jesu yi rangwa’am ^1-17
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18b]]
 
 miguewa chui lekyi lamyang dagpar langwa la shugpa dang
 jugtu tsalwa dang jugpa la jesu yi rangwa’am ^1-18
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-19]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20d]]
 
 lekyi dribpa gangui drib ne
 dag semchen ñalwar chiwa’am
 düdroi kyene su chiwa’am
 yidag kyi yuldu chiwa’am yul takhob tu kyewa’am ^1-19
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20e]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20f]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20g]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20h]]
 
 lalor kyewa’am
 hlatse ringpo namsu kyewa’am
@@ -149,7 +180,8 @@ lekyi dribpa gang lagpa dedag tamche sangye chomdende yeshe su gyurpa
 chendu gyurpa pangdu gyurpa tsemar gyurpa khyenpa
 sigpa dedag gui chen-ngar töl lo ^1-21
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22b]]
 
 chag so
 mi chab bo mi be do
@@ -162,7 +194,10 @@ dagui kyewa didang kyewa togma dang thama ma chipa ne
 khorwa na khorwe kyene shendag tu jinpa tana düdroi kyene su
 kyepa la sekham chigtsam tsalwe guewe tsawa gang lagpa dang ^1-23
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24b]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24c]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24d]]
 
 dagui tsultrim sungpe gueue tsawa gang lagpa dang
 dagui tsangpar chöpa la nepe guewe tsawa gang lagpa dang
@@ -184,7 +219,8 @@ jitar maongpe sangye chomdende namkyi yongsu ngowar gyurwa dang
 jitar datar jungwe sangye chomdende namkyi yongsu ngowar dsepa deshin du
 dagui kyang yongsu ngowar gyi o ^1-26
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27a]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27b]]
 
 digpa tamche ni sosor shagso
 sönam tamche la jesu yi rang-ngo sangye tamche la külshing sölwa debso

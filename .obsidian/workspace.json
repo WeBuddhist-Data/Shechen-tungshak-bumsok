@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "9b5db3c0ac59f8a8",
+        "id": "491c72e43a26c7e7",
         "type": "tabs",
         "children": [
           {
-            "id": "4cd04927e70a74a5",
+            "id": "6e548f7cf64648ba",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "06-ལྟུང་བཤགས།-bo"
+              "title": "New tab"
             }
           }
         ]
@@ -201,45 +194,45 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "4cd04927e70a74a5",
+  "active": "6e548f7cf64648ba",
   "lastOpenFiles": [
+    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
+    "conflict-files-obsidian-git.md",
+    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
+    "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
+    "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
+    "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
+    "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
+    "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
+    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
+    "1-SOURCES/Text/27-བརྒྱུད་འདེབས།-bo.md",
+    "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
+    "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
+    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/verify.py",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/shortened.py",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/pdfstream.py",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/build.py",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/scripts/layout.py",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/draft/25.txt",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/draft/34.txt",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/draft/33.txt",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/draft/32.txt",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/draft/30.txt",
+    "0-INBOX/temp/rang-byung-padmai-snying-thig/README.md",
+    "0-INBOX/Toc/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད། TOC Tree.md",
+    "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ། TOC Tree.md",
+    "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས། ཀརྨ་ཆགས་མེད། TOC Tree.md",
+    "0-INBOX/Toc/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས། TOC Tree.md",
+    "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md",
     "1-SOURCES/Commentaries/13 ཀརྨ་ཆགས་མེད.md",
     "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md",
     "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/README.md",
     "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
     "1-SOURCES/Text/23-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད།-bo.md",
-    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/build.py",
-    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/transcription-24.txt",
-    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/transcription-24.txt.tmp.11036.9ae83408b19d",
-    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed/transcription-23.txt",
-    "0-INBOX/temp/bla-mai-rnal-byor-byin-rlabs-nyin-byed",
-    "0-INBOX/raw-data/W21809-v2_img165-174.pdf",
     "1-SOURCES/Text/13-ཀུན་བཟང་སྨོན་ལམ།-bo.md",
-    "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md",
-    "1-SOURCES/Text/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo.md",
-    "1-SOURCES/Text/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.md",
-    "1-SOURCES/Text/20-ཐུབ་ཆོག་བྱིན་རླབས་གཏེར་མཛོད།-bo.md",
-    "1-SOURCES/Text/21-འཕགས་པ་བཀྲ་ཤིས་བརྒྱད་པ།-bo.md",
-    "1-SOURCES/Text/22-བདེ་གཤེགས་སོ་ལྔའི་མཆོད་ཆོག-bo.md",
-    "1-SOURCES/Text/14-མཚོ་རྒྱལ་སྨོན་ལམ་མཧཱ་གུ་རུ།-bo.md",
-    "1-SOURCES/Text/18-རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས།-bo.md",
-    "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md",
-    "1-SOURCES/Text/03-ཐུབ་བསྟོད།-bo.md",
-    "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md",
-    "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
-    "0-INBOX/temp/bde-gshegs-so-lnga-pecha/README.md",
-    "0-INBOX/temp/bkra-shis-brgyad-pa/cleaned.md",
-    "0-INBOX/temp/bkra-shis-brgyad-pa/README.md",
     "0-INBOX/raw-data/Content_02.jpeg",
-    "0-INBOX/raw-data/Content_01.jpeg",
-    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
-    "1-SOURCES/Text/05-བདེ་གཤེགས་སོ་ལྔའི་མཆོད་ཆོག-bo.md",
-    "1-SOURCES/Text/04-གང་ཚེ་རྐང་གཉིས།-bo.md",
-    "1-SOURCES/Text/12-བྱམས་སྨོན།-bo.md"
+    "0-INBOX/raw-data/Content_01.jpeg"
   ]
 }
