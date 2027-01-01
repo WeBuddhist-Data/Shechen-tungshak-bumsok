@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/backup-before-manual-edits/28-འཕྲིན་ལས་འབྲིང་པོ།-bo-before-edits.md",
+                "file": "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "28-འཕྲིན་ལས་འབྲིང་པོ།-bo-before-edits"
+              "title": "25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo"
             }
           },
           {
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "ཨོ་རྒྱན་གླ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -130,7 +130,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -255,8 +256,8 @@
   },
   "active": "4cd04927e70a74a5",
   "lastOpenFiles": [
-    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "0-INBOX/backup-before-manual-edits/28-འཕྲིན་ལས་འབྲིང་པོ།-bo-before-edits.md",
+    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "0-INBOX/backup-before-manual-edits/34-དམ་ཅན་སྤྱི་གཏོར།-bo-before-edits.md",
     "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
