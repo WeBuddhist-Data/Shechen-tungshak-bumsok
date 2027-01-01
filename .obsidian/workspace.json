@@ -11,10 +11,17 @@
             "id": "ddf651934f0332d6",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "28-འཕྲིན་ལས་འབྲིང་པོ།-bo"
             }
           }
         ]
@@ -72,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -196,12 +202,12 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "8d189c2007d0d3b7",
+  "active": "ddf651934f0332d6",
   "lastOpenFiles": [
+    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
     "0-INBOX/backup-before-manual-edits/28-འཕྲིན་ལས་འབྲིང་པོ།-bo-before-edits.md",
-    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "0-INBOX/backup-before-manual-edits/34-དམ་ཅན་སྤྱི་གཏོར།-bo-before-edits.md",
     "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
