@@ -1,13 +1,12 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
-  "validated_at": "2026-12-31T21:39:49.162372+00:00",
+  "validated_at": "2027-01-01T00:58:01.030660+00:00",
   "notes": [
     "wiki: not set (optional)",
     "date: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
-    "tag_ids: not set (optional)",
     "source: source = 'https://shechen.org/'",
     "toc: 1 headers found"
   ],
@@ -35,6 +34,8 @@
         "bdrc_id": "P625"
       }
     ],
-    "tag_ids": null
+    "tag_ids": [
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
   }
 }

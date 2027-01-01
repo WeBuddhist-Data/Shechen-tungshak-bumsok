@@ -1,13 +1,12 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
-  "validated_at": "2026-12-31T21:39:49.255253+00:00",
+  "validated_at": "2027-01-01T00:58:58.442695+00:00",
   "notes": [
     "wiki: not set (optional)",
     "date: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
-    "tag_ids: not set (optional)",
     "source: source = 'https://shechen.org/'",
     "toc: 17 headers found"
   ],
@@ -30,6 +29,8 @@
     "category_id": "LCorCb2K98p3TICt3UCDm",
     "license": "public",
     "contributions": null,
-    "tag_ids": null
+    "tag_ids": [
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
   }
 }
