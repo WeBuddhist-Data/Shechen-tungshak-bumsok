@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "བསོད་ནམས་འདི་ཡིས་",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -203,7 +202,7 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "ddf651934f0332d6",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
     "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.toc.json",
     "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.yigchungs.json",
