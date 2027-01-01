@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "07fed326f03dad7b",
+        "id": "d107eaa9488d9798",
         "type": "tabs",
         "children": [
           {
-            "id": "39d1cbf83b548585",
+            "id": "ddf651934f0332d6",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "28-འཕྲིན་ལས་འབྲིང་པོ།-bo"
+              "title": "New tab"
             }
           }
         ]
