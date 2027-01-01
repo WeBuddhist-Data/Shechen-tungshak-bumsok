@@ -13,6 +13,23 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "0-INBOX/backup-before-manual-edits/28-འཕྲིན་ལས་འབྲིང་པོ།-bo-before-edits.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "28-འཕྲིན་ལས་འབྲིང་པོ།-bo-before-edits"
+            }
+          },
+          {
+            "id": "6d121f2e0cd68053",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
                 "mode": "source",
                 "source": false,
@@ -24,7 +41,8 @@
               "title": "01-གསོལ་འདེབས།-bo"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -202,10 +220,11 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "4cd04927e70a74a5",
+  "active": "6d121f2e0cd68053",
   "lastOpenFiles": [
-    "0-INBOX/backup-before-manual-edits/30-བསྐང་བ།-bo-before-edits.md",
     "0-INBOX/backup-before-manual-edits/28-འཕྲིན་ལས་འབྲིང་པོ།-bo-before-edits.md",
+    "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
+    "0-INBOX/backup-before-manual-edits/30-བསྐང་བ།-bo-before-edits.md",
     "0-INBOX/backup-before-manual-edits",
     "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "4-SYSTEM/scripts/parser-root-text/output/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.yigchungs.json",
@@ -238,7 +257,6 @@
     "0-INBOX/temp/35-segment/original.md",
     "0-INBOX/temp/35-segment/in-bo.segmented.md",
     "0-INBOX/temp/35-segment/in-bo.md",
-    "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "0-INBOX/raw-data/ན་མོ། རིག་འཛིན་རྩ་རྒྱུད།_01.jpeg",
     "0-INBOX/raw-data/ཨོཾ་ཡེ་དྷརྨ།_01.jpeg",
     "0-INBOX/raw-data/ན་མོ། རིག་འཛིན་རྩ་རྒྱུད།_02.jpeg",
