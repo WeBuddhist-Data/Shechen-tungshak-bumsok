@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
+                "file": "1-SOURCES/Text/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "28-འཕྲིན་ལས་འབྲིང་པོ།-bo"
+              "title": "17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo"
             }
           }
         ]
@@ -204,6 +204,8 @@
   },
   "active": "ddf651934f0332d6",
   "lastOpenFiles": [
+    "1-SOURCES/Text/21-འཕགས་པ་བཀྲ་ཤིས་བརྒྱད་པ།-bo.md",
+    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "1-SOURCES/Text/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.md",
     "4-SYSTEM/scripts/parser-root-text/output/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.edition.json",
     "4-SYSTEM/scripts/parser-root-text/output/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.yigchungs.json",
@@ -213,7 +215,6 @@
     "4-SYSTEM/scripts/linter-root-text/output/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.lint.json",
     "4-SYSTEM/scripts/linter-root-text/output/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.lint.errors.json",
     "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md",
-    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "0-INBOX/Livestream assets/ཚོགས་འབུམ་དུས་ཚོད་རེའུ་མིག.pdf",
     "0-INBOX/raw-data/ཚོགས་འབུམ་དུས་ཚོད་རེའུ་མིག.pdf",
     "0-INBOX/Livestream assets/Tungshak_Space_Cover.png",
@@ -248,7 +249,6 @@
     "0-INBOX/temp/35-segment/original.md",
     "0-INBOX/temp/35-segment/in-bo.segmented.md",
     "0-INBOX/temp/35-segment/in-bo.md",
-    "1-SOURCES/Text/27-བརྒྱུད་འདེབས།-bo.md",
-    "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md"
+    "1-SOURCES/Text/27-བརྒྱུད་འདེབས།-bo.md"
   ]
 }
