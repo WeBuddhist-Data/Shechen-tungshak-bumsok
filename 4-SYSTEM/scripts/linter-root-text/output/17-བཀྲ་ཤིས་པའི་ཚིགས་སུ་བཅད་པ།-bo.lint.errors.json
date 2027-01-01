@@ -1,0 +1,40 @@
+{
+  "status": "error",
+  "source": "1-SOURCES/Text/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.md",
+  "validated_at": "2027-01-01T08:00:21.093755+00:00",
+  "error_count": 3,
+  "errors": [
+    "category_id: expected string with at least one character",
+    "license: expected one of ['cc-by', 'cc-by-nc', 'cc-by-nc-nd', 'cc-by-nc-sa', 'cc-by-nd', 'cc-by-sa', 'cc0', 'copyrighted', 'public', 'unknown'], got None",
+    "source: required; add a `source` (or `source_url`) field with the text's URL (e.g. source: https://...)"
+  ],
+  "notes": [
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "translation_of: not set (optional)",
+    "tag_ids: not set (optional)",
+    "toc: 1 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "alt_titles: missing — ignored for now"
+  ],
+  "resolved": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-SC",
+      "en": "Verses of Auspiciousness-SC"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "commentary_of": null,
+    "translation_of": null,
+    "category_id": null,
+    "license": null,
+    "contributions": null,
+    "tag_ids": null
+  }
+}
