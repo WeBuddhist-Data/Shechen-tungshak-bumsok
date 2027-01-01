@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
+                "file": "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo"
+              "title": "34-དམ་ཅན་སྤྱི་གཏོར།-bo"
+            }
+          },
+          {
+            "id": "0a41e6e1d38a3448",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0-INBOX/backup-before-manual-edits/34-དམ་ཅན་སྤྱི་གཏོར།-bo-before-edits.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "34-དམ་ཅན་སྤྱི་གཏོར།-bo-before-edits"
             }
           }
         ],
@@ -222,12 +239,14 @@
   },
   "active": "6d121f2e0cd68053",
   "lastOpenFiles": [
+    "0-INBOX/backup-before-manual-edits/34-དམ་ཅན་སྤྱི་གཏོར།-bo-before-edits.md",
+    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
+    "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "0-INBOX/backup-before-manual-edits/28-འཕྲིན་ལས་འབྲིང་པོ།-bo-before-edits.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "0-INBOX/backup-before-manual-edits/30-བསྐང་བ།-bo-before-edits.md",
     "0-INBOX/backup-before-manual-edits",
-    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "4-SYSTEM/scripts/parser-root-text/output/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.yigchungs.json",
     "4-SYSTEM/scripts/parser-root-text/output/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.toc.json",
     "4-SYSTEM/scripts/parser-root-text/output/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.text.json",
@@ -242,7 +261,6 @@
     "0-INBOX/Livestream assets/Shechen_Livestream_Break.png",
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
     "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
-    "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
     "1-SOURCES/Text/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "3-TRANSFORMATIONS/Translations/Gemini/es/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-es.md",
@@ -266,7 +284,6 @@
     "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/24-བླ་མའི་རྣལ་འབྱོར་བྱིན་རླབས་ཉིན་བྱེད་ཀྱི་ལྷན་ཐབས།-bo.md",
-    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md"
+    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md"
   ]
 }
