@@ -5,7 +5,7 @@ The Sutra of the Recollection of the Three Jewels
 @0-1
 I bow to the Omniscient One.
 |
-頂禮一切智者。
+頂禮遍知一切者。
 @1-1
 Thus the Buddha, the Blessed One, is the tathagata, the arhat, the truly and completely awakened one, endowed with knowledge and its basis, the sugata, the knower of the world, the charioteer who tames beings, the unsurpassed one, the teacher of gods and humans, the Buddha, the Blessed One.
 |
@@ -62,8 +62,8 @@ freeing by virtue from the lower realms,
 alone the supreme, ultimate truth:
 to the Dharma that is peace, I bow.
 |
-清淨遠離貪欲因，
-以善解脫諸惡趣，
+清淨之故離貪因，
+從諸惡趣善解脫，
 唯一殊勝真實義，
 寂靜法前我頂禮。
 @1-13
