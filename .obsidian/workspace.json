@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md",
+                "file": "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo"
+              "title": "བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།"
             }
           }
         ]
@@ -204,26 +204,35 @@
   },
   "active": "95b2523d114cf596",
   "lastOpenFiles": [
-    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
-    "0-INBOX/temp/cut0210.py",
-    "0-INBOX/temp/resplit06.py",
-    "0-INBOX/Livestream assets/Tungshak_Livestream_Ending.png",
-    "0-INBOX/Livestream assets/Tungshak_Livestream_Chant.png",
-    "0-INBOX/Livestream assets/Tungshak_Livestream_Break.png",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
+    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
     "0-INBOX/Livestream assets/Tungshak_Livestream_Starting_Soon.png",
     "0-INBOX/Livestream assets/Tungshak_Space_Cover.png",
     "0-INBOX/Livestream assets/ཚོགས་འབུམ་དུས་ཚོད་རེའུ་མིག.pdf",
+    "0-INBOX/Livestream assets/Shechen_Monastery_Bodhgaya.jpg",
+    "0-INBOX/Livestream assets/Shechen_YouTube_banner.jpg",
     "0-INBOX/Livestream assets/Shechen_YouTube_banner_Tibetan.jpg",
     "0-INBOX/Livestream assets/Shechen_YouTube_profile.png",
-    "0-INBOX/Livestream assets/Shechen_Monastery_Bodhgaya.jpg",
-    "0-INBOX/Livestream assets/Shechen_Livestream_Starting_Soon.png",
+    "0-INBOX/Livestream assets/Tungshak_Livestream_Break.png",
+    "0-INBOX/Livestream assets/Tungshak_Livestream_Chant.png",
+    "0-INBOX/Livestream assets/Shechen_Livestream_Break.png",
     "0-INBOX/Livestream assets/Rabjam_Rinpoche.avif",
-    "0-INBOX/temp/apply06b.py",
-    "0-INBOX/temp/apply06.py",
-    "0-INBOX/temp/06-tungshak.idmap.tsv",
+    "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md",
+    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.toc.json",
+    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.yigchungs.json",
+    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.text.json",
+    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.edition.json",
+    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo",
+    "4-SYSTEM/scripts/linter-root-text/output/20-ཐུབ་ཆོག་བྱིན་རླབས་གཏེར་མཛོད།-bo.lint.errors.json",
+    "4-SYSTEM/scripts/parser-root-text/output/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.toc.json",
+    "4-SYSTEM/scripts/parser-root-text/output/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.yigchungs.json",
+    "4-SYSTEM/scripts/parser-root-text/output/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.edition.json",
+    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "0-INBOX/temp/06-tungshak.renumbered.md",
     "0-INBOX/temp/06-tungshak.segmented.md",
-    "0-INBOX/temp/reseg06.py",
     "3-TRANSFORMATIONS/Transliteration/zh-chanting/audience.md",
     "3-TRANSFORMATIONS/Transliteration/en-chanting/requirements.md",
     "3-TRANSFORMATIONS/Transliteration/en-chanting/audience.md",
@@ -240,14 +249,6 @@
     "3-TRANSFORMATIONS/Translations/en-plain/01-གསོལ་འདེབས།-bo-en.md",
     "1-SOURCES/Text/18-རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས།-bo.md",
     "3-TRANSFORMATIONS/Images/NOTE-for-backend-and-app.md",
-    "3-TRANSFORMATIONS/Images/image-verse-map.json",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/tsongkhapa-color",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/tsongkhapa",
-    "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
-    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
-    "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md",
-    "3-TRANSFORMATIONS/Transliteration/zh-phonetics/03-ཐུབ་བསྟོད།-bo-phon-zh.md"
+    "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md"
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "status": "error",
+  "source": "1-SOURCES/Text/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo.md",
+  "validated_at": "2027-01-02T19:37:41.803254+00:00",
+  "error_count": 3,
+  "errors": [
+    "category_id: expected string with at least one character",
+    "license: expected one of ['cc-by', 'cc-by-nc', 'cc-by-nc-nd', 'cc-by-nc-sa', 'cc-by-nd', 'cc-by-sa', 'cc0', 'copyrighted', 'public', 'unknown'], got None",
+    "source: required; add a `source` (or `source_url`) field with the text's URL (e.g. source: https://...)"
+  ],
+  "notes": [
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "translation_of: not set (optional)",
+    "tag_ids: not set (optional)",
+    "toc: 1 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now",
+    "author 'མི་ཕམ་འཇམ་དབྱངས་རྣམ་རྒྱལ་རྒྱ་མཚོ།': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "resolved": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-SC",
+      "en": "Aspiration Prayer for the Flourishing of the Early Translation Teachings-SC"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "commentary_of": null,
+    "translation_of": null,
+    "category_id": null,
+    "license": null,
+    "contributions": null,
+    "tag_ids": null
+  }
+}

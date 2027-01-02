@@ -1,0 +1,24 @@
+{
+  "status": "error",
+  "source": "3-TRANSFORMATIONS/Transliteration/en-chanting/08-བར་ཆད་ལམ་སེལ།-bo-phon-en.md",
+  "validated_at": "2027-01-02T19:37:34.634511+00:00",
+  "file_type": "transliteration",
+  "error_count": 1,
+  "errors": [
+    "source: required; add a `source` (or `source_url`) field with the text's URL (e.g. source: https://...)"
+  ],
+  "notes": [
+    "script: Latn (Latin)",
+    "phonetics_for: english (for the frontend, sent as written)",
+    "transliteration_of: 08-བར་ཆད་ལམ་སེལ།-bo.md (root-text)",
+    "block ids: all 70 found in the root text"
+  ],
+  "warnings": [],
+  "transliteration": {
+    "script": "Latn",
+    "phonetics_for": "english",
+    "transliteration_of": "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
+    "root_text_id": "hl2FrIeNQpqrjPiiqvlFk",
+    "root_edition_id": "mwKQ5oGyImjpUAOH6RjJk"
+  }
+}
