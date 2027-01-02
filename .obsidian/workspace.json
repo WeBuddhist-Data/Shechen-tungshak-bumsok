@@ -11,17 +11,12 @@
             "id": "95b2523d114cf596",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "0-INBOX/Livestream assets/Tungshak_Livestream_Ending.png"
               },
-              "icon": "lucide-file",
-              "title": "06-ལྟུང་བཤགས།-bo"
+              "icon": "lucide-image",
+              "title": "Tungshak_Livestream_Ending"
             }
           }
         ]
@@ -204,6 +199,24 @@
   },
   "active": "95b2523d114cf596",
   "lastOpenFiles": [
+    "0-INBOX/Livestream assets/Tungshak_Livestream_Chant.png",
+    "0-INBOX/Livestream assets/Tungshak_Livestream_Break.png",
+    "0-INBOX/Livestream assets/Tungshak_Livestream_Ending.png",
+    "0-INBOX/Livestream assets/Tungshak_Livestream_Starting_Soon.png",
+    "0-INBOX/Livestream assets/Tungshak_Space_Cover.png",
+    "0-INBOX/Livestream assets/ཚོགས་འབུམ་དུས་ཚོད་རེའུ་མིག.pdf",
+    "0-INBOX/Livestream assets/Shechen_YouTube_banner_Tibetan.jpg",
+    "0-INBOX/Livestream assets/Shechen_YouTube_profile.png",
+    "0-INBOX/Livestream assets/Shechen_Monastery_Bodhgaya.jpg",
+    "0-INBOX/Livestream assets/Shechen_Livestream_Starting_Soon.png",
+    "0-INBOX/Livestream assets/Rabjam_Rinpoche.avif",
+    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
+    "0-INBOX/temp/apply06b.py",
+    "0-INBOX/temp/apply06.py",
+    "0-INBOX/temp/06-tungshak.idmap.tsv",
+    "0-INBOX/temp/06-tungshak.renumbered.md",
+    "0-INBOX/temp/06-tungshak.segmented.md",
+    "0-INBOX/temp/reseg06.py",
     "3-TRANSFORMATIONS/Transliteration/zh-chanting/audience.md",
     "3-TRANSFORMATIONS/Transliteration/en-chanting/requirements.md",
     "3-TRANSFORMATIONS/Transliteration/en-chanting/audience.md",
@@ -211,19 +224,8 @@
     "3-TRANSFORMATIONS/Translations/en-plain/requirements.md",
     "3-TRANSFORMATIONS/Translations/en-plain/audience.md",
     "1-SOURCES/Text/07-བསམ་པ་ལྷུན་གྲུབ།-bo.md",
-    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "1-SOURCES/Text/05-བདེ་གཤེགས་སོ་ལྔའི་མཆོད་ཆོག-bo.md",
     "3-TRANSFORMATIONS/Images/verse-images.md",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/tsongkhapa-color/02-Vajrapramardi.jpg",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/tsongkhapa-color/01-Shakyamuni.jpg",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/tsongkhapa/01-Shakyamuni.jpg",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/nagarjuna/05-Virasena.jpg",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/nagarjuna/04-Nageshvararaja.jpg",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/nagarjuna/03-Ratnarcis.jpg",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/nagarjuna/02-Vajrapramardi.jpg",
-    "3-TRANSFORMATIONS/Images/buddhas/03.webp",
-    "3-TRANSFORMATIONS/Images/buddhas/02.webp",
-    "3-TRANSFORMATIONS/Images/buddhas/01.webp",
     "3-TRANSFORMATIONS/Translations/zh-plain/20-ཐུབ་ཆོག་བྱིན་རླབས་གཏེར་མཛོད།-bo-zh.md",
     "3-TRANSFORMATIONS/Translations/en-plain/20-ཐུབ་ཆོག་བྱིན་རླབས་གཏེར་མཛོད།-bo-en.md",
     "3-TRANSFORMATIONS/Translations/en-plain/03-ཐུབ་བསྟོད།-bo-en.md",
@@ -236,19 +238,11 @@
     "3-TRANSFORMATIONS/Images/sku-par-so-lnga/tsongkhapa",
     "3-TRANSFORMATIONS/Images/sku-par-so-lnga/nagarjuna",
     "3-TRANSFORMATIONS/Images/sku-par-so-lnga/index.html",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/color",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga",
-    "3-TRANSFORMATIONS/Images/buddhas",
-    "sku-par-so-lnga/nagarjuna",
-    "sku-par-so-lnga/tsongkhapa-color",
     "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
     "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
     "0-INBOX/Toc/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ། TOC Tree.md",
-    "3-TRANSFORMATIONS/Transliteration/zh-phonetics/03-ཐུབ་བསྟོད།-bo-phon-zh.md",
-    "3-TRANSFORMATIONS/Translations/zh-plain/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo-zh.md",
-    "3-TRANSFORMATIONS/Transliteration/en-chanting/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo-phon-en.md",
-    "3-TRANSFORMATIONS/Translations/en-plain/16-སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ།-bo-en.md"
+    "3-TRANSFORMATIONS/Transliteration/zh-phonetics/03-ཐུབ་བསྟོད།-bo-phon-zh.md"
   ]
 }
