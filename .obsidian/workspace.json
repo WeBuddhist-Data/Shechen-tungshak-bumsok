@@ -8,23 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ddf651934f0332d6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "26-རྣམ་ཐར་གསོལ་འདེབས།-bo"
-            }
-          },
-          {
             "id": "95b2523d114cf596",
             "type": "leaf",
             "state": {
@@ -96,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -220,8 +202,19 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "ddf651934f0332d6",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/Livestream assets/Facebook_Livestream_Day_1_3_January_2027.jpg",
+    "0-INBOX/Livestream assets/Dilgo_Khyentse_Rinpoche.jpg",
+    "0-INBOX/Livestream assets/Collection_cover_Rangjung_Pema_Nyingthig_square.jpg",
+    "0-INBOX/Livestream assets/Collection_cover_Rangjung_Pema_Nyingthig.jpg",
+    "0-INBOX/Livestream assets/Announcement_Tibetan.jpg",
+    "0-INBOX/Livestream assets/Announcement_English.jpg",
+    "0-INBOX/Livestream assets/Facebook_Livestream_Day_3_5_January_2027.jpg",
+    "0-INBOX/Livestream assets/HE Dilgo Khyentse Rinpoche Stupa.jpg",
+    "0-INBOX/Livestream assets/Livestream_Image_01.png",
+    "0-INBOX/Livestream assets/Shechen_Livestream_Starting_Soon.png",
+    "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
@@ -242,31 +235,20 @@
     "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md",
     "0-INBOX/Livestream assets/Tungshak_Space_Cover.png",
-    "0-INBOX/Livestream assets/Tungshak_Livestream_Chant.png",
-    "0-INBOX/Livestream assets/Tungshak_Livestream_Ending.png",
-    "0-INBOX/Livestream assets/Tungshak_Livestream_Break.png",
-    "0-INBOX/Livestream assets/Tungshak_Livestream_Starting_Soon.png",
-    "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
     "0-INBOX/backup-before-manual-edits/28-འཕྲིན་ལས་འབྲིང་པོ།-bo-before-edits.md",
     "0-INBOX/backup-before-manual-edits/34-དམ་ཅན་སྤྱི་གཏོར།-bo-before-edits.md",
     "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
     "0-INBOX/backup-before-manual-edits/30-བསྐང་བ།-bo-before-edits.md",
-    "0-INBOX/Livestream assets/Shechen_Livestream_Starting_Soon.png",
-    "0-INBOX/Livestream assets/Shechen_Livestream_Chant.png",
-    "0-INBOX/Livestream assets/Shechen_Livestream_Break.png",
     "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
     "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
     "1-SOURCES/Text/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "3-TRANSFORMATIONS/Translations/Gemini/es/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-es.md",
-    "0-INBOX/Livestream assets/Livestream_Image_02.png",
-    "0-INBOX/Livestream assets/Livestream_Image_01.png",
     "0-INBOX/temp/text-from-new-images.md",
     "35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
     "0-INBOX/temp/35-segment/final-body-bo.md",
     "0-INBOX/temp/35-segment/original.md",
-    "0-INBOX/temp/35-segment/in-bo.segmented.md",
-    "0-INBOX/temp/35-segment/in-bo.md"
+    "0-INBOX/temp/35-segment/in-bo.segmented.md"
   ]
 }
