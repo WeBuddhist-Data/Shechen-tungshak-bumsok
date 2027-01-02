@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
+                "file": "3-TRANSFORMATIONS/Transliteration/zh-phonetics/03-ཐུབ་བསྟོད།-bo-phon-zh.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01-གསོལ་འདེབས།-bo"
+              "title": "03-ཐུབ་བསྟོད།-bo-phon-zh"
             }
           }
         ]
@@ -204,8 +204,9 @@
   },
   "active": "95b2523d114cf596",
   "lastOpenFiles": [
-    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
+    "3-TRANSFORMATIONS/Transliteration/zh-phonetics/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo-phon-zh.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
+    "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
     "0-INBOX/Livestream assets/Facebook_Livestream_Day_1_3_January_2027.jpg",
     "0-INBOX/Livestream assets/Dilgo_Khyentse_Rinpoche.jpg",
     "0-INBOX/Livestream assets/Collection_cover_Rangjung_Pema_Nyingthig_square.jpg",
