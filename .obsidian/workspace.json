@@ -13,6 +13,23 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "34-དམ་ཅན་སྤྱི་གཏོར།-bo"
+            }
+          },
+          {
+            "id": "95b2523d114cf596",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
                 "mode": "source",
                 "source": false,
@@ -79,8 +96,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -203,8 +219,11 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "8d189c2007d0d3b7",
+  "active": "ddf651934f0332d6",
   "lastOpenFiles": [
+    "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
+    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
+    "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
     "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
     "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo/08-བར་ཆད་ལམ་སེལ།-bo.text.json",
     "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo/08-བར་ཆད་ལམ་སེལ།-bo.yigchungs.json",
@@ -229,15 +248,12 @@
     "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/25-འཁྲུངས་རབས་གསོལ་འདེབས།-bo.md",
     "0-INBOX/backup-before-manual-edits/28-འཕྲིན་ལས་འབྲིང་པོ།-bo-before-edits.md",
-    "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
     "0-INBOX/backup-before-manual-edits/34-དམ་ཅན་སྤྱི་གཏོར།-bo-before-edits.md",
     "1-SOURCES/Text/31-རྒྱུན་གྱི་གསོལ་འདེབས།-bo.md",
-    "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "0-INBOX/backup-before-manual-edits/30-བསྐང་བ།-bo-before-edits.md",
     "0-INBOX/Livestream assets/Shechen_Livestream_Starting_Soon.png",
     "0-INBOX/Livestream assets/Shechen_Livestream_Chant.png",
     "0-INBOX/Livestream assets/Shechen_Livestream_Break.png",
-    "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
     "1-SOURCES/Text/33-མར་མེ་སྨོན་ལམ།-bo.md",
     "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
     "1-SOURCES/Text/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
