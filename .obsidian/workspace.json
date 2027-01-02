@@ -202,8 +202,22 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "95b2523d114cf596",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Transliteration/zh-chanting/requirements.md",
+    "3-TRANSFORMATIONS/Transliteration/zh-chanting/sedry5VHL",
+    "3-TRANSFORMATIONS/Transliteration/zh-chanting/04-གང་ཚེ་རྐང་གཉིས།-bo-phon-zh.md",
+    "3-TRANSFORMATIONS/Transliteration/zh-chanting",
+    "3-TRANSFORMATIONS/Translations/zh-plain/04-གང་ཚེ་རྐང་གཉིས།-bo-zh.md",
+    "3-TRANSFORMATIONS/Translations/zh-plain",
+    "3-TRANSFORMATIONS/Transliteration/en-chanting/04-གང་ཚེ་རྐང་གཉིས།-bo-phon-en.md",
+    "3-TRANSFORMATIONS/Transliteration/en-chanting",
+    "3-TRANSFORMATIONS/Translations/en-plain/04-གང་ཚེ་རྐང་གཉིས།-bo-en.md",
+    "3-TRANSFORMATIONS/Translations/en-plain",
+    "0-INBOX/temp/own-phonetics/build_04.py",
+    "0-INBOX/temp/own-phonetics/hanzi.py",
+    "0-INBOX/temp/own-phonetics/sounds.py",
+    "0-INBOX/temp/own-phonetics",
     "3-TRANSFORMATIONS/Transliteration/zh-phonetics/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo-phon-zh.md",
     "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/28-འཕྲིན་ལས་འབྲིང་པོ།-bo.md",
@@ -222,16 +236,7 @@
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
     "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
     "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo/08-བར་ཆད་ལམ་སེལ།-bo.text.json",
-    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo/08-བར་ཆད་ལམ་སེལ།-bo.yigchungs.json",
-    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo/08-བར་ཆད་ལམ་སེལ།-bo.toc.json",
-    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo/08-བར་ཆད་ལམ་སེལ།-bo.edition.json",
-    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo",
-    "4-SYSTEM/scripts/linter-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo.lint.json",
     "1-SOURCES/Text/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.md",
-    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.toc.json",
-    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.yigchungs.json",
-    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.edition.json",
-    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.text.json",
     "1-SOURCES/Text/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.md",
     "1-SOURCES/Text/21-འཕགས་པ་བཀྲ་ཤིས་བརྒྱད་པ།-bo.md",
     "1-SOURCES/Text/15-ཕྱོགས་བཅུ་དུས་བཞི།-bo.md",
@@ -244,11 +249,6 @@
     "1-SOURCES/Text/32-ན་རཀ་བཤགས་པ།-bo.md",
     "1-SOURCES/Text/35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
     "3-TRANSFORMATIONS/Translations/Gemini/es/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-es.md",
-    "0-INBOX/temp/text-from-new-images.md",
-    "35-བསམ་པ་མྱུར་འགྲུབ་མ།-bo.md",
-    "1-SOURCES/Text/29-ཚོགས་བསྡུས།-bo.md",
-    "0-INBOX/temp/35-segment/final-body-bo.md",
-    "0-INBOX/temp/35-segment/original.md",
-    "0-INBOX/temp/35-segment/in-bo.segmented.md"
+    "0-INBOX/temp/text-from-new-images.md"
   ]
 }
