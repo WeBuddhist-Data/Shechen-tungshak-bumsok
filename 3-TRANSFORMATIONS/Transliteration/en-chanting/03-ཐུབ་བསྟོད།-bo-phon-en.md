@@ -7,7 +7,7 @@ script: Latn
 phonetics_for: english
 transliteration_of: "1-SOURCES/Text/03-ཐུབ་བསྟོད།-bo.md"
 approach: "Spelled from the Tibetan root text with this vault's own rules (0-INBOX/temp/own-phonetics/). Published phonetics were used only to compare the sounds afterwards (see references_consulted); no spelling was copied."
-references_consulted: ["Kagyu Monlam phonetics: 3-TRANSFORMATIONS/Transliteration/en-phonetics/"]
+references_consulted: ["Kagyu Monlam phonetics for English readers, copied from the 24th Kagyu Monlam vault (removed from this vault 2027-01-02)"]
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft

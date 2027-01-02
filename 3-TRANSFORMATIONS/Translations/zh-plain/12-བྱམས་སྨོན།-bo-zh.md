@@ -11,7 +11,7 @@ track: zh-plain
 root_text: "1-SOURCES/Text/12-བྱམས་སྨོན།-bo.md"
 context_packages: []
 approach: "Translated directly from the Tibetan root text, line for line. An existing version was used only to check the meaning afterwards (see references_consulted); no wording was copied. There are no rails or commentaries in this vault yet, so the meaning has not been checked against the tradition."
-references_consulted: ["Gemini draft in Chinese: 3-TRANSFORMATIONS/Translations/Gemini/zh/"]
+references_consulted: ["Gemini draft in Chinese, copied from the 24th Kagyu Monlam vault (removed from this vault 2027-01-02)"]
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
@@ -170,7 +170,7 @@ status: draft
 
 三解脫門以及與，
 三世平等之自性，
-如理抑或現證故，
+三種明智現證故，
 願圓般若波羅蜜。 ^1-22
 
 ![[1-SOURCES/Text/12-བྱམས་སྨོན།-bo.md#^1-23]]

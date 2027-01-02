@@ -1,0 +1,360 @@
+{
+ "about": "Which picture to show at which verse of the Confession of Downfalls (text 06 of this vault). Show a row from start_verse to end_verse (inclusive). Rows are in display order. Verse ids are the block ids of the text without the leading ^. Full address of a picture = base_url + image. seconds = about how long to show the row; null means no measurement: follow the verse. No picture is shown for less than min_seconds.",
+ "base_url": "https://raw.githubusercontent.com/WeBuddhist-Data/Shechen-tungshak-bumsok/main/3-TRANSFORMATIONS/Images/",
+ "min_seconds": 3,
+ "version": "ab80f85bd43c",
+ "generated": "2027-01-02T18:28:30Z",
+ "accumulated": [],
+ "rows": [
+  {
+   "image_id": "01",
+   "image": "buddhas/01.webp",
+   "kind": "final",
+   "start_verse": "1-2",
+   "end_verse": "1-2",
+   "title": "Shakyamuni",
+   "seconds": null,
+   "order": 1
+  },
+  {
+   "image_id": "02",
+   "image": "buddhas/02.webp",
+   "kind": "final",
+   "start_verse": "1-3a",
+   "end_verse": "1-3a",
+   "title": "Crushing with the Vajra Essence",
+   "seconds": null,
+   "order": 2
+  },
+  {
+   "image_id": "03",
+   "image": "buddhas/03.webp",
+   "kind": "final",
+   "start_verse": "1-3b",
+   "end_verse": "1-3b",
+   "title": "Radiant Jewel",
+   "seconds": null,
+   "order": 3
+  },
+  {
+   "image_id": "04",
+   "image": "buddhas/04.webp",
+   "kind": "final",
+   "start_verse": "1-3c",
+   "end_verse": "1-3c",
+   "title": "King, Lord of the Nagas",
+   "seconds": null,
+   "order": 4
+  },
+  {
+   "image_id": "05",
+   "image": "buddhas/05.webp",
+   "kind": "final",
+   "start_verse": "1-3d",
+   "end_verse": "1-3d",
+   "title": "Army of Heroes",
+   "seconds": null,
+   "order": 5
+  },
+  {
+   "image_id": "06",
+   "image": "buddhas/06.webp",
+   "kind": "final",
+   "start_verse": "1-4a",
+   "end_verse": "1-4a",
+   "title": "Glorious Joy",
+   "seconds": null,
+   "order": 6
+  },
+  {
+   "image_id": "07",
+   "image": "buddhas/07.webp",
+   "kind": "final",
+   "start_verse": "1-4b",
+   "end_verse": "1-4b",
+   "title": "Jewel Fire",
+   "seconds": null,
+   "order": 7
+  },
+  {
+   "image_id": "08",
+   "image": "buddhas/08.webp",
+   "kind": "final",
+   "start_verse": "1-4c",
+   "end_verse": "1-4c",
+   "title": "Jewel Moonlight",
+   "seconds": null,
+   "order": 8
+  },
+  {
+   "image_id": "09",
+   "image": "buddhas/09.webp",
+   "kind": "final",
+   "start_verse": "1-4d",
+   "end_verse": "1-4d",
+   "title": "Meaningful to Behold",
+   "seconds": null,
+   "order": 9
+  },
+  {
+   "image_id": "10",
+   "image": "buddhas/10.webp",
+   "kind": "final",
+   "start_verse": "1-5a",
+   "end_verse": "1-5a",
+   "title": "Jewel Moon",
+   "seconds": null,
+   "order": 10
+  },
+  {
+   "image_id": "11",
+   "image": "buddhas/11.webp",
+   "kind": "final",
+   "start_verse": "1-5b",
+   "end_verse": "1-5b",
+   "title": "Stainless",
+   "seconds": null,
+   "order": 11
+  },
+  {
+   "image_id": "12",
+   "image": "buddhas/12.webp",
+   "kind": "final",
+   "start_verse": "1-5c",
+   "end_verse": "1-5c",
+   "title": "Glorious Giving",
+   "seconds": null,
+   "order": 12
+  },
+  {
+   "image_id": "13",
+   "image": "buddhas/13.webp",
+   "kind": "final",
+   "start_verse": "1-5d",
+   "end_verse": "1-5d",
+   "title": "Purity",
+   "seconds": null,
+   "order": 13
+  },
+  {
+   "image_id": "14",
+   "image": "buddhas/14.webp",
+   "kind": "final",
+   "start_verse": "1-6a",
+   "end_verse": "1-6a",
+   "title": "Given by Purity",
+   "seconds": null,
+   "order": 14
+  },
+  {
+   "image_id": "15",
+   "image": "buddhas/15.webp",
+   "kind": "final",
+   "start_verse": "1-6b",
+   "end_verse": "1-6b",
+   "title": "Water God",
+   "seconds": null,
+   "order": 15
+  },
+  {
+   "image_id": "16",
+   "image": "buddhas/16.webp",
+   "kind": "final",
+   "start_verse": "1-6c",
+   "end_verse": "1-6c",
+   "title": "God of the Water Gods",
+   "seconds": null,
+   "order": 16
+  },
+  {
+   "image_id": "17",
+   "image": "buddhas/17.webp",
+   "kind": "final",
+   "start_verse": "1-6d",
+   "end_verse": "1-6d",
+   "title": "Glorious Goodness",
+   "seconds": null,
+   "order": 17
+  },
+  {
+   "image_id": "18",
+   "image": "buddhas/18.webp",
+   "kind": "final",
+   "start_verse": "1-8a",
+   "end_verse": "1-8a",
+   "title": "Glorious Sandalwood",
+   "seconds": null,
+   "order": 18
+  },
+  {
+   "image_id": "19",
+   "image": "buddhas/19.webp",
+   "kind": "final",
+   "start_verse": "1-8b",
+   "end_verse": "1-8b",
+   "title": "Infinite Splendor",
+   "seconds": null,
+   "order": 19
+  },
+  {
+   "image_id": "20",
+   "image": "buddhas/20.webp",
+   "kind": "final",
+   "start_verse": "1-8c",
+   "end_verse": "1-8c",
+   "title": "Glorious Light",
+   "seconds": null,
+   "order": 20
+  },
+  {
+   "image_id": "21",
+   "image": "buddhas/21.webp",
+   "kind": "final",
+   "start_verse": "1-8d",
+   "end_verse": "1-8d",
+   "title": "Sorrowless Glory",
+   "seconds": null,
+   "order": 21
+  },
+  {
+   "image_id": "22",
+   "image": "buddhas/22.webp",
+   "kind": "final",
+   "start_verse": "1-8e",
+   "end_verse": "1-8e",
+   "title": "Son of the Desireless One",
+   "seconds": null,
+   "order": 22
+  },
+  {
+   "image_id": "23",
+   "image": "buddhas/23.webp",
+   "kind": "final",
+   "start_verse": "1-8f",
+   "end_verse": "1-8f",
+   "title": "Glorious Flower",
+   "seconds": null,
+   "order": 23
+  },
+  {
+   "image_id": "24",
+   "image": "buddhas/24.webp",
+   "kind": "final",
+   "start_verse": "1-9a",
+   "end_verse": "1-9a",
+   "title": "Knowing Clearly through the Play of the Light of Purity",
+   "seconds": null,
+   "order": 24
+  },
+  {
+   "image_id": "25",
+   "image": "buddhas/25.webp",
+   "kind": "final",
+   "start_verse": "1-9b",
+   "end_verse": "1-9b",
+   "title": "Knowing Clearly through the Play of the Light of the Lotus",
+   "seconds": null,
+   "order": 25
+  },
+  {
+   "image_id": "26",
+   "image": "buddhas/26.webp",
+   "kind": "final",
+   "start_verse": "1-10a",
+   "end_verse": "1-10a",
+   "title": "Glorious Wealth",
+   "seconds": null,
+   "order": 26
+  },
+  {
+   "image_id": "27",
+   "image": "buddhas/27.webp",
+   "kind": "final",
+   "start_verse": "1-10b",
+   "end_verse": "1-10b",
+   "title": "Glorious Mindfulness",
+   "seconds": null,
+   "order": 27
+  },
+  {
+   "image_id": "28",
+   "image": "buddhas/28.webp",
+   "kind": "final",
+   "start_verse": "1-10c",
+   "end_verse": "1-10c",
+   "title": "Glorious Name Renowned Everywhere",
+   "seconds": null,
+   "order": 28
+  },
+  {
+   "image_id": "29",
+   "image": "buddhas/29.webp",
+   "kind": "final",
+   "start_verse": "1-10d",
+   "end_verse": "1-10d",
+   "title": "King of the Victory Banner that Crowns the Mighty",
+   "seconds": null,
+   "order": 29
+  },
+  {
+   "image_id": "30",
+   "image": "buddhas/30.webp",
+   "kind": "final",
+   "start_verse": "1-12a",
+   "end_verse": "1-12a",
+   "title": "Glorious Complete Subduer",
+   "seconds": null,
+   "order": 30
+  },
+  {
+   "image_id": "31",
+   "image": "buddhas/31.webp",
+   "kind": "final",
+   "start_verse": "1-12b",
+   "end_verse": "1-12b",
+   "title": "Utterly Victorious in Battle",
+   "seconds": null,
+   "order": 31
+  },
+  {
+   "image_id": "32",
+   "image": "buddhas/32.webp",
+   "kind": "final",
+   "start_verse": "1-12c",
+   "end_verse": "1-12c",
+   "title": "Glorious One Gone to Conquer",
+   "seconds": null,
+   "order": 32
+  },
+  {
+   "image_id": "33",
+   "image": "buddhas/33.webp",
+   "kind": "final",
+   "start_verse": "1-12d",
+   "end_verse": "1-12d",
+   "title": "Glorious Array Illuminating All",
+   "seconds": null,
+   "order": 33
+  },
+  {
+   "image_id": "34",
+   "image": "buddhas/34.webp",
+   "kind": "final",
+   "start_verse": "1-12e",
+   "end_verse": "1-12e",
+   "title": "Subduing with the Jewel Lotus",
+   "seconds": null,
+   "order": 34
+  },
+  {
+   "image_id": "35",
+   "image": "buddhas/35.webp",
+   "kind": "final",
+   "start_verse": "1-13",
+   "end_verse": "1-13",
+   "title": "King of the Lord of Mountains",
+   "seconds": null,
+   "order": 35
+  }
+ ]
+}

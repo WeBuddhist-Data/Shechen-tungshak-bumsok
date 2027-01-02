@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
+                "file": "1-SOURCES/Text/18-རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "08-བར་ཆད་ལམ་སེལ།-bo"
+              "title": "18-རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས།-bo"
             }
           }
         ]
@@ -202,8 +202,31 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "95b2523d114cf596",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Images/NOTE-for-backend-and-app.md",
+    "3-TRANSFORMATIONS/Images/verse-images.md",
+    "3-TRANSFORMATIONS/Images/image-verse-map.json",
+    "3-TRANSFORMATIONS/Images/buddhas/35.webp",
+    "3-TRANSFORMATIONS/Images/buddhas/34.webp",
+    "3-TRANSFORMATIONS/Images/buddhas/33.webp",
+    "3-TRANSFORMATIONS/Images/buddhas/32.webp",
+    "3-TRANSFORMATIONS/Images/buddhas/31.webp",
+    "3-TRANSFORMATIONS/Images/buddhas/30.webp",
+    "3-TRANSFORMATIONS/Images/buddhas/29.webp",
+    "3-TRANSFORMATIONS/Images/buddhas/28.webp",
+    "3-TRANSFORMATIONS/Images/buddhas/27.webp",
+    "3-TRANSFORMATIONS/Images/buddhas/26.webp",
+    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/tsongkhapa-color",
+    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/tsongkhapa",
+    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/nagarjuna",
+    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/index.html",
+    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/color",
+    "3-TRANSFORMATIONS/Images/sku-par-so-lnga",
+    "3-TRANSFORMATIONS/Images/buddhas",
+    "sku-par-so-lnga/nagarjuna",
+    "sku-par-so-lnga/tsongkhapa-color",
+    "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
     "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
@@ -226,29 +249,6 @@
     "3-TRANSFORMATIONS/Translations/en-plain/13-ཀུན་བཟང་སྨོན་ལམ།-bo-en.md",
     "3-TRANSFORMATIONS/Transliteration/zh-chanting/termbase.md",
     "3-TRANSFORMATIONS/Transliteration/en-chanting/termbase.md",
-    "3-TRANSFORMATIONS/Translations/zh-plain/requirements.md",
-    "3-TRANSFORMATIONS/Translations/zh-plain/termbase.md",
-    "3-TRANSFORMATIONS/Translations/en-plain/termbase.md",
-    "3-TRANSFORMATIONS/Transliteration/zh-chanting/20-ཐུབ་ཆོག་བྱིན་རླབས་གཏེར་མཛོད།-bo-phon-zh.md",
-    "0-INBOX/temp/own-translations/verify.py",
-    "0-INBOX/temp/own-translations/make.py",
-    "0-INBOX/temp/own-phonetics/compare.py",
-    "0-INBOX/temp/own-phonetics/sedwajdi9",
-    "0-INBOX/temp/own-phonetics/sedxjKGSH",
-    "0-INBOX/temp/own-translations/sedurew8k",
-    "0-INBOX/temp/own-translations/sedZy4pyj",
-    "0-INBOX/temp/own-translations/near.py",
-    "0-INBOX/temp/own-translations/sedbU76g1",
-    "0-INBOX/temp/own-translations/sed219Ns4",
-    "0-INBOX/Livestream assets/Facebook_Livestream_Day_1_3_January_2027.jpg",
-    "0-INBOX/Livestream assets/Dilgo_Khyentse_Rinpoche.jpg",
-    "0-INBOX/Livestream assets/Collection_cover_Rangjung_Pema_Nyingthig_square.jpg",
-    "0-INBOX/Livestream assets/Collection_cover_Rangjung_Pema_Nyingthig.jpg",
-    "0-INBOX/Livestream assets/Announcement_Tibetan.jpg",
-    "0-INBOX/Livestream assets/Announcement_English.jpg",
-    "0-INBOX/Livestream assets/Facebook_Livestream_Day_3_5_January_2027.jpg",
-    "0-INBOX/Livestream assets/HE Dilgo Khyentse Rinpoche Stupa.jpg",
-    "0-INBOX/Livestream assets/Livestream_Image_01.png",
-    "0-INBOX/Livestream assets/Shechen_Livestream_Starting_Soon.png"
+    "3-TRANSFORMATIONS/Translations/zh-plain/requirements.md"
   ]
 }

@@ -85,11 +85,14 @@ Mantras are written in common Latin letters, lower case, without diacritics, and
 - 04 `^1-2`, `^1-5`: རྒྱལ་པོའི་ཁབ is "the king's palace" at the conception and "Rajagriha" for the mad elephant; the Tibetan is the same.
 - 04 `^1-3`: བརྒྱད་བཞིས (eight, four) is read as eight times four, thirty-two nurses.
 - 04 `^1-3`: ས་འཚོ is read as the name Gopa.
-- 08 `^1-22`: The root has a doubtful reading (འཕང); translated as throwing the kila.
 - 08 `^1-2` to `^1-69`: Place and spirit names (Yangleshö, Mepung Shö, Jamtrin, Tsawa, Lhabui Nying, Gangkar Shamé, Tanglha Yarzhu ...) are spelled by sound; not checked against a commentary.
-- 12 `^1-22`: The root has རིགས་སམ ("by reasoning, or"). The older Chinese version reads "three knowledges" (རིག་གསུམ). Please check the root text.
-- 16 `^1-3`: རྒྱུད་གསུམ is read as three classes of tantra; it may mean three families of haughty spirits.
 - 17 `^1-1`, 09 `^1-9`, 11 `^0-1`: Sanskrit is given in its usual form where the Tibetan spelling differs from it.
-- 18 `^1-2`: དབུས་འགྱུར་འཆང is read as Magadha and མཆོད་སྡོང as the great stupa.
 - 18 `^1-10`: མངྒ་ལ is read as the author's name, Mangala.
 - 19 `^1-17`, `^1-4`; 20 `^1-42`: Names of people are spelled by sound.
+
+## Confirmed by the contributor, 2027-01-02
+
+- 08 `^1-22`: འཕང is correct; translated as throwing the kila.
+- 12 `^1-22`: the reading is རིག་གསུམ, "the three knowledges"; the root text was corrected.
+- 16 `^1-3`: རྒྱུད་གསུམ is the three classes of tantra.
+- 18 `^1-2`: དབུས་འགྱུར་འཆང is Magadha; མཆོད་སྡོང is the great stupa.

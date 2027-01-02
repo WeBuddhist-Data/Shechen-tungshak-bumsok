@@ -42,7 +42,7 @@ track: {tag}-plain
 root_text: "{ROOT}"
 context_packages: []
 approach: "Translated directly from the Tibetan root text, line for line. {'An existing version was used only to check the meaning afterwards (see references_consulted); no wording was copied.' if used else 'No existing translation was consulted.'} There are no rails or commentaries in this vault yet, so the meaning has not been checked against the tradition."
-references_consulted: {'["Gemini draft in Chinese: 3-TRANSFORMATIONS/Translations/Gemini/zh/"]' if used else '[]'}
+references_consulted: {'["Gemini draft in Chinese, copied from the 24th Kagyu Monlam vault (removed from this vault 2027-01-02)"]' if used else '[]'}
 ''',B,tr)
         used=nn in GEM and tag=='en'
         write(f'3-TRANSFORMATIONS/Transliteration/{tag}-chanting/{stem}-phon-{tag}.md',f'''title: {q(sound(h,tag=='zh'))}
@@ -53,6 +53,6 @@ script: {scr}
 phonetics_for: {who}
 transliteration_of: "{ROOT}"
 approach: "Spelled from the Tibetan root text with this vault's own rules (0-INBOX/temp/own-phonetics/). {'Published phonetics were used only to compare the sounds afterwards (see references_consulted); no spelling was copied.' if used else 'No published phonetics of this text were consulted.'}"
-references_consulted: {'["Kagyu Monlam phonetics: 3-TRANSFORMATIONS/Transliteration/en-phonetics/"]' if used else '[]'}
+references_consulted: {'["Kagyu Monlam phonetics for English readers, copied from the 24th Kagyu Monlam vault (removed from this vault 2027-01-02)"]' if used else '[]'}
 ''',B,lambda i,t:'\n'.join(sound(l,tag=='zh') for l in lines(t)))
 print('built',len(NN)*4)

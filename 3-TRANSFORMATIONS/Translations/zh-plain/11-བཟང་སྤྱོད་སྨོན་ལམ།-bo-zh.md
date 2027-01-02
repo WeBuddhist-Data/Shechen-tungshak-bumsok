@@ -11,7 +11,7 @@ track: zh-plain
 root_text: "1-SOURCES/Text/11-བཟང་སྤྱོད་སྨོན་ལམ།-bo.md"
 context_packages: []
 approach: "Translated directly from the Tibetan root text, line for line. An existing version was used only to check the meaning afterwards (see references_consulted); no wording was copied. There are no rails or commentaries in this vault yet, so the meaning has not been checked against the tradition."
-references_consulted: ["Gemini draft in Chinese: 3-TRANSFORMATIONS/Translations/Gemini/zh/"]
+references_consulted: ["Gemini draft in Chinese, copied from the 24th Kagyu Monlam vault (removed from this vault 2027-01-02)"]
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
