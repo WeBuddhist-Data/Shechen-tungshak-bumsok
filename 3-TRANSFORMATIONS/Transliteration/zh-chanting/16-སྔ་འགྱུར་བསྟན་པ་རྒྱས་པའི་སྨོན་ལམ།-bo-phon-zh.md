@@ -11,6 +11,7 @@ references_consulted: []
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
 ---
 
 # 阿 久 典 巴 傑 貝 門 朗 卻 嘉 傑 貝 協 隆 協 嘉 哇 ^0

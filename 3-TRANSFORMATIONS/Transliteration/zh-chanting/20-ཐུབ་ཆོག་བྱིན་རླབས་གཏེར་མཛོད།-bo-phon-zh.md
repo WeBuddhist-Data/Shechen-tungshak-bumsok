@@ -11,6 +11,7 @@ references_consulted: []
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
 ---
 
 # 圖 秋 津 拉 德 佐 徐 索 ^0

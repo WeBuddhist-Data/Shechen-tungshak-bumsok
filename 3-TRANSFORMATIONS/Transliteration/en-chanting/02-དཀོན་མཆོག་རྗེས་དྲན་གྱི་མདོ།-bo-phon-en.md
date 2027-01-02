@@ -11,6 +11,7 @@ references_consulted: ["Kagyu Monlam phonetics for English readers, copied from 
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
 ---
 
 # kön chok jé dren gyi do ^0

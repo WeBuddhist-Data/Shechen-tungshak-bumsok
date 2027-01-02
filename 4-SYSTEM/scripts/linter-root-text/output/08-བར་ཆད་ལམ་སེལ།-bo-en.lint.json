@@ -1,0 +1,41 @@
+{
+  "status": "ok",
+  "source": "3-TRANSFORMATIONS/Translations/en-plain/08-བར་ཆད་ལམ་སེལ།-bo-en.md",
+  "validated_at": "2027-01-02T19:55:28.066801+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md'",
+    "source: source = 'https://webuddhist.com/'",
+    "toc: 1 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "en": "The Prayer That Clears All Obstacles from the Path-SC"
+    },
+    "alt_titles": null,
+    "language": "en",
+    "commentary_of": null,
+    "translation_of": "hl2FrIeNQpqrjPiiqvlFk",
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "public",
+    "contributions": [
+      {
+        "type": "ai",
+        "role": "translator",
+        "id": "rails"
+      }
+    ],
+    "tag_ids": [
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 ---
-title: "White Parasol, Heart Sutra and Lion-Faced Dakini"
+title: "White Parasol, Heart Sutra and Lion-Faced Dakini-SC"
 title_original: "གདུགས་ཤེར་སེང་གསུམ།"
-translator:
+translator: rails
 language: English
 lang_tag: en
 script: Latn
@@ -15,6 +15,10 @@ references_consulted: ["Gemini draft in Chinese, copied from the 24th Kagyu Monl
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
+license: public
+category_id: LCorCb2K98p3TICt3UCDm
+tag_ids: [FZ5STsdU0eLvo7Nb2CpvH]
 ---
 
 # White Parasol, Heart Sutra and Lion-Faced Dakini ^0

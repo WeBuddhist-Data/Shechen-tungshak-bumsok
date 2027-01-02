@@ -1,7 +1,7 @@
 ---
-title: "舊譯教法興盛願文・法王歡喜教言"
+title: "舊譯教法興盛願文・法王歡喜教言-SC"
 title_original: "སྔ་འགྱུར་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ་ཆོས་རྒྱལ་དགྱེས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ།"
-translator:
+translator: rails
 language: Chinese
 lang_tag: zh
 script: Hant
@@ -15,6 +15,10 @@ references_consulted: []
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
+license: public
+category_id: LCorCb2K98p3TICt3UCDm
+tag_ids: [FZ5STsdU0eLvo7Nb2CpvH]
 ---
 
 # 舊譯教法興盛願文・法王歡喜教言 ^0

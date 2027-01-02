@@ -1,7 +1,7 @@
 ---
-title: "印度金剛座祈請文"
+title: "印度金剛座祈請文-SC"
 title_original: "རྒྱ་གར་རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས་བཞུགས།"
-translator:
+translator: rails
 language: Chinese
 lang_tag: zh
 script: Hant
@@ -15,6 +15,10 @@ references_consulted: []
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
+license: public
+category_id: LCorCb2K98p3TICt3UCDm
+tag_ids: [FZ5STsdU0eLvo7Nb2CpvH]
 ---
 
 # 印度金剛座祈請文 ^0

@@ -1,7 +1,7 @@
 ---
-title: "聖普賢行願文"
+title: "聖普賢行願文-SC"
 title_original: "འཕགས་པ་བཟང་པོ་སྤྱོད་པའི་སྨོན་ལམ།"
-translator:
+translator: rails
 language: Chinese
 lang_tag: zh
 script: Hant
@@ -15,6 +15,10 @@ references_consulted: ["Gemini draft in Chinese, copied from the 24th Kagyu Monl
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
+license: public
+category_id: LCorCb2K98p3TICt3UCDm
+tag_ids: [FZ5STsdU0eLvo7Nb2CpvH]
 ---
 
 # 聖普賢行願文 ^0

@@ -11,6 +11,7 @@ references_consulted: []
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
 ---
 
 # 察 希 貝 次 蘇 切 巴 ^0

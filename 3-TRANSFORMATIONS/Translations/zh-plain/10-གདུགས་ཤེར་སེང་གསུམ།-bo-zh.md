@@ -1,7 +1,7 @@
 ---
-title: "白傘蓋、心經、獅面空行母三法"
+title: "白傘蓋、心經、獅面空行母三法-SC"
 title_original: "གདུགས་ཤེར་སེང་གསུམ།"
-translator:
+translator: rails
 language: Chinese
 lang_tag: zh
 script: Hant
@@ -15,6 +15,10 @@ references_consulted: ["Gemini draft in Chinese, copied from the 24th Kagyu Monl
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
+license: public
+category_id: LCorCb2K98p3TICt3UCDm
+tag_ids: [FZ5STsdU0eLvo7Nb2CpvH]
 ---
 
 # 白傘蓋、心經、獅面空行母三法 ^0

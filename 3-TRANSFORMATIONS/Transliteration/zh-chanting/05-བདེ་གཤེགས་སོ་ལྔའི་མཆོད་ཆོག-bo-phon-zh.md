@@ -11,6 +11,7 @@ references_consulted: []
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
 ---
 
 # 德 謝 索 額 卻 秋 徐 ^0

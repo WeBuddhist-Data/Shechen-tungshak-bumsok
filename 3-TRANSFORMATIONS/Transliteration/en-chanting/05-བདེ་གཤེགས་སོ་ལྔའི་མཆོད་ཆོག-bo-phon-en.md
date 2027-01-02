@@ -11,6 +11,7 @@ references_consulted: []
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
 ---
 
 # dé shek so ngé chö chok zhuk ^0

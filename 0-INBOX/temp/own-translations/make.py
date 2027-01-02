@@ -19,6 +19,9 @@ def write(path,fm,B,get):
         o+=[f'![[{ROOT}#^{i}]]',f'{h[1]+" " if h else ""}{x} ^{i}']
     if os.path.exists(path) and '--again' not in sys.argv: sys.exit('exists: '+path)
     os.makedirs(os.path.dirname(path),exist_ok=True)
+    if os.path.exists(path):  # keep the header: it holds the upload fields and the library ids
+        H=open(path,encoding='utf-8').read().split('\n---\n',1)[0]
+        open(path,'w',encoding='utf-8',newline='\n').write(H+'\n---\n\n'+'\n\n'.join(o)+'\n'); return
     open(path,'w',encoding='utf-8',newline='\n').write('---\n'+fm+'generated_by: claude-opus-5-6\ngeneration_date: 2027-01-02\nstatus: draft\n---\n\n'+'\n\n'.join(o)+'\n')
 q=lambda s:'"'+s.replace('"','\\"')+'"'
 for nn in NN:

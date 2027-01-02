@@ -11,6 +11,7 @@ references_consulted: []
 generated_by: claude-opus-5-6
 generation_date: 2027-01-02
 status: draft
+source: https://webuddhist.com/
 ---
 
 # nga gyur ten pa gyé pé mön lam chö gyel gyé pé zhel lung zhé ja wa ^0

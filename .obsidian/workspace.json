@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
+                "file": "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།"
+              "title": "ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།"
             }
           }
         ]
@@ -204,14 +204,24 @@
   },
   "active": "95b2523d114cf596",
   "lastOpenFiles": [
-    "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
+    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo-phon-zh/08-བར་ཆད་ལམ་སེལ།-bo-phon-zh.transliteration.json",
+    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo-phon-zh/08-བར་ཆད་ལམ་སེལ།-bo-phon-zh.yigchungs.json",
+    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo-phon-zh/08-བར་ཆད་ལམ་སེལ།-bo-phon-zh.edition.json",
+    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo-phon-zh",
+    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo-phon-en/08-བར་ཆད་ལམ་སེལ།-bo-phon-en.edition.json",
+    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo-phon-en/08-བར་ཆད་ལམ་སེལ།-bo-phon-en.yigchungs.json",
+    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo-phon-en/08-བར་ཆད་ལམ་སེལ།-bo-phon-en.transliteration.json",
+    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo-phon-en",
+    "4-SYSTEM/scripts/linter-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo-phon-en.lint.json",
+    "4-SYSTEM/scripts/linter-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo-phon-zh.lint.json",
+    "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo/08-བར་ཆད་ལམ་སེལ།-bo.toc.json",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་འགྲེལ་པ། ཏཱ་ར་ནཱ་ཐ།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
-    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",
+    "1-SOURCES/Commentaries/བྱང་ཆུབ་ཀྱི་ལྟུང་བ་བཤགས་པའི་འགྲེལ་པ།.md",
+    "1-SOURCES/Commentaries/ལྟུང་བཤགས་འགྲེལ་པ་དགེ་སྡིག་རྣམ་འབྱེད།.md",
     "0-INBOX/Livestream assets/Tungshak_Livestream_Starting_Soon.png",
     "0-INBOX/Livestream assets/Tungshak_Space_Cover.png",
-    "0-INBOX/Livestream assets/ཚོགས་འབུམ་དུས་ཚོད་རེའུ་མིག.pdf",
     "0-INBOX/Livestream assets/Shechen_Monastery_Bodhgaya.jpg",
     "0-INBOX/Livestream assets/Shechen_YouTube_banner.jpg",
     "0-INBOX/Livestream assets/Shechen_YouTube_banner_Tibetan.jpg",
@@ -221,15 +231,6 @@
     "0-INBOX/Livestream assets/Shechen_Livestream_Break.png",
     "0-INBOX/Livestream assets/Rabjam_Rinpoche.avif",
     "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md",
-    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.toc.json",
-    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.yigchungs.json",
-    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.text.json",
-    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo.edition.json",
-    "4-SYSTEM/scripts/parser-root-text/output/19-ཞབས་བརྟན་བསྔོ་སྨོན་གྱི་རིམ་པ།-bo",
-    "4-SYSTEM/scripts/linter-root-text/output/20-ཐུབ་ཆོག་བྱིན་རླབས་གཏེར་མཛོད།-bo.lint.errors.json",
-    "4-SYSTEM/scripts/parser-root-text/output/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.toc.json",
-    "4-SYSTEM/scripts/parser-root-text/output/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.yigchungs.json",
-    "4-SYSTEM/scripts/parser-root-text/output/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo/17-བཀྲ་ཤིས་པའི་ཚིགས་སུ་བཅད་པ།-bo.edition.json",
     "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "0-INBOX/temp/06-tungshak.renumbered.md",
     "0-INBOX/temp/06-tungshak.segmented.md",
@@ -248,7 +249,6 @@
     "3-TRANSFORMATIONS/Translations/en-plain/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo-en.md",
     "3-TRANSFORMATIONS/Translations/en-plain/01-གསོལ་འདེབས།-bo-en.md",
     "1-SOURCES/Text/18-རྡོ་རྗེ་གདན་གྱི་གསོལ་འདེབས།-bo.md",
-    "3-TRANSFORMATIONS/Images/NOTE-for-backend-and-app.md",
-    "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md"
+    "3-TRANSFORMATIONS/Images/NOTE-for-backend-and-app.md"
   ]
 }

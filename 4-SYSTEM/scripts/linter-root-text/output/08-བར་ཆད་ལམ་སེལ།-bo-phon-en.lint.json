@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "source": "3-TRANSFORMATIONS/Transliteration/en-chanting/08-བར་ཆད་ལམ་སེལ།-bo-phon-en.md",
+  "validated_at": "2027-01-02T19:55:39.958229+00:00",
+  "file_type": "transliteration",
+  "notes": [
+    "script: Latn (Latin)",
+    "phonetics_for: english (for the frontend, sent as written)",
+    "transliteration_of: 08-བར་ཆད་ལམ་སེལ།-bo.md (root-text)",
+    "block ids: all 70 found in the root text",
+    "source: source = 'https://webuddhist.com/'"
+  ],
+  "warnings": [],
+  "transliteration": {
+    "script": "Latn",
+    "phonetics_for": "english",
+    "transliteration_of": "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
+    "root_text_id": "hl2FrIeNQpqrjPiiqvlFk",
+    "root_edition_id": "mwKQ5oGyImjpUAOH6RjJk"
+  }
+}
