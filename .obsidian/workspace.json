@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
+                "file": "1-SOURCES/Text/26-རྣམ་ཐར་གསོལ་འདེབས།-bo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "34-དམ་ཅན་སྤྱི་གཏོར།-bo"
+              "title": "26-རྣམ་ཐར་གསོལ་འདེབས།-bo"
             }
           },
           {
@@ -75,7 +75,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ངེས་འབྱུང་འཁོར་བའི",
+                "query": "གར་དབང་རྡོ་",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -222,8 +222,8 @@
   },
   "active": "8d189c2007d0d3b7",
   "lastOpenFiles": [
-    "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/34-དམ་ཅན་སྤྱི་གཏོར།-bo.md",
+    "1-SOURCES/Text/01-གསོལ་འདེབས།-bo.md",
     "1-SOURCES/Text/30-བསྐང་བ།-bo.md",
     "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
     "4-SYSTEM/scripts/parser-root-text/output/08-བར་ཆད་ལམ་སེལ།-bo/08-བར་ཆད་ལམ་སེལ།-bo.text.json",
