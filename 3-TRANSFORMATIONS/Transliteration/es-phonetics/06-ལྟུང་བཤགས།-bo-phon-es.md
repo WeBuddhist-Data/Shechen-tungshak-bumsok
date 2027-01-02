@@ -6,8 +6,8 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: spanish
 transliteration_of: "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md"
-segments_without_source: [0, 1-25, 1-26]
-segments_from_other_texts: "1-28 from text 35 ^1-9; 1-30 from text 35 ^1-13"
+segments_without_source: [0, 1-28, 1-29]
+segments_from_other_texts: "1-31 from text 35 ^1-9; 1-33 from text 35 ^1-13"
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/es-phonetics/13-the-branch-of-confession-bo-phon-es.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
 source_description: "Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."
@@ -124,91 +124,100 @@ jugtu tsalwa dang jugpa la jesu yi rangwa’am ^1-15
 lekyi dribpa gangui drib ne
 dag semchen ñalwar chiwa’am
 düdroi kyene su chiwa’am
-yidag kyi yuldu chiwa’am yul takhob tu kyewa’am
+yidag kyi yuldu chiwa’am yul takhob tu kyewa’am ^1-16
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-17]]
+
 lalor kyewa’am
 hlatse ringpo namsu kyewa’am
 wangpo ma tsangwar gyurwa’am
-tawa logpar dsinpar gyurwa’am ^1-16
+tawa logpar dsinpar gyurwa’am ^1-17
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-17]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18]]
 
 sangye jungwa la ñepar mi gyipar gyurwe
 lekyi dribpa gang lagpa dedag tamche sangye chomdende yeshe su gyurpa
 chendu gyurpa pangdu gyurpa tsemar gyurpa khyenpa
-sigpa dedag gui chen-ngar töl lo ^1-17
-
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18]]
-
-chag so
-mi chab bo mi be do
-lenche kyang chöching dompar gyi lag so ^1-18
+sigpa dedag gui chen-ngar töl lo ^1-18
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-19]]
 
-sangye chomdende dedag tamche dagla gongsu söl
-dagui kyewa didang kyewa togma dang thama ma chipa ne
-khorwa na khorwe kyene shendag tu jinpa tana düdroi kyene su
-kyepa la sekham chigtsam tsalwe guewe tsawa gang lagpa dang ^1-19
+chag so
+mi chab bo mi be do
+lenche kyang chöching dompar gyi lag so
+sangye chomdende dedag tamche dagla gongsu söl ^1-19
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20]]
 
-dagui tsultrim sungpe gueue tsawa gang lagpa dang
-dagui tsangpar chöpa la nepe guewe tsawa gang lagpa dang
-dagui semchen yongsu minpar gyipe guewe tsawa gang lagpa dang
-dagui jangchub chogtu sem kyepe guewe tsawa gang lagpa dang ^1-20
+dagui kyewa didang kyewa togma dang thama ma chipa ne
+khorwa na khorwe kyene shendag tu jinpa tana düdroi kyene su
+kyepa la sekham chigtsam tsalwe guewe tsawa gang lagpa dang ^1-20
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-21]]
 
-dagui lanamepe yeshe kyi guewe tsawa gang lagpa dedag tamche chigtu düshing dum te
-domne lana machipa dang
-gong-na machipa dang
-gongme yang gongma lame yang lamar yongsu ngowe
-lana mepa yang dagpar dsogpe jangchub tu yongsu ngowar gyi o ^1-21
+dagui tsultrim sungpe gueue tsawa gang lagpa dang
+dagui tsangpar chöpa la nepe guewe tsawa gang lagpa dang
+dagui semchen yongsu minpar gyipe guewe tsawa gang lagpa dang ^1-21
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22]]
 
-jitar depe sangye chomdende namkyi yongsu ngöpa dang
-jitar maongpe sangye chomdende namkyi yongsu ngowar gyurwa dang
-jitar datar jungwe sangye chomdende namkyi yongsu ngowar dsepa deshin du
-dagui kyang yongsu ngowar gyi o ^1-22
+dagui jangchub chogtu sem kyepe guewe tsawa gang lagpa dang
+dagui lanamepe yeshe kyi guewe tsawa gang lagpa dedag tamche chigtu düshing dum te
+domne lana machipa dang
+gong-na machipa dang ^1-22
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-23]]
 
-digpa tamche ni sosor shagso
-sönam tamche la jesu yi rang-ngo sangye tamche la külshing sölwa debso
-dagui lana mepa yeshe kyi chog dampa tobpar gyurchig ^1-23
+gongme yang gongma lame yang lamar yongsu ngowe
+lana mepa yang dagpar dsogpe jangchub tu yongsu ngowar gyi o ^1-23
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24]]
+
+jitar depe sangye chomdende namkyi yongsu ngöpa dang
+jitar maongpe sangye chomdende namkyi yongsu ngowar gyurwa dang ^1-24
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-25]]
+
+jitar datar jungwe sangye chomdende namkyi yongsu ngowar dsepa deshin du
+dagui kyang yongsu ngowar gyi o ^1-25
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-26]]
+
+digpa tamche ni sosor shagso
+sönam tamche la jesu yi rang-ngo sangye tamche la külshing sölwa debso
+dagui lana mepa yeshe kyi chog dampa tobpar gyurchig ^1-26
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
 
 michog gyalwa gangdag datar shugpa dang
 gangdag depa dag dang deshin gang majön
 yönten ngagpa taye gyatso drakün la
-talmo jar bar gyi te kyabsum ñewar chio ^1-24
+talmo jar bar gyi te kyabsum ñewar chio ^1-27
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-30]]
 
 lükyi leni nampa sum
 ngagui nampa shidag dang
 gang-yang yikyi namsum po
-migue chupo sosor shag ^1-27
+migue chupo sosor shag ^1-30
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-28]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-31]]
 
 döchag shedang timug wangui ni
 lüdang ngagdang deshin yikyi kyang
 digpa dagui gyipa chi chipa
-dedag tamche dagui sosor shag ^1-28
+dedag tamche dagui sosor shag ^1-31
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-29]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-32]]
 
 togma mene date bar
 migue chudang tsamme nga
 semni ñönmong wang gyurpe
-digpa tamche shagpar gyi ^1-29
+digpa tamche shagpar gyi ^1-32
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-30]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-33]]
 
 chag tsalwa dang chöching shagpa dang
 jesu yirang külshing sölwa yi
 guewa chungse dagui chi sagpa
-tamche dagui jangchub chir ngo o ^1-30
+tamche dagui jangchub chir ngo o ^1-33

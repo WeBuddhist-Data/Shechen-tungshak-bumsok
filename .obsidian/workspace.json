@@ -11,12 +11,17 @@
             "id": "95b2523d114cf596",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "0-INBOX/Livestream assets/Tungshak_Livestream_Ending.png"
+                "file": "1-SOURCES/Text/02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-image",
-              "title": "Tungshak_Livestream_Ending"
+              "icon": "lucide-file",
+              "title": "02-དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།-bo"
             }
           }
         ]
@@ -199,9 +204,12 @@
   },
   "active": "95b2523d114cf596",
   "lastOpenFiles": [
+    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
+    "0-INBOX/temp/cut0210.py",
+    "0-INBOX/temp/resplit06.py",
+    "0-INBOX/Livestream assets/Tungshak_Livestream_Ending.png",
     "0-INBOX/Livestream assets/Tungshak_Livestream_Chant.png",
     "0-INBOX/Livestream assets/Tungshak_Livestream_Break.png",
-    "0-INBOX/Livestream assets/Tungshak_Livestream_Ending.png",
     "0-INBOX/Livestream assets/Tungshak_Livestream_Starting_Soon.png",
     "0-INBOX/Livestream assets/Tungshak_Space_Cover.png",
     "0-INBOX/Livestream assets/ཚོགས་འབུམ་དུས་ཚོད་རེའུ་མིག.pdf",
@@ -210,7 +218,6 @@
     "0-INBOX/Livestream assets/Shechen_Monastery_Bodhgaya.jpg",
     "0-INBOX/Livestream assets/Shechen_Livestream_Starting_Soon.png",
     "0-INBOX/Livestream assets/Rabjam_Rinpoche.avif",
-    "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md",
     "0-INBOX/temp/apply06b.py",
     "0-INBOX/temp/apply06.py",
     "0-INBOX/temp/06-tungshak.idmap.tsv",
@@ -236,8 +243,6 @@
     "3-TRANSFORMATIONS/Images/image-verse-map.json",
     "3-TRANSFORMATIONS/Images/sku-par-so-lnga/tsongkhapa-color",
     "3-TRANSFORMATIONS/Images/sku-par-so-lnga/tsongkhapa",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/nagarjuna",
-    "3-TRANSFORMATIONS/Images/sku-par-so-lnga/index.html",
     "1-SOURCES/Text/08-བར་ཆད་ལམ་སེལ།-bo.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཟིན་བྲིས་ཉུང་ངུ་གོ་བདེ་སྡིག་ལྟུང་དག་བྱེད་ཡེ་ཤེས་བདུད་རྩིའི་ཁྲུས་ཆར། ཀརྨ་ཆགས་མེད།.md",
     "1-SOURCES/Commentaries/ལྟུང་བཤགས་ཀྱི་ཊཱིཀྐ་མདོར་བསྡུས།.md",

@@ -6,8 +6,8 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: french
 transliteration_of: "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md"
-segments_without_source: [0, 1-25, 1-26]
-segments_from_other_texts: "1-28 from text 35 ^1-9; 1-30 from text 35 ^1-13"
+segments_without_source: [0, 1-28, 1-29]
+segments_from_other_texts: "1-31 from text 35 ^1-9; 1-33 from text 35 ^1-13"
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/fr-phonetics/13-the-branch-of-confession-bo-phon-fr.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
 source_description: "Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."
@@ -124,91 +124,100 @@ jouk tou tsel wa tang jouk pa la jé sou yi rang wa’am ^1-15
 lé kyi drip pa kang gui drip né
 dak sèm chèn nyel war chi wa’am
 du dreu kyé né sou chi wa’am
-yi dak kyi yul tou chi wa’am yul ta kop tou kyé wa’am
+yi dak kyi yul tou chi wa’am yul ta kop tou kyé wa’am ^1-16
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-17]]
+
 la lor kyé wa’am
 lha tsé ring po nam sou kyé wa’am
 wang po ma tsang war gyour wa’am
-ta wa lok par dzin par gyour wa’am ^1-16
+ta wa lok par dzin par gyour wa’am ^1-17
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-17]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18]]
 
 sang gyé joung wa la nyé par mi gyi par gyour wai
 lé kyi drip pa kang lak pa té dak tam ché sang gyé chom dèn dé yé shé sou gyour pa
 chèn tou gyour pa pang tou gyour pa tsé mar gyour pa kyèn pa
-zik pa té dak gui chèn ngar teul lo ^1-17
-
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18]]
-
-chak so
-mi chap wo mi bé do
-lén ché kyang cheu ching dom par gyi lak so ^1-18
+zik pa té dak gui chèn ngar teul lo ^1-18
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-19]]
 
-sang gyé chom dèn dé té dak tam ché dak la gong sou seul
-dak gui kyé wa di tang kyé wa tok ma tang tha ma ma chi pa né
-kor wa na kor wai kyé né shèn tak tou jin pa ta na dun dreu kyé né sou
-kyé pa la zé kam chik tsam tsel wai gué wai tsa wa kang lak pa tang ^1-19
+chak so
+mi chap wo mi bé do
+lén ché kyang cheu ching dom par gyi lak so
+sang gyé chom dèn dé té dak tam ché dak la gong sou seul ^1-19
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20]]
 
-dak gui tsul trim soung pai guè wai tsa wa kang lak pa tang
-dak gui tsang par cheu pa la né pai gué wai tsa wa kang lak pa tang
-dak gui sèm chèn yong sou min par gyi pai gué wai tsa wa kang lak pa tang
-dak gui jang choup chok tou sèm kyé pai gué wai tsa wa kang lak pa tang ^1-20
+dak gui kyé wa di tang kyé wa tok ma tang tha ma ma chi pa né
+kor wa na kor wai kyé né shèn tak tou jin pa ta na dun dreu kyé né sou
+kyé pa la zé kam chik tsam tsel wai gué wai tsa wa kang lak pa tang ^1-20
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-21]]
 
-dak gui la na mé pai yé shé kyi gué wai tsa wa kang lak pa té dak tam ché chik tou du shing doum té
-dom né la na ma chi pa tang
-kong na ma chi pa tang
-kong mai yang kong ma la mai yang la mar yong sou ngo wè
-la na mé pa yang dak par dzok pai jang choup tou yong sou ngo war gyi o ^1-21
+dak gui tsul trim soung pai guè wai tsa wa kang lak pa tang
+dak gui tsang par cheu pa la né pai gué wai tsa wa kang lak pa tang
+dak gui sèm chèn yong sou min par gyi pai gué wai tsa wa kang lak pa tang ^1-21
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22]]
 
-ji tar ma ong pai sang gyé chom dèn dé nam kyi yong sou ngo war gyour wa tang
-ji tar ma ong pai sang gyé chom dèn dé nam kyi yong sou ngo war gyour wa tang
-ji tar ta tar joung wai sang gyé chom dèn dé nam kyi yong sou ngo war dzé pa té shin tou
-dak gui kyang yong sou ngo war gyi-o ^1-22
+dak gui jang choup chok tou sèm kyé pai gué wai tsa wa kang lak pa tang
+dak gui la na mé pai yé shé kyi gué wai tsa wa kang lak pa té dak tam ché chik tou du shing doum té
+dom né la na ma chi pa tang
+kong na ma chi pa tang ^1-22
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-23]]
 
-dik pa tam ché ni so sor shak so
-seu nam tam ché la jé sou yi rang ngo sang gyé tam ché la kul shing seul wa dep so
-dak gui la na mé pa yé shé kyi chok dam pa top par gyour chik ^1-23
+kong mai yang kong ma la mai yang la mar yong sou ngo wè
+la na mé pa yang dak par dzok pai jang choup tou yong sou ngo war gyi o ^1-23
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24]]
+
+ji tar ma ong pai sang gyé chom dèn dé nam kyi yong sou ngo war gyour wa tang
+ji tar ma ong pai sang gyé chom dèn dé nam kyi yong sou ngo war gyour wa tang ^1-24
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-25]]
+
+ji tar ta tar joung wai sang gyé chom dèn dé nam kyi yong sou ngo war dzé pa té shin tou
+dak gui kyang yong sou ngo war gyi-o ^1-25
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-26]]
+
+dik pa tam ché ni so sor shak so
+seu nam tam ché la jé sou yi rang ngo sang gyé tam ché la kul shing seul wa dep so
+dak gui la na mé pa yé shé kyi chok dam pa top par gyour chik ^1-26
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
 
 mi chok gyel wa kang dak ta tar shouk pa tang
 kang dak dé pa dak tang té shin kang ma jeun
 yeun tèn ngak pa ta yé gyam tso dra kun la
-tel mo jar war gyi té kyap sou nyé war chio ^1-24
+tel mo jar war gyi té kyap sou nyé war chio ^1-27
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-30]]
 
 lu kyi lé ni nam pa soum
 ngak gui nam pa shi tak tang
 kang yang yi kyi nam soum po
-mi gué chou po so sor shak ^1-27
+mi gué chou po so sor shak ^1-30
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-28]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-31]]
 
 deu chak shé dang ti mouk wang gui ni
 lu tang ngak tang té shin yi kyi kyang
 dik pa dak gui gyi pa chi chi pa
-té tak tam ché dak gui so sor shak ^1-28
+té tak tam ché dak gui so sor shak ^1-31
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-29]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-32]]
 
 tok ma mé né ta tai bar
 mi gué chou tang tsam mé nga
 sèm ni nyeun mong wang gyour pai
-dik pa tam ché shak par gyi ^1-29
+dik pa tam ché shak par gyi ^1-32
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-30]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-33]]
 
 chak tsel wa tang cheu ching shak pa tang
 jé sou yi rang kul shing seul wa yi
 gué wa choung zé dak gui chi sak pa
-tam ché dak gui jang choup chir ngo o ^1-30
+tam ché dak gui jang choup chir ngo o ^1-33

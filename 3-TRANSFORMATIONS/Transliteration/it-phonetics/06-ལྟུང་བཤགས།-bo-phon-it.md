@@ -6,8 +6,8 @@ transformation_type: transliteration
 script: Latn
 phonetics_for: italian
 transliteration_of: "1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md"
-segments_without_source: [0, 1-25, 1-26]
-segments_from_other_texts: "1-28 from text 35 ^1-9; 1-30 from text 35 ^1-13"
+segments_without_source: [0, 1-28, 1-29]
+segments_from_other_texts: "1-31 from text 35 ^1-9; 1-33 from text 35 ^1-13"
 copied_from: "WeBuddhist-Data/24th-Kagyu-monlam-rails: 3-TRANSFORMATIONS/Transliteration/it-phonetics/13-the-branch-of-confession-bo-phon-it.md"
 copied_from_commit: 83ab034482e53da96ff9ff7a6665eaf83d80b3e3
 source_description: "Copied from the 24th Kagyu Monlam vault and regrouped by this vault's segment IDs; the words are unchanged. They follow the Kagyu Monlam wording of the Tibetan, which differs in places from the root file."
@@ -124,91 +124,100 @@ GIUg TU / TSAL UA / DANg GIUg / PA LA / GE SU / YI RANg UAAM ^1-15
 LE KI / DRIB PA / GANg GHI / DRIB NE
 DAg SEM / CEN GNAL / UAR CI UAAM
 DÜ DRO / KIE NE / SU CI UAAM
-YI DAg / KI YÜL / DU CI / UAAM YÜL / TA KHOB / TU KIE / UAAM
+YI DAg / KI YÜL / DU CI / UAAM YÜL / TA KHOB / TU KIE / UAAM ^1-16
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-17]]
+
 LA / LOR KIE UAAM
 LHA TSE / RINg PO / NAM SU / KIE UAAM
 UANg PO / MA MA / UAR GHIUR GHIUR
-TA UA / UA PAR / ZIN PAR / GHIUR GHIUR ^1-16
+TA UA / UA PAR / ZIN PAR / GHIUR GHIUR ^1-17
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-17]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18]]
 
 SANg GHIE / GIUNg UA / LA GNE / PAR MI / GHI PAR / GHIUR UE
 LE KI / DRIB PA / GANg LAg / PA DE / DAg TAM / CE SANg / GHIE CIOM / DEN DE / YE SCE / SU GHIUR PA
 CEN DU / GHIUR PA / PANg DU / GHIUR PA / TSE MAR / GHIUR PA / KIEN PA
-SIg PA / DE DAg / GHI CEN / NgAR TOL / LO ^1-17
-
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18]]
-
-CIAg SO
-MI CIAB / UO MI / BE DO
-LEN CE / KIANg CIÖ / CINg DOM / PAR GHI / LAg SO ^1-18
+SIg PA / DE DAg / GHI CEN / NgAR TOL / LO ^1-18
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-19]]
 
-SANg GHIE / CIOM DEN / DE DE / DAg TAM / CE DAg / LA GONg / SU SÖL
-DAg GHI KIE UA DI DANg KIE UA TOg MA DANg TA / MA MA / CI PA NE
-KHOR UA / NA KHOR / UE KIE / NE SCEN / DAg TU / GIN PA / TA NA / DÜ DRO / KIE NE SU
-KIE PA / LA SE / KHAM CIg / TSAM TSAL / UE GHE / UE TSA / UA GANg / LAg PA DANg ^1-19
+CIAg SO
+MI CIAB / UO MI / BE DO
+LEN CE / KIANg CIÖ / CINg DOM / PAR GHI / LAg SO
+SANg GHIE / CIOM DEN / DE DE / DAg TAM / CE DAg / LA GONg / SU SÖL ^1-19
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20]]
 
-DAg GHI / TSUL TRIM / SUNg PE / GHE UE / TSA UA / GANg / LAg PA DANg
-DAg GHI / TSANg PAR / CIÖ PA / LA / NE PE / GHE UE / TSA UA / GANg / LAg PA DANg
-DAg GHI / SEM CEN / YONg SU / MIN PAR / GHI PE / GHE UE / TSA UA / GANg / LAg PA DANg
-DAg GHI / GIANg CIUB / CIOg TU / SEM KIE / PE GHE / UE TSA / UA GANg / LAg PA DANg ^1-20
+DAg GHI KIE UA DI DANg KIE UA TOg MA DANg TA / MA MA / CI PA NE
+KHOR UA / NA KHOR / UE KIE / NE SCEN / DAg TU / GIN PA / TA NA / DÜ DRO / KIE NE SU
+KIE PA / LA SE / KHAM CIg / TSAM TSAL / UE GHE / UE TSA / UA GANg / LAg PA DANg ^1-20
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-21]]
 
-DAg GHI / LA NA / ME PE / YE SCE / KI GHE / UE TSA / UA GANg / LAg PA / DE DAg / TAM CE / CIg TU / DÜ SCINg / DUM TE
-DOM NE / LA NA / MA CI / PA DANg
-GONg NA / MA CI / PA DANg
-GONg ME / YANg GONg / MA LA / ME YANg / LA MAR / YONg SU / NgO UE
-LA NA / ME PA / YANg / DAg PAR / ZOg PE / GIANg CIUB TU / YONg SU / NgO UAR / GHI O ^1-21
+DAg GHI / TSUL TRIM / SUNg PE / GHE UE / TSA UA / GANg / LAg PA DANg
+DAg GHI / TSANg PAR / CIÖ PA / LA / NE PE / GHE UE / TSA UA / GANg / LAg PA DANg
+DAg GHI / SEM CEN / YONg SU / MIN PAR / GHI PE / GHE UE / TSA UA / GANg / LAg PA DANg ^1-21
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22]]
 
-GI TAR / DE PE / SANg GHIE / CIOM DEN DE / NAM KI / YONg SU / NgÖ PA DANg
-GI TAR / MA ONg PE / SANg GHIE / CIOM DEN DE / NAM KI / YONg SU / NgO UAR / GHIUR UA DANg
-GI TAR / DA TAR / GIUNg UE / SANg GHIE / CIOM DEN / DE NAM / KI YONg / SU NgO / UAR ZE / PA DE / SCIN DU
-DAg GHI / KIANg YONg / SU NgO / UAR O ^1-22
+DAg GHI / GIANg CIUB / CIOg TU / SEM KIE / PE GHE / UE TSA / UA GANg / LAg PA DANg
+DAg GHI / LA NA / ME PE / YE SCE / KI GHE / UE TSA / UA GANg / LAg PA / DE DAg / TAM CE / CIg TU / DÜ SCINg / DUM TE
+DOM NE / LA NA / MA CI / PA DANg
+GONg NA / MA CI / PA DANg ^1-22
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-23]]
 
-DIg PA / TAM CE / NI SO / SOR SCIAg SO
-SÖ NAM / TAM CE / LA GE / SU YI / RANg NgO / SANg GHIE / TAM CE / LA KÜL / SCINg SÖL / UA DEB SO
-DAg GHI / LA NA / ME PA / YE SCE / KI CIOg / DAM PA / TOB PAR / GHIUR CIg ^1-23
+GONg ME / YANg GONg / MA LA / ME YANg / LA MAR / YONg SU / NgO UE
+LA NA / ME PA / YANg / DAg PAR / ZOg PE / GIANg CIUB TU / YONg SU / NgO UAR / GHI O ^1-23
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24]]
+
+GI TAR / DE PE / SANg GHIE / CIOM DEN DE / NAM KI / YONg SU / NgÖ PA DANg
+GI TAR / MA ONg PE / SANg GHIE / CIOM DEN DE / NAM KI / YONg SU / NgO UAR / GHIUR UA DANg ^1-24
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-25]]
+
+GI TAR / DA TAR / GIUNg UE / SANg GHIE / CIOM DEN / DE NAM / KI YONg / SU NgO / UAR ZE / PA DE / SCIN DU
+DAg GHI / KIANg YONg / SU NgO / UAR O ^1-25
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-26]]
+
+DIg PA / TAM CE / NI SO / SOR SCIAg SO
+SÖ NAM / TAM CE / LA GE / SU YI / RANg NgO / SANg GHIE / TAM CE / LA KÜL / SCINg SÖL / UA DEB SO
+DAg GHI / LA NA / ME PA / YE SCE / KI CIOg / DAM PA / TOB PAR / GHIUR CIg ^1-26
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
 
 MI CIOg / GHIAL UA / GANg DAg / TA TAR / SCIUg PA DANg
 GANg DAg / DE PA / DAg DANg / DE SCIN / GANg MA GIÖN
 YÖN TEN / NgAg PA / TA YE / GHIA TSO / DRA KÜN LA
-TAL MO / GIAR UAR / GHI TE / KIAB SU / GNE UAR / CI O ^1-24
+TAL MO / GIAR UAR / GHI TE / KIAB SU / GNE UAR / CI O ^1-27
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-30]]
 
 LÜ KI / LE NI / NAM PA SUM
 NgAg GHI / NAM PA / SCI DAg DANg
 GANg YANg / YI KI / NAM SUM PO
-MI GHE / CIU PO / SO SOR SCIAg ^1-27
+MI GHE / CIU PO / SO SOR SCIAg ^1-30
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-28]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-31]]
 
 DÖ CIAg / SCE DANg / TI MUg / UANg GHI NI
 LÜ DANg / NgAg DANg / DE SCIN / YI KI KIANg
 DIg PA / DAg GHI / GHI PA / CI CI PA
-DE DAg / TAM CE / DAg GHI / SO SOR SCIAg ^1-28
+DE DAg / TAM CE / DAg GHI / SO SOR SCIAg ^1-31
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-29]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-32]]
 
 TOg MA / ME NE / DA TE BAR
 MI GHE / CIU DANg / TSAM ME NgA
 SEM NI / GNÖN MONg / UANg GHIUR PE
-DIg PA / TAM CE / SCIAg PAR GHI ^1-29
+DIg PA / TAM CE / SCIAg PAR GHI ^1-32
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-30]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-33]]
 
 CIAg TSAL / UA DANg / CIÖ CINg / SCIAg PA DANg
 GE SU / YI RANg / KÜL SCINg / SÖL UA YI
 GHE UA / CIUNg SE / DAg GHI / CI SAg PA
-TAM CE / DAg GHI / GIANg CIUB / CIR NgO ^1-30
+TAM CE / DAg GHI / GIANg CIUB / CIR NgO ^1-33

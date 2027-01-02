@@ -45,71 +45,83 @@ yang dé tsé jang chup sem pa sem pa chen po pak pa chen ré zik wang chuk shé
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-7]]
 
-dé né sang gyé kyi tü tsé dang den pa sha ri bü jang chup sem pa sem pa chen po pak pa chen ré zik wang chuk la di ké ché mé so rik kyi bu gang la la shé rap kyi pa röl tu chin pa zap mö chö pa ché par dö pa dé ji tar lap par ja ^1-7
+dé né sang gyé kyi tü tsé dang den pa sha ri bü jang chup sem pa sem pa chen po pak pa chen ré zik wang chuk la di ké ché mé so ^1-7
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-8]]
 
-dé ké ché mé pa dang jang chup sem pa sem pa chen po pak pa chen ré zik wang chuk gi tsé dang den pa sha ra da ti bu la di ké ché mé so ^1-8
+rik kyi bu gang la la shé rap kyi pa röl tu chin pa zap mö chö pa ché par dö pa dé ji tar lap par ja ^1-8
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-9]]
 
-sha ri bu rik kyi buam rik kyi bu mo gang la la shé rap kyi pa röl tu chin pa zap mö chö pa ché par dö pa dé di tar nam par ta war ja té pung po nga po dé dak kyang rang zhin gyi tong par nam par yang dak par jé su ta o ^1-9
+dé ké ché mé pa dang jang chup sem pa sem pa chen po pak pa chen ré zik wang chuk gi tsé dang den pa sha ra da ti bu la di ké ché mé so ^1-9
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-10]]
 
-zuk tong pa o tong pa nyi zuk so zuk lé tong pa nyi zhen ma yin tong pa nyi lé kyang zuk zhen ma yin no dé zhin du tsor wa dang du shé dang du jé dang nam par shé pa nam tong pa o ^1-10
+sha ri bu rik kyi buam rik kyi bu mo gang la la shé rap kyi pa röl tu chin pa zap mö chö pa ché par dö pa dé di tar nam par ta war ja té pung po nga po dé dak kyang rang zhin gyi tong par nam par yang dak par jé su ta o ^1-10
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-11]]
 
-sha ri bu dé tar chö tam ché tong pa nyi dé tsen nyi mé pa ma kyé pa ma gak pa dri ma mé pa dri ma dang drel wa dri wa mé pa gang wa mé pa o ^1-11
+zuk tong pa o tong pa nyi zuk so zuk lé tong pa nyi zhen ma yin tong pa nyi lé kyang zuk zhen ma yin no dé zhin du tsor wa dang du shé dang du jé dang nam par shé pa nam tong pa o ^1-11
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-12]]
 
-sha ri bu dé ta wé na tong pa nyi la zuk mé tsor wa mé du shé mé du jé nam mé nam par shé pa mé mik mé na wa mé na mé ché mé lü mé yi mé zuk mé dra mé dri mé ro mé rek ja mé chö mé do ^1-12
+sha ri bu dé tar chö tam ché tong pa nyi dé tsen nyi mé pa ma kyé pa ma gak pa dri ma mé pa dri ma dang drel wa dri wa mé pa gang wa mé pa o ^1-12
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-13]]
 
-mik gi kam mé pa né yi kyi kam mé yi kyi nam par shé pé kam kyi war du mé do ma rik pa mé ma rik pa zé pa mé pa né ga shi mé ga shi zé pé war duang mé do ^1-13
+sha ri bu dé ta wé na tong pa nyi la zuk mé tsor wa mé du shé mé du jé nam mé nam par shé pa mé mik mé na wa mé na mé ché mé lü mé yi mé zuk mé dra mé dri mé ro mé rek ja mé chö mé do ^1-13
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-14]]
 
-dé zhin du duk ngel wa dang kün jung wa dang gok pa dang lam mé yé shé mé top pa mé ma top pang mé do ^1-14
+mik gi kam mé pa né yi kyi kam mé yi kyi nam par shé pé kam kyi war du mé do ma rik pa mé ma rik pa zé pa mé pa né ga shi mé ga shi zé pé war duang mé do ^1-14
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-15]]
 
-sha ri bu dé ta wé na jang chup sem pa nam top pa mé pé chir shé rap kyi pa röl tu chin pa la ten ching né té sem la drip pa mé pé trak pa mé dé chin chi lok lé shin tu dé né nya ngen lé dé pé tar chin to ^1-15
+dé zhin du duk ngel wa dang kün jung wa dang gok pa dang lam mé yé shé mé top pa mé ma top pang mé do ^1-15
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-16]]
 
-dü sum du nam par zhuk pé sang gyé tam ché kyang shé rap kyi pa röl tu chin pa la ten né la na mé pa yang dak par dzok pé jang chup tu ngön par dzok par sang gyé so ^1-16
+sha ri bu dé ta wé na jang chup sem pa nam top pa mé pé chir shé rap kyi pa röl tu chin pa la ten ching né té sem la drip pa mé pé trak pa mé dé chin chi lok lé shin tu dé né nya ngen lé dé pé tar chin to ^1-16
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-17]]
 
-dé ta wé na shé rap kyi pa röl tu chin pé ngak rik pa chen pö ngak la na mé pé ngak mi nyam pa dang nyam par jé pé ngak duk ngel tam ché rap tu zhi war jé pé ngak mi dzün pé na den par shé par ja té shé rap kyi pa röl tu chin pé ngak mé pa ^1-17
+dü sum du nam par zhuk pé sang gyé tam ché kyang shé rap kyi pa röl tu chin pa la ten né la na mé pa yang dak par dzok pé jang chup tu ngön par dzok par sang gyé so ^1-17
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-18]]
 
-ta ya ta ga té ga té pa ra ga té pa ra sam ga té bo dhi so ha ^1-18
+dé ta wé na shé rap kyi pa röl tu chin pé ngak rik pa chen pö ngak la na mé pé ngak mi nyam pa dang nyam par jé pé ngak duk ngel tam ché rap tu zhi war jé pé ngak ^1-18
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-19]]
 
-sha ri bu jang chup sem pa sem pa chen pö dé tar shé rap kyi pa röl tu chin pa zap mo la lap par ja o ^1-19
+mi dzün pé na den par shé par ja té shé rap kyi pa röl tu chin pé ngak mé pa ^1-19
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-20]]
 
-dé né chom den dé ting ngé dzin dé lé zheng té jang chup sem pa sem pa chen po pak pa chen ré zik wang chuk la lek so zhé ja wa jin né ^1-20
+ta ya ta ga té ga té pa ra ga té pa ra sam ga té bo dhi so ha ^1-20
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-21]]
 
-lek so lek so rik kyi bu dé dé zhin no rik kyi bu dé dé zhin té ji tar kyö kyi ten pa zhin du shé rap kyi pa röl tu chin pa zap mo la ché par ja té dé zhin shek pa nam kyang jé su yi rang ngo ^1-21
+sha ri bu jang chup sem pa sem pa chen pö dé tar shé rap kyi pa röl tu chin pa zap mo la lap par ja o ^1-21
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-22]]
 
-chom den dé kyi dé ké ché ka tsel né tsé dang den pa sha ra da ti bu dang jang chup sem pa chen ré zik wang chuk dang tam ché dang den pé kor dé dak dang lha dang mi dang lha ma yin dang dri zar ché pé jik ten yi rang té chom den dé kyi sung pa la ngön par tö do ^1-22
+dé né chom den dé ting ngé dzin dé lé zheng té jang chup sem pa sem pa chen po pak pa chen ré zik wang chuk la lek so zhé ja wa jin né ^1-22
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-23]]
 
-<small>pak pa shé rap kyi pa röl tu chin pé nying po dzok so</small> ^1-23
+lek so lek so rik kyi bu dé dé zhin no rik kyi bu dé dé zhin té ji tar kyö kyi ten pa zhin du shé rap kyi pa röl tu chin pa zap mo la ché par ja té dé zhin shek pa nam kyang jé su yi rang ngo ^1-23
+
+![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-24]]
+
+chom den dé kyi dé ké ché ka tsel né tsé dang den pa sha ra da ti bu dang jang chup sem pa chen ré zik wang chuk dang tam ché dang den pé kor dé dak dang ^1-24
+
+![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-25]]
+
+lha dang mi dang lha ma yin dang dri zar ché pé jik ten yi rang té chom den dé kyi sung pa la ngön par tö do ^1-25
+
+![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-26]]
+
+<small>pak pa shé rap kyi pa röl tu chin pé nying po dzok so</small> ^1-26
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-0]]
 
@@ -125,45 +137,41 @@ chom den dé kyi dé ké ché ka tsel né tsé dang den pa sha ra da ti bu dang 
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-3]]
 
-na mo la ma la chak tsel lo sang gyé la chak tsel lo chö la chak tsel lo gé dün la chak tsel lo yum chen mo shé rap kyi pa röl tu chin pa la chak tsel lo ^2-3
+na mo la ma la chak tsel lo sang gyé la chak tsel lo chö la chak tsel lo gé dün la chak tsel lo yum chen mo shé rap kyi pa röl tu chin pa la chak tsel lo dak gi den pé tsik nam drup par gyur chik ^2-3
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-4]]
 
-dak gi den pé tsik nam drup par gyur chik ^2-4
+ji tar ngön lhé wang po gya jin gyi shé rap kyi pa röl tu chin pé dön zap mo yi la sam shing tsik ka tön du jé pa la ten né ^2-4
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-5]]
 
-ji tar ngön lhé wang po gya jin gyi shé rap kyi pa röl tu chin pé dön zap mo yi la sam shing tsik ka tön du jé pa la ten né ^2-5
+dü dik chen la sok pa mi tün pé chok tam ché chir dok pa dé zhin du dak gi kyang yum chen mo shé rap kyi pa röl tu chin pé dön zap mo yi la sam shing tsik ka tön du jé pa la ten né ^2-5
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-6]]
 
-dü dik chen la sok pa mi tün pé chok tam ché chir dok pa dé zhin du dak gi kyang yum chen mo shé rap kyi pa röl tu chin pé dön zap mo yi la sam shing tsik ka tön du jé pa la ten né ^2-6
+dü dik chen la sok pa mi tün pé chok tam ché chir dok par gyur chik mé par gyur chik zhi war gyur chik rap tu zhi war gyur chik ^2-6
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-7]]
 
-dü dik chen la sok pa mi tün pé chok tam ché chir dok par gyur chik mé par gyur chik zhi war gyur chik rap tu zhi war gyur chik ^2-7
+<small>ché pé juk tu</small> ^2-7
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-8]]
-
-<small>ché pé juk tu</small> ^2-8
-
-![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-9]]
 
 gang gi ten ching drel war jung
 gak pa mé pa kyé mé pa
 ché pa mé pa tak mé pa
-ong wa mé pa dro mé pa ^2-9
+ong wa mé pa dro mé pa ^2-8
 
-![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-10]]
+![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-9]]
 
 ta dé dön min dön chik min
 trö pa nyer zhi zhi tön pa
 dzok pé sang gyé ma nam kyi
-dam pa dé la chak tsel lo ^2-10
+dam pa dé la chak tsel lo ^2-9
 
-![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-11]]
+![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-10]]
 
-<small>zhé sok dang ngo mön shi jö ja o</small> ^2-11
+<small>zhé sok dang ngo mön shi jö ja o</small> ^2-10
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^3-0]]
 

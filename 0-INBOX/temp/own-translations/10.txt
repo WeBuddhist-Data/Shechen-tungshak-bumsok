@@ -31,70 +31,82 @@ At that same time the bodhisattva, the great being, noble Avalokiteshvara, was l
 |
 復於爾時，菩薩摩訶薩聖觀自在，審觀甚深般若波羅蜜多之行，觀見彼等五蘊亦皆自性空。
 @1-7
-Then, by the power of the Buddha, the venerable Shariputra said these words to the bodhisattva, the great being, noble Avalokiteshvara: “How should any child of the family train who wishes to practice the profound perfection of wisdom?”
+Then, by the power of the Buddha, the venerable Shariputra said these words to the bodhisattva, the great being, noble Avalokiteshvara:
 |
-於是，承佛威力，具壽舍利子向菩薩摩訶薩聖觀自在如是言：「若有善男子欲行甚深般若波羅蜜多之行者，當如何修學？」
+於是，承佛威力，具壽舍利子向菩薩摩訶薩聖觀自在如是言：
 @1-8
+“How should any child of the family train who wishes to practice the profound perfection of wisdom?”
+|
+「若有善男子欲行甚深般若波羅蜜多之行者，當如何修學？」
+@1-9
 When he had said this, the bodhisattva, the great being, noble Avalokiteshvara, said these words to the venerable Sharadvatiputra:
 |
 如是言已，菩薩摩訶薩聖觀自在向具壽舍利子如是言：
-@1-9
+@1-10
 “Shariputra, any son or daughter of the family who wishes to practice the profound perfection of wisdom should look closely in this way: they should see, truly and correctly, that even the five aggregates are empty by nature.
 |
 「舍利子！若善男子或善女人，欲行甚深般若波羅蜜多之行者，應如是審觀：真實隨觀彼等五蘊亦皆自性空。
-@1-10
+@1-11
 “Form is empty. Emptiness is form. Emptiness is not other than form, and form is not other than emptiness. In the same way, feeling, perception, formation and consciousness are empty.
 |
 「色即是空。空性即是色。空性不異於色，色亦不異於空性。如是，受、想、行、識皆空。
-@1-11
+@1-12
 “Therefore, Shariputra, all phenomena are emptiness. They have no characteristics. They are not born and do not cease. They have no stains and are not free from stains. They do not decrease and do not increase.
 |
 「舍利子！如是一切法皆是空性，無相，不生，不滅，無垢，亦無離垢，無減，無增。
-@1-12
+@1-13
 “Therefore, Shariputra, in emptiness there is no form, no feeling, no perception, no formation, no consciousness; no eye, no ear, no nose, no tongue, no body, no mind; no form, no sound, no smell, no taste, no touch, no phenomena.
 |
 「舍利子！是故空性之中無色，無受，無想，無行，無識；無眼，無耳，無鼻，無舌，無身，無意；無色，無聲，無香，無味，無觸，無法。
-@1-13
+@1-14
 “There is no element of the eye, and so on up to no element of the mind and no element of mind consciousness. There is no ignorance and no end of ignorance, and so on up to no old age and death and no end of old age and death.
 |
 「無眼界，乃至無意界，亦無意識界。無無明，亦無無明盡，乃至無老死，亦無老死盡。
-@1-14
+@1-15
 “In the same way there is no suffering, no origin, no cessation and no path; no wisdom, no attainment and no non-attainment.
 |
 「如是，無苦、集、滅、道；無智，無得，亦無無得。
-@1-15
+@1-16
 “Therefore, Shariputra, because bodhisattvas have nothing to attain, they rely on the perfection of wisdom and abide in it. Since there is no obscuration in their minds, they have no fear. They pass completely beyond error and reach the final nirvana.
 |
 「舍利子！是故菩薩眾以無所得故，依止安住般若波羅蜜多，心無障礙，故無恐懼，遠超顛倒，到達究竟涅槃。
-@1-16
+@1-17
 “All the buddhas who dwell in the three times, too, rely on the perfection of wisdom and awaken fully to unsurpassed, true and complete enlightenment.
 |
 「安住三世之一切諸佛，亦依般若波羅蜜多，於無上正等菩提現前圓滿成佛。
-@1-17
-“Therefore the mantra of the perfection of wisdom, the mantra of great awareness, the unsurpassed mantra, the mantra equal to the unequalled, the mantra that completely calms all suffering, should be known as true, since it is not false. The mantra of the perfection of wisdom is spoken:
-|
-「是故，般若波羅蜜多咒，是大明咒，是無上咒，是無等等咒，是能極息一切苦之咒，以不虛故，當知真實。即說般若波羅蜜多咒：
 @1-18
+“Therefore the mantra of the perfection of wisdom, the mantra of great awareness, the unsurpassed mantra, the mantra equal to the unequalled, the mantra that completely calms all suffering,
+|
+「是故，般若波羅蜜多咒，是大明咒，是無上咒，是無等等咒，是能極息一切苦之咒，
+@1-19
+should be known as true, since it is not false. The mantra of the perfection of wisdom is spoken:
+|
+以不虛故，當知真實。即說般若波羅蜜多咒：
+@1-20
 “tadyatha gate gate paragate parasamgate bodhi svaha
 |
 「tadyatha gate gate paragate parasamgate bodhi svaha
-@1-19
+@1-21
 “Shariputra, this is how a bodhisattva, a great being, should train in the profound perfection of wisdom.”
 |
 「舍利子！菩薩摩訶薩應當如是修學甚深般若波羅蜜多。」
-@1-20
+@1-22
 Then the Blessed One arose from that samadhi and gave his approval to the bodhisattva, the great being, noble Avalokiteshvara:
 |
 於是，世尊從彼三摩地起，讚許菩薩摩訶薩聖觀自在：
-@1-21
+@1-23
 “Good! Good! Child of the family, so it is. Child of the family, so it is. The profound perfection of wisdom should be practiced just as you have shown, and the tathagatas too will rejoice.”
 |
 「善哉！善哉！善男子！如是如是。善男子！如是如是。應如汝所開示而行甚深般若波羅蜜多，諸如來亦皆隨喜。」
-@1-22
-When the Blessed One had spoken these words, the venerable Sharadvatiputra, the bodhisattva Avalokiteshvara, all those gathered around, and the world with its gods, humans, asuras and gandharvas rejoiced and openly praised what the Blessed One had said.
+@1-24
+When the Blessed One had spoken these words, the venerable Sharadvatiputra, the bodhisattva Avalokiteshvara, all those gathered around,
 |
-世尊說是語已，具壽舍利子、菩薩觀自在，以及一切圓滿眷屬，並諸天、人、阿修羅、尋香等世間，皆大歡喜，於世尊所說現前讚歎。
-@1-23
+世尊說是語已，具壽舍利子、菩薩觀自在，以及一切圓滿眷屬，
+@1-25
+and the world with its gods, humans, asuras and gandharvas rejoiced and openly praised what the Blessed One had said.
+|
+並諸天、人、阿修羅、尋香等世間，皆大歡喜，於世尊所說現前讚歎。
+@1-26
 The noble Heart of the Perfection of Wisdom is complete.
 |
 《聖般若波羅蜜多心要》圓滿。
@@ -111,30 +123,26 @@ At the end, turning back Mara:
 |
 最後，迴遮魔障：
 @2-3
-Namo! To the guru I bow. To the Buddha I bow. To the Dharma I bow. To the Sangha I bow. To the Great Mother, the Perfection of Wisdom, I bow.
+Namo! To the guru I bow. To the Buddha I bow. To the Dharma I bow. To the Sangha I bow. To the Great Mother, the Perfection of Wisdom, I bow. May my words of truth come to pass!
 |
-南無！頂禮上師。頂禮佛。頂禮法。頂禮僧。頂禮大佛母般若波羅蜜多。
+南無！頂禮上師。頂禮佛。頂禮法。頂禮僧。頂禮大佛母般若波羅蜜多。願我諦實之語悉皆成就！
 @2-4
-May my words of truth come to pass!
-|
-願我諦實之語悉皆成就！
-@2-5
 Just as in the past Indra, lord of the gods, reflected in his mind on the profound meaning of the perfection of wisdom and recited its words aloud, and by relying on this
 |
 猶如往昔天主帝釋，以心思惟般若波羅蜜多甚深之義，口誦其文，依此之力，
-@2-6
+@2-5
 turned back the evil Mara and all other opposing forces, in the same way I too reflect in my mind on the profound meaning of the Great Mother, the Perfection of Wisdom, and recite her words aloud, and by relying on this
 |
 遣返罪惡魔等一切違逆方；如是，我亦以心思惟大佛母般若波羅蜜多甚深之義，口誦其文，依此之力，
-@2-7
+@2-6
 may the evil Mara and all other opposing forces be turned back! May they be no more! May they be calmed! May they be completely calmed!
 |
 願罪惡魔等一切違逆方悉皆遣返！願成無有！願得息滅！願極息滅！
-@2-8
+@2-7
 At the end of this:
 |
 其後：
-@2-9
+@2-8
 What arises through dependence and connection
 has no cessation and no birth,
 no interruption and no permanence,
@@ -144,7 +152,7 @@ no coming and no going,
 無有滅亦無有生，
 無有斷亦無有常，
 無有來亦無有去，
-@2-10
+@2-9
 no difference in meaning and no sameness:
 to the one who taught peace, elaboration fully stilled,
 the perfect Buddha, most sacred
@@ -154,7 +162,7 @@ of all who speak, I bow.
 戲論寂滅示寂靜，
 圓滿佛陀諸說者，
 中之至聖前頂禮。
-@2-11
+@2-10
 Say this and the rest, then dedicate the merit, make aspirations and speak words of auspiciousness.
 |
 念誦此等，並作迴向、發願與吉祥頌。

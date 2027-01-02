@@ -77,75 +77,87 @@ tsam ma chi pa ngé lé gyi pa dang gyi du tsel wa dang gyi pa la jé su yi rang
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-16]]
 
-lé kyi drip pa gang gi drip né dak sem chen nyel war chi wam dü drö kyé né su chi wam yi dak kyi yül du chi wam yül ta kop tu kyé wam la lor kyé wam lha tsé ring po nam su kyé wam wang po ma tsang war gyur wam ta wa lok par dzin par gyur wam ^1-16
+lé kyi drip pa gang gi drip né dak sem chen nyel war chi wam dü drö kyé né su chi wam yi dak kyi yül du chi wam yül ta kop tu kyé wam ^1-16
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-17]]
 
-sang gyé jung wa la nyé par mi gyi par gyur wé lé kyi drip pa gang lak pa dé dak tam ché sang gyé chom den dé yé shé su gyur pa chen du gyur pa pang du gyur pa tsé mar gyur pa kyen pé zik pa dé dak gi chen ngar töl lo ^1-17
+la lor kyé wam lha tsé ring po nam su kyé wam wang po ma tsang war gyur wam ta wa lok par dzin par gyur wam ^1-17
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-18]]
 
-chak so mi chap wo mi bé do len ché kyang chö ching dom par gyi lak so ^1-18
+sang gyé jung wa la nyé par mi gyi par gyur wé lé kyi drip pa gang lak pa dé dak tam ché sang gyé chom den dé yé shé su gyur pa chen du gyur pa pang du gyur pa tsé mar gyur pa kyen pé zik pa dé dak gi chen ngar töl lo ^1-18
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-19]]
 
-sang gyé chom den dé dé dak tam ché dak la gong su söl dak gi kyé wa di dang kyé wa tok ma dang ta ma ma chi pa né kor wa na kor wé kyé né zhen dak tu jin pa ta na dü drö kyé né su kyé pa la zé kam chik tsam tsel wé gé wé tsa wa gang lak pa dang ^1-19
+chak so mi chap wo mi bé do len ché kyang chö ching dom par gyi lak so sang gyé chom den dé dé dak tam ché dak la gong su söl ^1-19
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-20]]
 
-dak gi tsül trim sung pé gé wé tsa wa gang lak pa dang dak gi tsang par chö pa la né pé gé wé tsa wa gang lak pa dang dak gi sem chen yong su min par gyi pé gé wé tsa wa gang lak pa dang dak gi jang chup chok tu sem kyé pé gé wé tsa wa gang lak pa dang ^1-20
+dak gi kyé wa di dang kyé wa tok ma dang ta ma ma chi pa né kor wa na kor wé kyé né zhen dak tu jin pa ta na dü drö kyé né su kyé pa la zé kam chik tsam tsel wé gé wé tsa wa gang lak pa dang ^1-20
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-21]]
 
-dak gi la na mé pa yé shé kyi gé wé tsa wa gang lak pa dé dak tam ché chik tu dü shing dum té dom né la na ma chi pa dang gong na ma chi pa dang gong mé yang gong ma la mé yang la mar yong su ngo wé la na mé pa yang dak par dzok pé jang chup tu yong su ngo war gyi o ^1-21
+dak gi tsül trim sung pé gé wé tsa wa gang lak pa dang dak gi tsang par chö pa la né pé gé wé tsa wa gang lak pa dang dak gi sem chen yong su min par gyi pé gé wé tsa wa gang lak pa dang ^1-21
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-22]]
 
-ji tar dé pé sang gyé chom den dé nam kyi yong su ngö pa dang ji tar ma jön pé sang gyé chom den dé nam kyi yong su ngo war gyur wa dang ji tar da tar zhuk pé sang gyé chom den dé nam kyi yong su ngo war dzé pa dé zhin du dak gi kyang yong su ngo war gyi o ^1-22
+dak gi jang chup chok tu sem kyé pé gé wé tsa wa gang lak pa dang dak gi la na mé pa yé shé kyi gé wé tsa wa gang lak pa dé dak tam ché chik tu dü shing dum té dom né la na ma chi pa dang gong na ma chi pa dang ^1-22
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-23]]
 
-dik pa tam ché ni so sor shak so sö nam tam ché la ni jé su yi rang ngo sang gyé tam ché la ni kül zhing söl wa dep so dak gi la na mé pa yé shé kyi chok dam pa top par gyur chik ^1-23
+gong mé yang gong ma la mé yang la mar yong su ngo wé la na mé pa yang dak par dzok pé jang chup tu yong su ngo war gyi o ^1-23
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-24]]
 
-mi chok gyel wa gang dak da tar zhuk pa dang gang dak dé pa dak dang dé zhin gang ma jön yön ten ngak pa ta yé gya tso dra kün la tel mo jar war gyi té kyap su nyé war chi o ^1-24
+ji tar dé pé sang gyé chom den dé nam kyi yong su ngö pa dang ji tar ma jön pé sang gyé chom den dé nam kyi yong su ngo war gyur wa dang ^1-24
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-25]]
 
-<small>pak pa pung po sum pa zhé ja wa tek pa chen pö do dzok so</small> ^1-25
+ji tar da tar zhuk pé sang gyé chom den dé nam kyi yong su ngo war dzé pa dé zhin du dak gi kyang yong su ngo war gyi o ^1-25
 
 ![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-26]]
+
+dik pa tam ché ni so sor shak so sö nam tam ché la ni jé su yi rang ngo sang gyé tam ché la ni kül zhing söl wa dep so dak gi la na mé pa yé shé kyi chok dam pa top par gyur chik ^1-26
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
+
+mi chok gyel wa gang dak da tar zhuk pa dang gang dak dé pa dak dang dé zhin gang ma jön yön ten ngak pa ta yé gya tso dra kün la tel mo jar war gyi té kyap su nyé war chi o ^1-27
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-28]]
+
+<small>pak pa pung po sum pa zhé ja wa tek pa chen pö do dzok so</small> ^1-28
+
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-29]]
 
 jang chup sem pé gang dak nying jé top den zhing
 pa wo sem chen nam la pen chir chö jé pa
 dé dak nam kyi kyap mé dik jé dak la kyop
-jang chup sem pa dé dak nam la dak kyap chi ^1-26
+jang chup sem pa dé dak nam la dak kyap chi ^1-29
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-27]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-30]]
 
 lü kyi lé ni nam pa sum
 ngak gi nam pa zhi dang ni
 gang yang yi kyi nam sum po
-mi gé chu po so sor shak ^1-27
+mi gé chu po so sor shak ^1-30
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-28]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-31]]
 
 dö chak zhé dang ti muk wang gi ni
 lü dang ngak dang dé zhin yi kyi kyang
 dik pa dak gi gyi pa chi chi pa
-dé dak tam ché dak gi so sor shak ^1-28
+dé dak tam ché dak gi so sor shak ^1-31
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-29]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-32]]
 
 tok ma mé né da té war
 mi gé chu dang tsam mé nga
 sem ni nyön mong wang gyur wé
-dik pa tam ché shak par gyi ^1-29
+dik pa tam ché shak par gyi ^1-32
 
-![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-30]]
+![[1-SOURCES/Text/06-ལྟུང་བཤགས།-bo.md#^1-33]]
 
 chak tsel wa dang chö ching shak pa dang
 jé su yi rang kül zhing söl wa yi
 gé wa chung zé dak gi chi sak pa
-tam ché dak gi jang chup chir ngo o ^1-30
+tam ché dak gi jang chup chir ngo o ^1-33

@@ -49,71 +49,83 @@ At that same time the bodhisattva, the great being, noble Avalokiteshvara, was l
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-7]]
 
-Then, by the power of the Buddha, the venerable Shariputra said these words to the bodhisattva, the great being, noble Avalokiteshvara: “How should any child of the family train who wishes to practice the profound perfection of wisdom?” ^1-7
+Then, by the power of the Buddha, the venerable Shariputra said these words to the bodhisattva, the great being, noble Avalokiteshvara: ^1-7
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-8]]
 
-When he had said this, the bodhisattva, the great being, noble Avalokiteshvara, said these words to the venerable Sharadvatiputra: ^1-8
+“How should any child of the family train who wishes to practice the profound perfection of wisdom?” ^1-8
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-9]]
 
-“Shariputra, any son or daughter of the family who wishes to practice the profound perfection of wisdom should look closely in this way: they should see, truly and correctly, that even the five aggregates are empty by nature. ^1-9
+When he had said this, the bodhisattva, the great being, noble Avalokiteshvara, said these words to the venerable Sharadvatiputra: ^1-9
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-10]]
 
-“Form is empty. Emptiness is form. Emptiness is not other than form, and form is not other than emptiness. In the same way, feeling, perception, formation and consciousness are empty. ^1-10
+“Shariputra, any son or daughter of the family who wishes to practice the profound perfection of wisdom should look closely in this way: they should see, truly and correctly, that even the five aggregates are empty by nature. ^1-10
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-11]]
 
-“Therefore, Shariputra, all phenomena are emptiness. They have no characteristics. They are not born and do not cease. They have no stains and are not free from stains. They do not decrease and do not increase. ^1-11
+“Form is empty. Emptiness is form. Emptiness is not other than form, and form is not other than emptiness. In the same way, feeling, perception, formation and consciousness are empty. ^1-11
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-12]]
 
-“Therefore, Shariputra, in emptiness there is no form, no feeling, no perception, no formation, no consciousness; no eye, no ear, no nose, no tongue, no body, no mind; no form, no sound, no smell, no taste, no touch, no phenomena. ^1-12
+“Therefore, Shariputra, all phenomena are emptiness. They have no characteristics. They are not born and do not cease. They have no stains and are not free from stains. They do not decrease and do not increase. ^1-12
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-13]]
 
-“There is no element of the eye, and so on up to no element of the mind and no element of mind consciousness. There is no ignorance and no end of ignorance, and so on up to no old age and death and no end of old age and death. ^1-13
+“Therefore, Shariputra, in emptiness there is no form, no feeling, no perception, no formation, no consciousness; no eye, no ear, no nose, no tongue, no body, no mind; no form, no sound, no smell, no taste, no touch, no phenomena. ^1-13
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-14]]
 
-“In the same way there is no suffering, no origin, no cessation and no path; no wisdom, no attainment and no non-attainment. ^1-14
+“There is no element of the eye, and so on up to no element of the mind and no element of mind consciousness. There is no ignorance and no end of ignorance, and so on up to no old age and death and no end of old age and death. ^1-14
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-15]]
 
-“Therefore, Shariputra, because bodhisattvas have nothing to attain, they rely on the perfection of wisdom and abide in it. Since there is no obscuration in their minds, they have no fear. They pass completely beyond error and reach the final nirvana. ^1-15
+“In the same way there is no suffering, no origin, no cessation and no path; no wisdom, no attainment and no non-attainment. ^1-15
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-16]]
 
-“All the buddhas who dwell in the three times, too, rely on the perfection of wisdom and awaken fully to unsurpassed, true and complete enlightenment. ^1-16
+“Therefore, Shariputra, because bodhisattvas have nothing to attain, they rely on the perfection of wisdom and abide in it. Since there is no obscuration in their minds, they have no fear. They pass completely beyond error and reach the final nirvana. ^1-16
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-17]]
 
-“Therefore the mantra of the perfection of wisdom, the mantra of great awareness, the unsurpassed mantra, the mantra equal to the unequalled, the mantra that completely calms all suffering, should be known as true, since it is not false. The mantra of the perfection of wisdom is spoken: ^1-17
+“All the buddhas who dwell in the three times, too, rely on the perfection of wisdom and awaken fully to unsurpassed, true and complete enlightenment. ^1-17
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-18]]
 
-“tadyatha gate gate paragate parasamgate bodhi svaha ^1-18
+“Therefore the mantra of the perfection of wisdom, the mantra of great awareness, the unsurpassed mantra, the mantra equal to the unequalled, the mantra that completely calms all suffering, ^1-18
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-19]]
 
-“Shariputra, this is how a bodhisattva, a great being, should train in the profound perfection of wisdom.” ^1-19
+should be known as true, since it is not false. The mantra of the perfection of wisdom is spoken: ^1-19
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-20]]
 
-Then the Blessed One arose from that samadhi and gave his approval to the bodhisattva, the great being, noble Avalokiteshvara: ^1-20
+“tadyatha gate gate paragate parasamgate bodhi svaha ^1-20
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-21]]
 
-“Good! Good! Child of the family, so it is. Child of the family, so it is. The profound perfection of wisdom should be practiced just as you have shown, and the tathagatas too will rejoice.” ^1-21
+“Shariputra, this is how a bodhisattva, a great being, should train in the profound perfection of wisdom.” ^1-21
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-22]]
 
-When the Blessed One had spoken these words, the venerable Sharadvatiputra, the bodhisattva Avalokiteshvara, all those gathered around, and the world with its gods, humans, asuras and gandharvas rejoiced and openly praised what the Blessed One had said. ^1-22
+Then the Blessed One arose from that samadhi and gave his approval to the bodhisattva, the great being, noble Avalokiteshvara: ^1-22
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-23]]
 
-<small>The noble Heart of the Perfection of Wisdom is complete.</small> ^1-23
+“Good! Good! Child of the family, so it is. Child of the family, so it is. The profound perfection of wisdom should be practiced just as you have shown, and the tathagatas too will rejoice.” ^1-23
+
+![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-24]]
+
+When the Blessed One had spoken these words, the venerable Sharadvatiputra, the bodhisattva Avalokiteshvara, all those gathered around, ^1-24
+
+![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-25]]
+
+and the world with its gods, humans, asuras and gandharvas rejoiced and openly praised what the Blessed One had said. ^1-25
+
+![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^1-26]]
+
+<small>The noble Heart of the Perfection of Wisdom is complete.</small> ^1-26
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-0]]
 
@@ -129,45 +141,41 @@ When the Blessed One had spoken these words, the venerable Sharadvatiputra, the 
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-3]]
 
-Namo! To the guru I bow. To the Buddha I bow. To the Dharma I bow. To the Sangha I bow. To the Great Mother, the Perfection of Wisdom, I bow. ^2-3
+Namo! To the guru I bow. To the Buddha I bow. To the Dharma I bow. To the Sangha I bow. To the Great Mother, the Perfection of Wisdom, I bow. May my words of truth come to pass! ^2-3
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-4]]
 
-May my words of truth come to pass! ^2-4
+Just as in the past Indra, lord of the gods, reflected in his mind on the profound meaning of the perfection of wisdom and recited its words aloud, and by relying on this ^2-4
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-5]]
 
-Just as in the past Indra, lord of the gods, reflected in his mind on the profound meaning of the perfection of wisdom and recited its words aloud, and by relying on this ^2-5
+turned back the evil Mara and all other opposing forces, in the same way I too reflect in my mind on the profound meaning of the Great Mother, the Perfection of Wisdom, and recite her words aloud, and by relying on this ^2-5
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-6]]
 
-turned back the evil Mara and all other opposing forces, in the same way I too reflect in my mind on the profound meaning of the Great Mother, the Perfection of Wisdom, and recite her words aloud, and by relying on this ^2-6
+may the evil Mara and all other opposing forces be turned back! May they be no more! May they be calmed! May they be completely calmed! ^2-6
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-7]]
 
-may the evil Mara and all other opposing forces be turned back! May they be no more! May they be calmed! May they be completely calmed! ^2-7
+<small>At the end of this:</small> ^2-7
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-8]]
-
-<small>At the end of this:</small> ^2-8
-
-![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-9]]
 
 What arises through dependence and connection
 has no cessation and no birth,
 no interruption and no permanence,
-no coming and no going, ^2-9
+no coming and no going, ^2-8
 
-![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-10]]
+![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-9]]
 
 no difference in meaning and no sameness:
 to the one who taught peace, elaboration fully stilled,
 the perfect Buddha, most sacred
-of all who speak, I bow. ^2-10
+of all who speak, I bow. ^2-9
 
-![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-11]]
+![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^2-10]]
 
-<small>Say this and the rest, then dedicate the merit, make aspirations and speak words of auspiciousness.</small> ^2-11
+<small>Say this and the rest, then dedicate the merit, make aspirations and speak words of auspiciousness.</small> ^2-10
 
 ![[1-SOURCES/Text/10-གདུགས་ཤེར་སེང་གསུམ།-bo.md#^3-0]]
 
